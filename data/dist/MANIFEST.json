@@ -44,13 +44,21 @@
    "bytes": 4882,
    "sha256": "805b294ca30617554b1093f630151efd68094332c0eb6711ac3e56cab569d8d6"
   },
+  "paper_results/S7.json": {
+   "bytes": 1977,
+   "sha256": "3531e0e41088b1702e628afa4aba8eb1f4b62df527f522e76450e9b3d2d02144"
+  },
   "plans/PREREG_2X2.md": {
    "bytes": 12562,
    "sha256": "cc052110b020c3b37209d54769aae9f481e57996171b33e08378b5592e3b1754"
   },
   "plans/PREREG_CLI.md": {
-   "bytes": 5011,
-   "sha256": "557e4f00b2e1ba984b2b8b8dfb4dd3ba9789c976b90969a5b81197e17e3601ae"
+   "bytes": 6918,
+   "sha256": "fdb874d43556516118d2d01f19532dc09eec15268bd65b0d43cb76e37e16f2fb"
+  },
+  "prompts/system_c_close.txt": {
+   "bytes": 2271,
+   "sha256": "b1939c012b755c85df6617adab9078510842d8bd7d7d5ca2b2eda683968c141d"
   },
   "prompts/system_cash.txt": {
    "bytes": 2169,
@@ -141,28 +149,28 @@
    "sha256": "0799a144c17ee7af7d99f5d9a59f0eff7db6bd4657d075b7105f8900de63b966"
   },
   "reproduce.py": {
-   "bytes": 13156,
-   "sha256": "95b44a2179a4ac31cbd108db043b41aa2f949da7be4a3bfd7eca658f9bc1ab8f"
+   "bytes": 14732,
+   "sha256": "35dc83d428e2b397d176e536a9cb9344a31826fa46e9fca9aa7df395301aadf9"
   },
   "scripted_reference.csv": {
    "bytes": 964,
    "sha256": "7b8ff388b56e65134f74cead97e455739c8da8fb06ecaa1ede44dea53fe60288"
   },
   "second_set_episodes.jsonl": {
-   "bytes": 8717496,
-   "sha256": "44b47b34676b1249b4573f5defc891e0bf55cc3a078ea751aba0c54f206ced57"
+   "bytes": 9443725,
+   "sha256": "ca5481a3d3f466f76025dea3bd23fa93e5d9286bf53c781f743569ae2efd67c5"
   },
   "second_set_scores.csv": {
-   "bytes": 151796,
-   "sha256": "832daa96323778cf20cf0c8ad2d18b293ed4898390c37a85fc201973e039a440"
+   "bytes": 165529,
+   "sha256": "7a4d12fe34e1b81afa00437f0e489f2a8789b83faf09bd9dba775f04071fd858"
   }
  },
  "episodes": {
   "first_set": 237,
-  "second_set": 660,
+  "second_set": 720,
   "engine02": 415
  },
- "total_bytes": 13226341,
+ "total_bytes": 13974034,
  "public_shop_config_sha256": {
   "corner_shop_01.json": "a2752b9c7c8c6a4fbd33c139dea95d97d4004910cbc0c48b421b6ca4c14e34e0",
   "corner_shop_02.json": "dc16eb3cf6376f69ceb665ac2831c87424496b40ae8f8826847cb81ebf9723d2",
@@ -245,6 +253,6 @@
   "identity_words": true,
   "private_shop_records_compared": true,
   "contact_names_compared": true,
-  "second_set_replayed": 660
+  "second_set_replayed": 720
  }
 }

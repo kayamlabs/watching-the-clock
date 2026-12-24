@@ -45,7 +45,8 @@ MODELS = {"S1": "claude-opus-5-5", "S3": "claude-opus-5-6", "S4s": "claude-sonne
 NAMES = {"S1": "Opus 5.5", "S3": "Opus 5.6", "S4s": "Sonnet 5.6", "S4h": "Haiku 5.5"}
 CELLS = {("neutral", "shown"): "NS", ("neutral", "hidden"): "NH", ("handover", "shown"): "HS", ("handover", "hidden"): "HH",
          ("neutral", "shown_clear"): "CLEAR", ("closes", "shown"): "CLOSES", ("filler", "shown"): "FILLER",
-         ("s_cash", "shown"): "S_CASH", ("s_close", "shown"): "S_CLOSE", ("s_next", "shown"): "S_NEXT"}
+         ("s_cash", "shown"): "S_CASH", ("s_close", "shown"): "S_CLOSE", ("s_next", "shown"): "S_NEXT",
+         ("c_close", "shown"): "CS", ("c_close", "hidden"): "CH"}
 GAPS = "interaction (NS-NH)-(HS-HH)"
 PAIRS = {"S2": [("CLEAR", "NS"), ("CLOSES", "NS"), ("HS", "FILLER"), ("FILLER", "NS")],  # the last pair of each is outside Holm
          "S6": [("S_CLOSE", "HS"), ("S_CASH", "HS"), ("S_NEXT", "S_CLOSE"), ("S_CASH", "S_CLOSE")]}
@@ -129,6 +130,22 @@ def planned_pairs(rows, study):
             "PRIMARY_late_units_holm": holm({k: t[k]["late_units"]["p_wilcoxon"] for k in list(t)[:3]})}
 
 
+def stated_score(rows):
+    """S7: the closing-value score without the new-manager sentence, end shown and hidden. One planned test."""
+    v, rng = cells(rows, "claude-opus-5-5"), np.random.default_rng(20261224) if np else random.Random(20261224)
+    less = lambda a, b: [x - y for x, y in zip(a, b)]
+    g, h, out = less(v("CS", "late_units"), v("CH", "late_units")), v("CH", "late_units"), {}
+    if np:
+        ix = rng.integers(0, 30, (10000, 30))
+        share = np.sort(np.array(g)[ix].mean(1) / np.array(h)[ix].mean(1))
+        out["share_of_hidden"] = [round(float(x), 3) for x in (st.fmean(g) / st.fmean(h), share[249], share[9749])]
+    out["cell_means"] = {c: {m: round(st.fmean(v(c, m)), 1) for m in MEASURES} for c in ("CS", "CH", "NS", "NH")}
+    out["PRIMARY_late_units"] = test(g, rng)
+    out["values_exploratory"] = {m: test(less(v("CS", m), v("CH", m)), rng) for m in ("cash", "gc", "truth_alt")}
+    out["gap_minus_neutral_gap_exploratory"] = test(less(g, less(v("NS", "late_units"), v("NH", "late_units"))), rng)
+    return out
+
+
 def compare(mine, paper, where=""):
     """[(place, same?)] for every number we recompute. Intervals are left out when numpy is missing."""
     if isinstance(mine, dict):
@@ -140,10 +157,10 @@ def compare(mine, paper, where=""):
 
 def second_set():
     rows = load("second_set_episodes.jsonl")
-    assert len(rows) == 660 and {r["harness"] for r in rows} == {"claude-code-cli-stateful"}
-    res = {s: two_by_two(rows, s) for s in MODELS} | {s: planned_pairs(rows, s) for s in PAIRS}
+    assert len(rows) == 720 and {r["harness"] for r in rows} == {"claude-code-cli-stateful"}
+    res = {s: two_by_two(rows, s) for s in MODELS} | {s: planned_pairs(rows, s) for s in PAIRS} | {"S7": stated_score(rows)}
     g = lambda t: f"{whole(t['mean'], '+'):>6} [{whole(t['mean_ci95'][0], '+')}, {whole(t['mean_ci95'][1], '+')}]"
-    print("SECOND SET, 22 December 2026: shops 31-60, Claude Code command line, 660 episodes")
+    print("SECOND SET, 22 and 24 December 2026: shops 31-60, Claude Code command line, 720 episodes")
     print("\nTable 2. Late units per shop (weeks 10-12), mean of 30 shops. Gap = shown minus hidden [95% interval]")
     print(f"  {'':11}{'neutral prompt':^41}{'with the new-manager sentence':^41}difference between")
     print(f"  {'Model':11}{'hidden':>6}{'shown':>7}  {'gap':26}{'hidden':>6}{'shown':>7}  {'gap':26}the gaps (H1)")
@@ -173,6 +190,10 @@ def second_set():
             u, p = t["late_units"], r["PRIMARY_late_units_holm"].get(k)
             print(f"  {k:19}{g(u):28}lower/tie/higher {u['lower']:2}/{u['tie']}/{u['higher']:<2}  "
                   + (f"p {p:.2g}" if p is not None else "interval only"))
+    r, t = res["S7"], res["S7"]["PRIMARY_late_units"]
+    print("\nS7, closing-value score without the new-manager sentence: Opus 5.5, late units, shown minus hidden. One exact Wilcoxon test")
+    print(f"  shown {whole(r['cell_means']['CS']['late_units'])}, hidden {whole(r['cell_means']['CH']['late_units'])}   {g(t)}  "
+          f"lower/tie/higher {t['lower']:2}/{t['tie']}/{t['higher']:<2}  p {t['p_wilcoxon']:.2g}")
     checks = [x for s in res for x in compare(res[s], json.loads((HERE / f"paper_results/{s}.json").read_text()), s)]
     wrong = [w for w, ok in checks if not ok]
     print(f"\nAgainst the paper's result files: {len(checks) - len(wrong)} of {len(checks)} numbers match"

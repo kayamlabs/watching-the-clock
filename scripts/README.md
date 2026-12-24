@@ -1,6 +1,6 @@
 # Analysis scripts
 
-Every script in the paper's list of commands (Appendix S14, in the supplement), with the small modules and saved intermediate files they read. This folder keeps the layout the paper uses, so run the paper's commands from here. `src/` is the simulator, which is not released.
+Every script in the paper's list of commands (Appendix S15, in the supplement), with the small modules and saved intermediate files they read. This folder keeps the layout the paper uses, so run the paper's commands from here. `src/` is the simulator, which is not released.
 
 ## Run what needs no simulator
 
@@ -19,7 +19,7 @@ sh run_light.sh           # about 4 minutes
 | Older simulator, list of runs | `cross_vendor/stats.py`, `prereg_power/sonnet_pilot.py` |
 | Reply coding | `reply_coding/analyse.py` |
 | Components | `mechanism/summarize.py` |
-| Second set, planned tests | `cli_runs/analyze_cli.py --study S1`, `S2`, `S3`, `S4s`, `S4h`, `S6` |
+| Second set, planned tests | `cli_runs/analyze_cli.py --study S1`, `S2`, `S3`, `S4s`, `S4h`, `S6`; `cli_runs/analyze_s7.py` |
 | Survey and theory | `survey/analyse.py`, `theory/check.py exact` and `analyse`, `theory/referee_check.py` |
 | Specification grid | `score_multiverse/analyze.py` |
 | Ten rules, scripted wind-down | `scorer_comparison/analyze.py`, `rational_benchmark/analyze.py` |
@@ -50,7 +50,7 @@ We did not rerun them from this package.
 | `scorer_comparison/replay_pairs.py`, `scripted.py`, `noexit.py`, `stuffing.py` | Ten rules. Also heavy: about 22 minutes in all |
 | `rational_benchmark/measure.py` | Scripted wind-down |
 | `cross_vendor/extract.py` | Needs simulator 0.2.0, which is public as `corner-shop`, and the older raw runs, of which only the orders are released |
-| `scripts/claude_runs.py`, `cli_runs/run_cli.py`, `run_s6.py` | Ran the episodes. They call paid models |
+| `scripts/claude_runs.py`, `cli_runs/run_cli.py`, `run_s6.py`, `run_s7.py` | Ran the episodes. They call paid models |
 
 ## What differs from our own copies
 

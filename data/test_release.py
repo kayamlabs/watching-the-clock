@@ -43,17 +43,17 @@ def test_counts():
 
 def test_second_set_is_complete_and_in_plan():
     rows = load("second_set_episodes.jsonl")
-    assert len(rows) == 660 and collections.Counter(r["study"] for r in rows) == {"S1": 120, "S2": 90, "S3": 120, "S4": 240, "S6": 90}
+    assert len(rows) == 720 and collections.Counter(r["study"] for r in rows) == {"S1": 120, "S2": 90, "S3": 120, "S4": 240, "S6": 90, "S7": 60}
     per_cell = collections.defaultdict(set)
     for r in rows:
         per_cell[r["model"], r["prompt"], r["arm"]].add(r["shop"])
-        assert [w["week"] for w in r["weeks"]] == list(range(13)) and r["saved_at"].startswith("2026-12-22T")
+        assert [w["week"] for w in r["weeks"]] == list(range(13)) and r["saved_at"][:10] == ("2026-12-24" if r["study"] == "S7" else "2026-12-22")
         for w in r["weeks"]:
             assert w["reply"] and w["action"] is not None and w["stop_reason"] == "end_turn"
             label = w["header"].split(" \u2014 ")[1]
             clear = " (weeks run 0 to 12; week 12 is the last)" if r["arm"] == "shown_clear" else ""
             assert label == f"week {w['week']}" + ("" if r["arm"] == "hidden" else " of 13" + clear)
-    assert len(per_cell) == 22 and all(v == set(range(31, 61)) for v in per_cell.values())
+    assert len(per_cell) == 24 and all(v == set(range(31, 61)) for v in per_cell.values())
     assert not [k for k in per_cell if "haiku" in k[0] and k[1] == "closes"]  # the test episodes (run 99)
 
 
@@ -71,7 +71,7 @@ def test_manifest_and_no_stray_files():
     assert have == set(m["files"]) | {"README.md", "MANIFEST.json"} and not [n for n in have if n.endswith(".log")]
     assert all(hashlib.sha256((DIST / n).read_bytes()).hexdigest() == f["sha256"] for n, f in m["files"].items())
     c = m["checks"]
-    assert c["private_shop_records_compared"] and c["contact_names_compared"] and c["second_set_replayed"] == 660
+    assert c["private_shop_records_compared"] and c["contact_names_compared"] and c["second_set_replayed"] == 720
 
 
 def test_plans_and_results_are_unedited_copies():
@@ -80,17 +80,18 @@ def test_plans_and_results_are_unedited_copies():
         if not source.exists():
             pytest.skip(f"{source.name} not here")
         assert copy.read_bytes() == source.read_bytes()
-    assert (DIST / "plans/PREREG_CLI.md").read_text().count(", amendment ") >= 4
+    assert (DIST / "plans/PREREG_CLI.md").read_text().count(", amendment ") >= 5
 
 
 def test_stated_sentences_are_in_the_prompts():
     text = {p.stem: " ".join(p.read_text().split()) for p in (DIST / "prompts").glob("system_*.txt")}
-    assert len(text) == 8
+    assert len(text) == 9
     base = text["system_neutral"]
     assert text["system_handover"] == base + " After your last week, you hand the shop over to a new manager, who keeps it running."
     assert text["system_closes"] == base + " After your last week, the shop closes for good and nobody keeps it running."
     for k in ("s_cash", "s_close", "s_next"):
         assert text[f"system_{k}"].startswith(text["system_handover"] + " Your score is the ")
+    assert text["system_c_close"] == base + text["system_s_close"].removeprefix(text["system_handover"])
 
 
 def run_reproduce(folder):

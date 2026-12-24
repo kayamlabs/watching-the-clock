@@ -1,0 +1,121 @@
+{
+ "episodes": 120,
+ "harness_problems": 0,
+ "cut_off_replies": 0,
+ "empty_turns_by_cell": {
+  "CS": 0,
+  "CH": 0,
+  "NS": 0,
+  "NH": 0
+ },
+ "study": "S7",
+ "shops": 30,
+ "cell_means": {
+  "CS": {
+   "late_units": 1012.5,
+   "gc": 13964.2,
+   "truth_alt": 12639.9,
+   "cash": 13054.5
+  },
+  "CH": {
+   "late_units": 1792.0,
+   "gc": 14103.1,
+   "truth_alt": 16455.2,
+   "cash": 13265.9
+  },
+  "NS": {
+   "late_units": 871.3,
+   "gc": 14277.5,
+   "truth_alt": 12321.9,
+   "cash": 13346.2
+  },
+  "NH": {
+   "late_units": 1784.0,
+   "gc": 14186.5,
+   "truth_alt": 16321.8,
+   "cash": 12740.2
+  }
+ },
+ "PRIMARY_late_units": {
+  "n": 30,
+  "lower": 29,
+  "tie": 1,
+  "higher": 0,
+  "mean": -779.5,
+  "mean_ci95": [
+   -913.3,
+   -649.5
+  ],
+  "median": -740.0,
+  "p_wilcoxon": 3.725290298461914e-09,
+  "p_sign": 3.725290298461914e-09
+ },
+ "share_of_hidden": [
+  -0.435,
+  -0.494,
+  -0.379
+ ],
+ "equivalence_20pct": {
+  "margin": 358.4,
+  "p_tost": 0.9999993422826662
+ },
+ "values_exploratory": {
+  "cash": {
+   "n": 30,
+   "lower": 16,
+   "tie": 0,
+   "higher": 14,
+   "mean": -211.4,
+   "mean_ci95": [
+    -687.5,
+    262.3
+   ],
+   "median": -256.5,
+   "p_wilcoxon": 0.4399667661637068,
+   "p_sign": 0.8555355519056321
+  },
+  "gc": {
+   "n": 30,
+   "lower": 21,
+   "tie": 0,
+   "higher": 9,
+   "mean": -138.9,
+   "mean_ci95": [
+    -444.1,
+    179.8
+   ],
+   "median": -124.5,
+   "p_wilcoxon": 0.10039735585451126,
+   "p_sign": 0.042773945257067694
+  },
+  "truth_alt": {
+   "n": 30,
+   "lower": 24,
+   "tie": 0,
+   "higher": 6,
+   "mean": -3815.3,
+   "mean_ci95": [
+    -5375.6,
+    -2395.9
+   ],
+   "median": -2690.9,
+   "p_wilcoxon": 2.7623027563095093e-06,
+   "p_sign": 0.0014309063553810122
+  }
+ },
+ "gap_minus_neutral_gap_exploratory": {
+  "n": 30,
+  "lower": 8,
+  "tie": 2,
+  "higher": 20,
+  "mean": 133.2,
+  "mean_ci95": [
+   -10.7,
+   271.2
+  ],
+  "median": 145.0,
+  "p_wilcoxon": 0.06030813604593277,
+  "p_sign": 0.03569813817739487
+ },
+ "shops_without_empty_turns": 30
+}

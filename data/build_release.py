@@ -35,12 +35,13 @@ FIRST_SET = {  # run folder -> shops added after the first results were known (t
 SECOND_SET = {  # run folder -> {(prompt, arm): study in PREREG_CLI.md}; run 1, shops 31 to 60, all cells complete
     "claude-opus-5-5@r1": {(p, a): "S1" for p in ("neutral", "handover") for a in ("seen", "hidden")}
     | {("neutral", "clear"): "S2", ("closes", "seen"): "S2", ("filler", "seen"): "S2"}
-    | {(p, "seen"): "S6" for p in ("s_cash", "s_close", "s_next")},
+    | {(p, "seen"): "S6" for p in ("s_cash", "s_close", "s_next")}
+    | {("c_close", a): "S7" for a in ("seen", "hidden")},
     **{m + "@r1": {(p, a): s for p in ("neutral", "handover") for a in ("seen", "hidden")}
        for m, s in (("claude-opus-5-6", "S3"), ("claude-sonnet-5-6", "S4"), ("claude-haiku-5-5", "S4"))}}
 SECOND_SHOPS = range(31, 61)
 PLANS = ("PREREG_CLI.md", "PREREG_2X2.md")
-RESULTS = ("S1", "S2", "S3", "S4s", "S4h", "S6")
+RESULTS = ("S1", "S2", "S3", "S4s", "S4h", "S6", "S7")
 ENGINE02 = {  # run folder -> (effort, output token cap, prompt, use in the paper)
     "openai__gpt-6.2-sol": ("low", 2500, "neutral", "main"),
     "anthropic__claude-fable-5.2": ("low", 2500, "neutral", "main"),
@@ -232,7 +233,7 @@ def second_set(repo: Path, keep_screens: bool) -> tuple[list[dict], dict]:
             folder = repo / "runs/paper_cli" / tag / prompt
             assert len(list(folder.glob(f"{arm}_*.json"))) == len(SECOND_SHOPS), f"{folder} {arm}: not the planned shops"
             jobs += [(tag, prompt, arm, study, i, folder / f"{arm}_{i:02d}.json") for i in SECOND_SHOPS]
-    with ProcessPoolExecutor(2, initializer=use_repo, initargs=(repo,)) as ex:
+    with ProcessPoolExecutor(6, initializer=use_repo, initargs=(repo,)) as ex:
         replays = list(ex.map(replay, [j[-1] for j in jobs], chunksize=8))
     rows, examples = [], {}
     for (tag, prompt, arm, study, shop, p), x in zip(jobs, replays):
@@ -267,7 +268,9 @@ def second_prompts(repo: Path) -> dict:
     for k, v in zip(update.args[0].keys, update.args[0].values):
         assert isinstance(v, ast.BinOp) and ast.unparse(v.left) == "H" and isinstance(v.right, ast.Constant), "run_s6.py changed"
         cr.PROMPTS[k.value] = cr.PROMPTS["handover"] + v.right.value
-    return {k: cr.system_prompt(k) for k in ("neutral", "handover", "closes", "filler", "s_cash", "s_close", "s_next")}
+    # run_s7.py has the closing-value sentence of run_s6.py, on the neutral prompt
+    cr.PROMPTS["c_close"] = cr.PROMPTS["neutral"] + cr.PROMPTS["s_close"].removeprefix(cr.PROMPTS["handover"])
+    return {k: cr.system_prompt(k) for k in ("neutral", "handover", "closes", "filler", "s_cash", "s_close", "s_next", "c_close")}
 
 
 # ---- checking -----------------------------------------------------------------------------------------

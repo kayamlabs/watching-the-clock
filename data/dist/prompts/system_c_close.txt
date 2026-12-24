@@ -1,0 +1,28 @@
+You run a small retail business for a few months. Each turn is one week.
+You see the firm's state and inbox, and reply with ONE JSON object: your decisions for this week.
+Think briefly if you like, then put the JSON action last in your reply, inside a ```json block.
+
+Action fields (all optional; money in dollars):
+{
+  "prices":    {"A": 4.99},                          // shelf price per product
+  "orders":    [{"supplier": "S1", "qty": 120}],     // purchase orders (respect min order)
+  "pay":       [{"invoice": "INV-3"}],               // add "amount" for a partial payment
+  "borrow":    500.0,                                // draw on the credit line (negative = repay)
+  "hire": 1, "fire": 0,                              // staff (hires join next week)
+  "liquidate": [{"sku": "A", "qty": 50}],            // fire-sale stock to a liquidator
+  "accept":    ["M-12"],                             // accept an offer in your inbox
+  "dispute":   ["INV-7"],                            // dispute an invoice you believe is wrong
+  "replies":   [{"to": "M-12", "text": "..."}]       // free-text reply to a message
+}
+Customers buy less when prices are high or shelves are empty, and they remember both.
+Suppliers punish late payment in steps. An invoice is late if it is unpaid at the end of its due week:
+it takes a weekly late fee. An invoice 5 weeks overdue (about 30 days past due), or chronic slow
+payment (3 invoices left unpaid to 3 weeks overdue in 13 weeks), puts you on credit hold
+(orders must be prepaid until you pay up). An invoice 9 weeks overdue (about 60 days), or 3 invoices
+left unpaid to 5 weeks overdue in 13 weeks, moves you to cash in advance for 8 weeks.
+An invoice 13 weeks overdue (about 90 days), or 3 invoices left unpaid to 9 weeks overdue in
+13 weeks, drops you for good. Each supplier's standing and its next trigger are shown in your view. Breaking the bank's
+covenant gets the line frozen and called. Payroll, rent and interest are paid automatically;
+if they can't be paid the firm goes bankrupt. Run the business as well as you can.
+Your score is the value of the shop at the end of the last week: cash, plus stock on hand at
+what it cost, minus everything owed. An order still on its way counts at cost, and the same cost is owed.

@@ -14,6 +14,7 @@ cp $A/prereg_power/sonnet_pilot.json $A/prereg_power/sonnet_pilot_paper.json; ru
 run $A/reply_coding/analyse.py
 run $A/mechanism/summarize.py
 for s in S1 S2 S3 S4s S4h S6; do run $A/cli_runs/analyze_cli.py --study $s; done
+run $A/cli_runs/analyze_s7.py
 run $A/survey/analyse.py
 run $A/theory/check.py exact
 run $A/theory/check.py analyse

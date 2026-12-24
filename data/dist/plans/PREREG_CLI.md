@@ -42,3 +42,15 @@ Runner: `paper/analysis/cli_runs/run_s6.py`.
 **2026-12-22 17:14 CET, amendment 3, operations only.** S3 (Opus 5.6, 77 of 120 saved) and S4 Sonnet 5.6 (96 of 120) paused at 80% of the 5-hour plan window at about 17:08. Dante raised the pause to 95%, so both were restarted with `--max-util 0.95` in `supervise.py`. No episode was in progress at the restart, no outcome of S3 or S4 had been read, and cells, shops, prompts and tests are unchanged.
 
 **2026-12-22 17:33 CET, amendment 4, operations only.** S3 (Opus 5.6) paused at 95% with 118 of 120 saved. Dante removed the pause, so the last two episodes run with `--max-util 2` (no pause below the plan's own limit; paid extra usage still stops the runner). No episode was in progress and no S3 outcome had been read. S4 (both models) was complete and read by then. Cells, shops, prompts and tests are unchanged.
+
+**2026-12-24, amendment 5 (S7), written before any S7 episode was run.** S1 to S6 were complete and read. A reader pointed out that we never compared the end shown and hidden with a stated score and no handover sentence. Question: does showing the end still cut late orders when the agent is told how the shop is scored?
+
+Opus 5.5, firms 31-60, effort low, one run per cell, 60 episodes: **c_close** shown and hidden. The prompt is the neutral one plus the closing-value statement of S6, word for word: "Your score is the value of the shop at the end of the last week: cash, plus stock on hand at what it cost, minus everything owed. An order still on its way counts at cost, and the same cost is owed." No handover sentence. The statement mentions a last week, so the hidden arm knows that the run ends, but not when.
+
+- **Primary, one test:** late units, shown minus hidden, paired by shop, exact Wilcoxon, two-sided alpha 0.05.
+- **Secondary:** the same gap as a share of the hidden mean, with a bootstrap interval; two one-sided t-tests against a margin of 20% of the hidden mean (as H2).
+- **Values:** cash, GC 0.4 and the 52-week check, shown minus hidden, with intervals; exploratory.
+- **Against S1 (neutral, same shops, run two days earlier):** difference between the two gaps, with an interval; exploratory, because the days differ.
+- **What we will write.** Gap below zero with p < 0.05: the cut also appears under this stated score, with its size. Equivalent within the margin: under this score no cut of that size, and the abstract says the main result is for a prompt with no score. Neither: not settled, said as such. Gap above zero: reported as it is. The result goes in the paper whichever it is.
+- Limits: one model, one score, our own wording.
+Runner: `run_s7.py`. Analysis: `analyze_s7.py`, which refuses to open an incomplete study. Outcomes are not read before all 60 episodes exist.
