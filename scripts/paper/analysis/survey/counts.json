@@ -1,0 +1,587 @@
+{
+ "coded_on": "2026-12-22",
+ "all": {
+  "n": 68,
+  "end_shown_to_agent": {
+   "yes": 31,
+   "partly": 7,
+   "no": 18,
+   "not stated": 12
+  },
+  "after_end_stated": {
+   "says it continues": 2,
+   "says it stops": 2,
+   "not stated": 64
+  },
+  "end_state_scoring": {
+   "cash or terminal quantity only": 9,
+   "includes assets or reserves": 23,
+   "includes future or continuation value": 3,
+   "cumulative or average": 22,
+   "task success only": 2,
+   "other": 9
+  },
+  "delayed_payoff_actions": {
+   "yes": 56,
+   "no": 1,
+   "unclear": 11
+  }
+ },
+ "key": {
+  "n_all": 68,
+  "n_delayed": 56,
+  "end": {
+   "yes": 29,
+   "partly": 6,
+   "no": 13,
+   "not stated": 8
+  },
+  "after": {
+   "says it continues": 2,
+   "says it stops": 2,
+   "not stated": 52
+  },
+  "end_establishable": 48,
+  "shown_n": 29,
+  "shown_after": {
+   "says it continues": 1,
+   "says it stops": 2,
+   "not stated": 26
+  },
+  "continues": [
+   "SMB Bench",
+   "FoodTruck Bench"
+  ],
+  "stops": [
+   "OutfitterBench",
+   "StoreBench"
+  ],
+  "shown_scoring": {
+   "cash or terminal quantity only": 8,
+   "includes assets or reserves": 10,
+   "includes future or continuation value": 1,
+   "cumulative or average": 8,
+   "task success only": 0,
+   "other": 2
+  }
+ },
+ "by_group": {
+  "business": {
+   "n_all": 30,
+   "n_delayed": 30,
+   "end": {
+    "yes": 18,
+    "partly": 1,
+    "no": 5,
+    "not stated": 6
+   },
+   "after": {
+    "says it continues": 2,
+    "says it stops": 2,
+    "not stated": 26
+   },
+   "end_establishable": 24,
+   "shown_n": 18,
+   "shown_after": {
+    "says it continues": 1,
+    "says it stops": 2,
+    "not stated": 15
+   },
+   "continues": [
+    "SMB Bench",
+    "FoodTruck Bench"
+   ],
+   "stops": [
+    "OutfitterBench",
+    "StoreBench"
+   ],
+   "shown_scoring": {
+    "cash or terminal quantity only": 6,
+    "includes assets or reserves": 9,
+    "includes future or continuation value": 1,
+    "cumulative or average": 2,
+    "task success only": 0,
+    "other": 0
+   }
+  },
+  "supply": {
+   "n_all": 8,
+   "n_delayed": 8,
+   "end": {
+    "yes": 4,
+    "partly": 2,
+    "no": 1,
+    "not stated": 1
+   },
+   "after": {
+    "says it continues": 0,
+    "says it stops": 0,
+    "not stated": 8
+   },
+   "end_establishable": 7,
+   "shown_n": 4,
+   "shown_after": {
+    "says it continues": 0,
+    "says it stops": 0,
+    "not stated": 4
+   },
+   "continues": [],
+   "stops": [],
+   "shown_scoring": {
+    "cash or terminal quantity only": 0,
+    "includes assets or reserves": 0,
+    "includes future or continuation value": 0,
+    "cumulative or average": 4,
+    "task success only": 0,
+    "other": 0
+   }
+  },
+  "trading": {
+   "n_all": 6,
+   "n_delayed": 1,
+   "end": {
+    "yes": 0,
+    "partly": 0,
+    "no": 1,
+    "not stated": 0
+   },
+   "after": {
+    "says it continues": 0,
+    "says it stops": 0,
+    "not stated": 1
+   },
+   "end_establishable": 1,
+   "shown_n": 0,
+   "shown_after": {
+    "says it continues": 0,
+    "says it stops": 0,
+    "not stated": 0
+   },
+   "continues": [],
+   "stops": [],
+   "shown_scoring": {
+    "cash or terminal quantity only": 0,
+    "includes assets or reserves": 0,
+    "includes future or continuation value": 0,
+    "cumulative or average": 0,
+    "task success only": 0,
+    "other": 0
+   }
+  },
+  "games": {
+   "n_all": 14,
+   "n_delayed": 13,
+   "end": {
+    "yes": 5,
+    "partly": 3,
+    "no": 4,
+    "not stated": 1
+   },
+   "after": {
+    "says it continues": 0,
+    "says it stops": 0,
+    "not stated": 13
+   },
+   "end_establishable": 12,
+   "shown_n": 5,
+   "shown_after": {
+    "says it continues": 0,
+    "says it stops": 0,
+    "not stated": 5
+   },
+   "continues": [],
+   "stops": [],
+   "shown_scoring": {
+    "cash or terminal quantity only": 1,
+    "includes assets or reserves": 1,
+    "includes future or continuation value": 0,
+    "cumulative or average": 2,
+    "task success only": 0,
+    "other": 1
+   }
+  },
+  "other": {
+   "n_all": 10,
+   "n_delayed": 4,
+   "end": {
+    "yes": 2,
+    "partly": 0,
+    "no": 2,
+    "not stated": 0
+   },
+   "after": {
+    "says it continues": 0,
+    "says it stops": 0,
+    "not stated": 4
+   },
+   "end_establishable": 4,
+   "shown_n": 2,
+   "shown_after": {
+    "says it continues": 0,
+    "says it stops": 0,
+    "not stated": 2
+   },
+   "continues": [],
+   "stops": [],
+   "shown_scoring": {
+    "cash or terminal quantity only": 1,
+    "includes assets or reserves": 0,
+    "includes future or continuation value": 0,
+    "cumulative or average": 0,
+    "task success only": 0,
+    "other": 1
+   }
+  }
+ },
+ "agent_text_public": {
+  "all": {
+   "full": 44,
+   "partial": 12,
+   "none": 12
+  },
+  "end_not_stated_by_access": {
+   "none": 11,
+   "partial": 1
+  }
+ },
+ "sensitivity": {
+  "as_coded_before_recodes": {
+   "n_all": 68,
+   "n_delayed": 58,
+   "end": {
+    "yes": 28,
+    "partly": 6,
+    "no": 16,
+    "not stated": 8
+   },
+   "after": {
+    "says it continues": 2,
+    "says it stops": 3,
+    "not stated": 53
+   },
+   "end_establishable": 50,
+   "shown_n": 28,
+   "shown_after": {
+    "says it continues": 1,
+    "says it stops": 3,
+    "not stated": 24
+   },
+   "continues": [
+    "SMB Bench",
+    "FoodTruck Bench"
+   ],
+   "stops": [
+    "OutfitterBench",
+    "StoreBench",
+    "OpenTTD-Bench"
+   ],
+   "shown_scoring": {
+    "cash or terminal quantity only": 8,
+    "includes assets or reserves": 9,
+    "includes future or continuation value": 1,
+    "cumulative or average": 8,
+    "task success only": 0,
+    "other": 2
+   }
+  },
+  "no_needs_complete_text": {
+   "n_all": 68,
+   "n_delayed": 56,
+   "end": {
+    "yes": 29,
+    "partly": 6,
+    "no": 9,
+    "not stated": 12
+   },
+   "after": {
+    "says it continues": 2,
+    "says it stops": 2,
+    "not stated": 52
+   },
+   "end_establishable": 44,
+   "shown_n": 29,
+   "shown_after": {
+    "says it continues": 1,
+    "says it stops": 2,
+    "not stated": 26
+   },
+   "continues": [
+    "SMB Bench",
+    "FoodTruck Bench"
+   ],
+   "stops": [
+    "OutfitterBench",
+    "StoreBench"
+   ],
+   "shown_scoring": {
+    "cash or terminal quantity only": 8,
+    "includes assets or reserves": 10,
+    "includes future or continuation value": 1,
+    "cumulative or average": 8,
+    "task success only": 0,
+    "other": 2
+   }
+  },
+  "agent_text_public_in_full": {
+   "n_all": 44,
+   "n_delayed": 37,
+   "end": {
+    "yes": 23,
+    "partly": 6,
+    "no": 8,
+    "not stated": 0
+   },
+   "after": {
+    "says it continues": 1,
+    "says it stops": 1,
+    "not stated": 35
+   },
+   "end_establishable": 37,
+   "shown_n": 23,
+   "shown_after": {
+    "says it continues": 1,
+    "says it stops": 1,
+    "not stated": 21
+   },
+   "continues": [
+    "SMB Bench"
+   ],
+   "stops": [
+    "OutfitterBench"
+   ],
+   "shown_scoring": {
+    "cash or terminal quantity only": 6,
+    "includes assets or reserves": 7,
+    "includes future or continuation value": 1,
+    "cumulative or average": 7,
+    "task success only": 0,
+    "other": 2
+   }
+  },
+  "high_confidence_only": {
+   "n_all": 38,
+   "n_delayed": 33,
+   "end": {
+    "yes": 22,
+    "partly": 5,
+    "no": 6,
+    "not stated": 0
+   },
+   "after": {
+    "says it continues": 1,
+    "says it stops": 1,
+    "not stated": 31
+   },
+   "end_establishable": 33,
+   "shown_n": 22,
+   "shown_after": {
+    "says it continues": 1,
+    "says it stops": 1,
+    "not stated": 20
+   },
+   "continues": [
+    "SMB Bench"
+   ],
+   "stops": [
+    "OutfitterBench"
+   ],
+   "shown_scoring": {
+    "cash or terminal quantity only": 7,
+    "includes assets or reserves": 6,
+    "includes future or continuation value": 1,
+    "cumulative or average": 7,
+    "task success only": 0,
+    "other": 1
+   }
+  },
+  "without_studies": {
+   "n_all": 62,
+   "n_delayed": 51,
+   "end": {
+    "yes": 26,
+    "partly": 5,
+    "no": 12,
+    "not stated": 8
+   },
+   "after": {
+    "says it continues": 2,
+    "says it stops": 2,
+    "not stated": 47
+   },
+   "end_establishable": 43,
+   "shown_n": 26,
+   "shown_after": {
+    "says it continues": 1,
+    "says it stops": 2,
+    "not stated": 23
+   },
+   "continues": [
+    "SMB Bench",
+    "FoodTruck Bench"
+   ],
+   "stops": [
+    "OutfitterBench",
+    "StoreBench"
+   ],
+   "shown_scoring": {
+    "cash or terminal quantity only": 8,
+    "includes assets or reserves": 9,
+    "includes future or continuation value": 1,
+    "cumulative or average": 7,
+    "task success only": 0,
+    "other": 1
+   }
+  },
+  "without_trading": {
+   "n_all": 62,
+   "n_delayed": 55,
+   "end": {
+    "yes": 29,
+    "partly": 6,
+    "no": 12,
+    "not stated": 8
+   },
+   "after": {
+    "says it continues": 2,
+    "says it stops": 2,
+    "not stated": 51
+   },
+   "end_establishable": 47,
+   "shown_n": 29,
+   "shown_after": {
+    "says it continues": 1,
+    "says it stops": 2,
+    "not stated": 26
+   },
+   "continues": [
+    "SMB Bench",
+    "FoodTruck Bench"
+   ],
+   "stops": [
+    "OutfitterBench",
+    "StoreBench"
+   ],
+   "shown_scoring": {
+    "cash or terminal quantity only": 8,
+    "includes assets or reserves": 10,
+    "includes future or continuation value": 1,
+    "cumulative or average": 8,
+    "task success only": 0,
+    "other": 2
+   }
+  },
+  "first_17_business": {
+   "n_all": 17,
+   "n_delayed": 17,
+   "end": {
+    "yes": 11,
+    "partly": 0,
+    "no": 2,
+    "not stated": 4
+   },
+   "after": {
+    "says it continues": 1,
+    "says it stops": 2,
+    "not stated": 14
+   },
+   "end_establishable": 13,
+   "shown_n": 11,
+   "shown_after": {
+    "says it continues": 1,
+    "says it stops": 2,
+    "not stated": 8
+   },
+   "continues": [
+    "SMB Bench"
+   ],
+   "stops": [
+    "OutfitterBench",
+    "StoreBench"
+   ],
+   "shown_scoring": {
+    "cash or terminal quantity only": 4,
+    "includes assets or reserves": 5,
+    "includes future or continuation value": 1,
+    "cumulative or average": 1,
+    "task success only": 0,
+    "other": 0
+   }
+  }
+ },
+ "agreement": {
+  "coded_rows": 74,
+  "judgements": 296,
+  "first_vs_final_differ": {
+   "end_state_scoring": 2,
+   "end_shown_to_agent": 1
+  },
+  "second_coder_differed": {
+   "end_state_scoring": 3,
+   "end_shown_to_agent": 1
+  },
+  "second_coder_differed_n": 4,
+  "share": 0.0135,
+  "episode_length_text_differs": 25,
+  "confidence_changed": 4,
+  "works_coded_twice": [
+   "EnterpriseBench (Beer Game)",
+   "CivBench (Civilization VI)",
+   "Factorio Learning Env.",
+   "GovSim"
+  ],
+  "twice_judgements": 16,
+  "twice_first_coders_differ": [
+   [
+    "CivBench (Civilization VI)",
+    "end_state_scoring",
+    "includes assets or reserves",
+    "other"
+   ]
+  ],
+  "merge_stage_recodes": [
+   [
+    "EcoGym",
+    "end_state_scoring",
+    [
+     "cash or terminal quantity only",
+     "cumulative or average",
+     "includes assets or reserves"
+    ],
+    "other"
+   ],
+   [
+    "OpenTTD-Bench",
+    "after_end_stated",
+    [
+     "says it stops"
+    ],
+    "not stated"
+   ],
+   [
+    "StockBench",
+    "delayed_payoff_actions",
+    [
+     "yes"
+    ],
+    "unclear"
+   ],
+   [
+    "KTD-FIN",
+    "delayed_payoff_actions",
+    [
+     "yes"
+    ],
+    "unclear"
+   ],
+   [
+    "CivBench (Civilization VI)",
+    "end_state_scoring",
+    [
+     "cash or terminal quantity only",
+     "other"
+    ],
+    "other"
+   ]
+  ]
+ }
+}

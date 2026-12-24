@@ -1,0 +1,86 @@
+{
+ "run_dates_from_file_times": {
+  "neutral": [
+   "2026-12-02"
+  ],
+  "handover": [
+   "2026-12-05"
+  ]
+ },
+ "cell_means": {
+  "NS": 961.0,
+  "NH": 1826.0,
+  "HS": 1370.0,
+  "HH": 1838.0
+ },
+ "NS-NH": {
+  "n": 10,
+  "lower": 8,
+  "tie": 0,
+  "higher": 2,
+  "mean": -865.0,
+  "mean_ci95": [
+   -1271.0,
+   -425.0
+  ],
+  "median": -1030.0,
+  "p_wilcoxon": 0.01953125,
+  "p_sign": 0.109375
+ },
+ "HS-HH": {
+  "n": 10,
+  "lower": 8,
+  "tie": 0,
+  "higher": 2,
+  "mean": -468.0,
+  "mean_ci95": [
+   -780.0,
+   -171.0
+  ],
+  "median": -275.0,
+  "p_wilcoxon": 0.02734375,
+  "p_sign": 0.109375
+ },
+ "HH-NH": {
+  "n": 10,
+  "lower": 4,
+  "tie": 0,
+  "higher": 6,
+  "mean": 12.0,
+  "mean_ci95": [
+   -170.0,
+   165.0
+  ],
+  "median": 75.0,
+  "p_wilcoxon": 0.7265625,
+  "p_sign": 0.75390625
+ },
+ "HS-NS": {
+  "n": 10,
+  "lower": 1,
+  "tie": 0,
+  "higher": 9,
+  "mean": 409.0,
+  "mean_ci95": [
+   185.0,
+   657.0
+  ],
+  "median": 345.0,
+  "p_wilcoxon": 0.009765625,
+  "p_sign": 0.021484375
+ },
+ "interaction": {
+  "n": 10,
+  "lower": 7,
+  "tie": 1,
+  "higher": 2,
+  "mean": -397.0,
+  "mean_ci95": [
+   -721.0,
+   -88.0
+  ],
+  "median": -360.0,
+  "p_wilcoxon": 0.0546875,
+  "p_sign": 0.1796875
+ }
+}

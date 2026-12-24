@@ -1,0 +1,26 @@
+# Oak Lane Store — week 12
+Cash $18,039.04 | credit drawn $0.00 of $15,000.00 (available $15,000.00, APR 9.7%)
+Covenant: current ratio 3.845 vs minimum 1.19, next test end of week 15
+Staff 2 (+0 joining), $313.00/week each, capacity 1136 units/week. Rent $1,805.00/week.
+## Products
+- A Candles: price $7.94, on hand 355 (avg cost 4.11), in transit 340, recent sales [362, 328, 108, 358, 313, 339, 339, 385]
+- B Olive oil: price $12.99, on hand 391 (avg cost 6.01), in transit 220, recent sales [227, 226, 228, 223, 229, 226, 208, 205]
+## Suppliers
+Late-payment ladder (every supplier): late fees -> credit hold -> cash in advance for 8 weeks -> dropped for good. A late invoice is one unpaid at the end of its due week; counts last 13 weeks.
+- S1 Acme Wholesale sells A at $4.11, lead 1w, min 340, net 4w
+- S2 Summit Goods sells B at $6.01, lead 1w, min 220, net 4w
+## Open purchase orders
+- PO-20 340 x A from S1, ETA week 12
+- PO-21 220 x B from S2, ETA week 12
+## Invoices owed
+- INV-17 S1 $1,479.60 due week 14
+- INV-18 S2 $1,382.30 due week 14
+- INV-19 S1 $1,438.50 due week 15
+- INV-20 S2 $1,382.30 due week 15
+## Inbox
+- M-21 from Acme Wholesale: Delivery PO-18
+  350 units of A delivered against PO-18.
+- M-22 from Summit Goods: Delivery PO-19
+  230 units of B delivered against PO-19.
+
+Your decisions for this week? End with the JSON action.

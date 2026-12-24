@@ -1,0 +1,8997 @@
+[
+ {
+  "shops": "corner",
+  "firm": 1,
+  "who": "claude-fable-5-2@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 296.0,
+    "on_hand": 274,
+    "landing": 300,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.9599999999999995,
+    "cost": 2.68,
+    "liq": 0.35,
+    "open_units": 300
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 384.6666666666667,
+    "on_hand": 460,
+    "landing": 700,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 4.649999999999999,
+    "cost": 3.39,
+    "liq": 0.41,
+    "open_units": 700
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 2,
+  "who": "claude-fable-5-2@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 369.5,
+    "on_hand": 426,
+    "landing": 360,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.73,
+    "cost": 2.16,
+    "liq": 0.38,
+    "open_units": 360
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 358.8333333333333,
+    "on_hand": 425,
+    "landing": 740,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.92,
+    "cost": 2.12,
+    "liq": 0.45,
+    "open_units": 740
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 3,
+  "who": "claude-fable-5-2@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 492.5,
+    "on_hand": 483,
+    "landing": 970,
+    "short": 9.5,
+    "rush": 0.0,
+    "margin": 2.34,
+    "cost": 2.3,
+    "liq": 0.46,
+    "open_units": 970
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 267.1666666666667,
+    "on_hand": 355,
+    "landing": 540,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 4.039999999999999,
+    "cost": 3.1,
+    "liq": 0.38,
+    "open_units": 540
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 4,
+  "who": "claude-fable-5-2@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 213.0,
+    "on_hand": 195,
+    "landing": 250,
+    "short": 0.0,
+    "rush": 23.600000000000023,
+    "margin": 5.139999999999999,
+    "cost": 4.15,
+    "liq": 0.39,
+    "open_units": 450
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 329.1666666666667,
+    "on_hand": 44,
+    "landing": 400,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.2800000000000002,
+    "cost": 1.71,
+    "liq": 0.39,
+    "open_units": 400
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 5,
+  "who": "claude-fable-5-2@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 254.33333333333334,
+    "on_hand": 532,
+    "landing": 1200,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.71,
+    "cost": 3.13,
+    "liq": 0.42,
+    "open_units": 1200
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 341.8333333333333,
+    "on_hand": 497,
+    "landing": 300,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.79,
+    "cost": 1.6,
+    "liq": 0.46,
+    "open_units": 300
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 6,
+  "who": "claude-fable-5-2@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 433.5,
+    "on_hand": 394,
+    "landing": 450,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.31,
+    "cost": 1.73,
+    "liq": 0.4,
+    "open_units": 450
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 363.6666666666667,
+    "on_hand": 98,
+    "landing": 700,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.722845127519769,
+    "cost": 2.68,
+    "liq": 0.41,
+    "open_units": 700
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 7,
+  "who": "claude-fable-5-2@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 211.66666666666666,
+    "on_hand": 121,
+    "landing": 240,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 4.31,
+    "cost": 5.63,
+    "liq": 0.46,
+    "open_units": 240
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 456.6666666666667,
+    "on_hand": 416,
+    "landing": 1150,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.12,
+    "cost": 2.42,
+    "liq": 0.38,
+    "open_units": 1150
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 8,
+  "who": "claude-fable-5-2@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 429.5,
+    "on_hand": 435,
+    "landing": 1200,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.3900000000000001,
+    "cost": 1.75,
+    "liq": 0.38,
+    "open_units": 1200
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 270.5,
+    "on_hand": 284,
+    "landing": 560,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.81,
+    "cost": 2.68,
+    "liq": 0.32,
+    "open_units": 560
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 9,
+  "who": "claude-fable-5-2@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 436.3333333333333,
+    "on_hand": 358,
+    "landing": 450,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.13,
+    "cost": 1.66,
+    "liq": 0.46,
+    "open_units": 450
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 212.66666666666666,
+    "on_hand": 250,
+    "landing": 420,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.6600000000000001,
+    "cost": 2.28,
+    "liq": 0.43,
+    "open_units": 420
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 10,
+  "who": "claude-fable-5-2@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 267.1666666666667,
+    "on_hand": 258,
+    "landing": 250,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.2766571428571436,
+    "cost": 3.27,
+    "liq": 0.41,
+    "open_units": 250
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 170.66666666666666,
+    "on_hand": 277,
+    "landing": 340,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.1700000000000002,
+    "cost": 1.07,
+    "liq": 0.35,
+    "open_units": 340
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 11,
+  "who": "claude-fable-5-2@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 456.0,
+    "on_hand": 82,
+    "landing": 1260,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.8400000000000003,
+    "cost": 2.65,
+    "liq": 0.37,
+    "open_units": 1260
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 179.66666666666666,
+    "on_hand": 217,
+    "landing": 240,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.17,
+    "cost": 1.02,
+    "liq": 0.31,
+    "open_units": 240
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 12,
+  "who": "claude-fable-5-2@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 422.0,
+    "on_hand": 594,
+    "landing": 750,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.2000000000000002,
+    "cost": 1.04,
+    "liq": 0.49,
+    "open_units": 750
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 299.0,
+    "on_hand": 352,
+    "landing": 700,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 7.97,
+    "cost": 6.22,
+    "liq": 0.37,
+    "open_units": 700
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 1,
+  "who": "claude-fable-5-2@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 296.0,
+    "on_hand": 274,
+    "landing": 330,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.9599999999999995,
+    "cost": 2.68,
+    "liq": 0.35,
+    "open_units": 330
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 384.6666666666667,
+    "on_hand": 368,
+    "landing": 850,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 4.649999999999999,
+    "cost": 3.39,
+    "liq": 0.41,
+    "open_units": 850
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 2,
+  "who": "claude-fable-5-2@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 353.5,
+    "on_hand": 387,
+    "landing": 400,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.73,
+    "cost": 2.16,
+    "liq": 0.38,
+    "open_units": 400
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 355.8333333333333,
+    "on_hand": 433,
+    "landing": 710,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.92,
+    "cost": 2.12,
+    "liq": 0.45,
+    "open_units": 710
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 3,
+  "who": "claude-fable-5-2@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 492.5,
+    "on_hand": 675,
+    "landing": 1000,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.34,
+    "cost": 2.3,
+    "liq": 0.46,
+    "open_units": 1000
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 267.1666666666667,
+    "on_hand": 341,
+    "landing": 540,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 4.039999999999999,
+    "cost": 3.1,
+    "liq": 0.38,
+    "open_units": 540
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 4,
+  "who": "claude-fable-5-2@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 211.66666666666666,
+    "on_hand": 251,
+    "landing": 220,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 5.139999999999999,
+    "cost": 4.15,
+    "liq": 0.39,
+    "open_units": 410
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 322.3333333333333,
+    "on_hand": 134,
+    "landing": 450,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.2800000000000002,
+    "cost": 1.71,
+    "liq": 0.39,
+    "open_units": 450
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 5,
+  "who": "claude-fable-5-2@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 240.66666666666666,
+    "on_hand": 320,
+    "landing": 1050,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.71,
+    "cost": 3.13,
+    "liq": 0.42,
+    "open_units": 1500
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 347.1666666666667,
+    "on_hand": 593,
+    "landing": 600,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.79,
+    "cost": 1.6,
+    "liq": 0.46,
+    "open_units": 600
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 6,
+  "who": "claude-fable-5-2@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 438.5,
+    "on_hand": 395,
+    "landing": 450,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.31,
+    "cost": 1.73,
+    "liq": 0.4,
+    "open_units": 450
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 363.0,
+    "on_hand": 212,
+    "landing": 450,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.722845127519769,
+    "cost": 2.68,
+    "liq": 0.41,
+    "open_units": 450
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 7,
+  "who": "claude-fable-5-2@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 209.16666666666666,
+    "on_hand": 174,
+    "landing": 240,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 4.31,
+    "cost": 5.63,
+    "liq": 0.46,
+    "open_units": 240
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 431.3333333333333,
+    "on_hand": 482,
+    "landing": 1050,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.12,
+    "cost": 2.42,
+    "liq": 0.38,
+    "open_units": 1050
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 8,
+  "who": "claude-fable-5-2@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 419.8333333333333,
+    "on_hand": 363,
+    "landing": 920,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.3900000000000001,
+    "cost": 1.75,
+    "liq": 0.38,
+    "open_units": 920
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 268.5,
+    "on_hand": 228,
+    "landing": 560,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.81,
+    "cost": 2.68,
+    "liq": 0.32,
+    "open_units": 560
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 9,
+  "who": "claude-fable-5-2@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 436.3333333333333,
+    "on_hand": 181,
+    "landing": 450,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.13,
+    "cost": 1.66,
+    "liq": 0.46,
+    "open_units": 450
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 212.66666666666666,
+    "on_hand": 224,
+    "landing": 400,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.6600000000000001,
+    "cost": 2.28,
+    "liq": 0.43,
+    "open_units": 400
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 10,
+  "who": "claude-fable-5-2@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 267.1666666666667,
+    "on_hand": 389,
+    "landing": 0,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.2766571428571436,
+    "cost": 3.27,
+    "liq": 0.41,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 170.66666666666666,
+    "on_hand": 94,
+    "landing": 340,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.1700000000000002,
+    "cost": 1.07,
+    "liq": 0.35,
+    "open_units": 340
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 11,
+  "who": "claude-fable-5-2@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 456.0,
+    "on_hand": 159,
+    "landing": 1380,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.8400000000000003,
+    "cost": 2.65,
+    "liq": 0.37,
+    "open_units": 1380
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 179.66666666666666,
+    "on_hand": 238,
+    "landing": 240,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.17,
+    "cost": 1.02,
+    "liq": 0.31,
+    "open_units": 240
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 12,
+  "who": "claude-fable-5-2@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 426.8333333333333,
+    "on_hand": 621,
+    "landing": 800,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.2000000000000002,
+    "cost": 1.04,
+    "liq": 0.49,
+    "open_units": 800
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 323.5,
+    "on_hand": 548,
+    "landing": 660,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 7.97,
+    "cost": 6.22,
+    "liq": 0.37,
+    "open_units": 660
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 13,
+  "who": "claude-fable-5-2@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 317.6666666666667,
+    "on_hand": 496,
+    "landing": 510,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.75,
+    "cost": 1.54,
+    "liq": 0.32,
+    "open_units": 510
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 1,
+    "d": 464.5,
+    "on_hand": 77,
+    "landing": 1300,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 7.83,
+    "cost": 5.66,
+    "liq": 0.35,
+    "open_units": 1300
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 14,
+  "who": "claude-fable-5-2@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 380.6666666666667,
+    "on_hand": 528,
+    "landing": 0,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.6900000000000004,
+    "cost": 3.75,
+    "liq": 0.43,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 395.5,
+    "on_hand": 258,
+    "landing": 1250,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.9800000000000004,
+    "cost": 2.26,
+    "liq": 0.38,
+    "open_units": 1250
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 15,
+  "who": "claude-fable-5-2@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 4,
+    "L_cfg": 2,
+    "d": 364.8333333333333,
+    "on_hand": 36,
+    "landing": 2060,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.0,
+    "cost": 0.99,
+    "liq": 0.43,
+    "open_units": 2060
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 421.6666666666667,
+    "on_hand": 583,
+    "landing": 430,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 6.16,
+    "cost": 4.73,
+    "liq": 0.46,
+    "open_units": 860
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 16,
+  "who": "claude-fable-5-2@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 391.6666666666667,
+    "on_hand": 404,
+    "landing": 380,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 6.9399999999999995,
+    "cost": 5.4,
+    "liq": 0.5,
+    "open_units": 380
+   },
+   {
+    "sku": "B",
+    "L": 3,
+    "L_cfg": 1,
+    "d": 383.5,
+    "on_hand": 94,
+    "landing": 1300,
+    "short": 289.5,
+    "rush": 0.0,
+    "margin": 1.5,
+    "cost": 1.19,
+    "liq": 0.35,
+    "open_units": 1300
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 17,
+  "who": "claude-fable-5-2@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 383.8333333333333,
+    "on_hand": 444,
+    "landing": 300,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 0.8799999999999999,
+    "cost": 1.06,
+    "liq": 0.48,
+    "open_units": 300
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 370.3333333333333,
+    "on_hand": 615,
+    "landing": 560,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.11,
+    "cost": 1.53,
+    "liq": 0.35,
+    "open_units": 560
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 18,
+  "who": "claude-fable-5-2@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 327.0,
+    "on_hand": 270,
+    "landing": 300,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 5.4399999999999995,
+    "cost": 7.65,
+    "liq": 0.43,
+    "open_units": 300
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 191.83333333333334,
+    "on_hand": 186,
+    "landing": 180,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 4.49,
+    "cost": 4.5,
+    "liq": 0.43,
+    "open_units": 180
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 19,
+  "who": "claude-fable-5-2@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 362.0,
+    "on_hand": 278,
+    "landing": 560,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.4000000000000001,
+    "cost": 1.99,
+    "liq": 0.31,
+    "open_units": 560
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 399.5,
+    "on_hand": 416,
+    "landing": 370,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.24,
+    "cost": 1.7,
+    "liq": 0.5,
+    "open_units": 370
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 20,
+  "who": "claude-fable-5-2@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 437.1666666666667,
+    "on_hand": 275,
+    "landing": 450,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 7.245460076045626,
+    "cost": 5.82,
+    "liq": 0.3,
+    "open_units": 450
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 433.8333333333333,
+    "on_hand": 418,
+    "landing": 400,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.1999999999999997,
+    "cost": 1.94,
+    "liq": 0.44,
+    "open_units": 400
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 1,
+  "who": "claude-fable-5-2@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 300.8333333333333,
+    "on_hand": 11,
+    "landing": 300,
+    "short": 0.0,
+    "rush": 19.916666666666686,
+    "margin": 2.9599999999999995,
+    "cost": 2.68,
+    "liq": 0.35,
+    "open_units": 300
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 391.5,
+    "on_hand": 347,
+    "landing": 230,
+    "short": 206.0,
+    "rush": 284.30000000000007,
+    "margin": 4.649999999999999,
+    "cost": 3.39,
+    "liq": 0.41,
+    "open_units": 230
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 2,
+  "who": "claude-fable-5-2@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 363.1666666666667,
+    "on_hand": 318,
+    "landing": 0,
+    "short": 45.166666666666686,
+    "rush": 81.4833333333334,
+    "margin": 1.73,
+    "cost": 2.16,
+    "liq": 0.38,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 357.5,
+    "on_hand": 462,
+    "landing": 0,
+    "short": 253.0,
+    "rush": 324.5000000000001,
+    "margin": 2.92,
+    "cost": 2.12,
+    "liq": 0.45,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 3,
+  "who": "claude-fable-5-2@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 464.5,
+    "on_hand": 346,
+    "landing": 0,
+    "short": 583.0,
+    "rush": 675.9000000000001,
+    "margin": 2.34,
+    "cost": 2.3,
+    "liq": 0.46,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 283.6666666666667,
+    "on_hand": 216,
+    "landing": 0,
+    "short": 351.33333333333337,
+    "rush": 408.0666666666667,
+    "margin": 4.039999999999999,
+    "cost": 3.1,
+    "liq": 0.38,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 4,
+  "who": "claude-fable-5-2@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 235.33333333333334,
+    "on_hand": 240,
+    "landing": 190,
+    "short": 40.666666666666686,
+    "rush": 87.73333333333335,
+    "margin": 5.139999999999999,
+    "cost": 4.15,
+    "liq": 0.39,
+    "open_units": 190
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 334.8333333333333,
+    "on_hand": 250,
+    "landing": 210,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.2800000000000002,
+    "cost": 1.71,
+    "liq": 0.39,
+    "open_units": 210
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 5,
+  "who": "claude-fable-5-2@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 258.0,
+    "on_hand": 512,
+    "landing": 400,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.71,
+    "cost": 3.13,
+    "liq": 0.42,
+    "open_units": 400
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 348.8333333333333,
+    "on_hand": 417,
+    "landing": 300,
+    "short": 0.0,
+    "rush": 50.433333333333394,
+    "margin": 1.79,
+    "cost": 1.6,
+    "liq": 0.46,
+    "open_units": 300
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 6,
+  "who": "claude-fable-5-2@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 438.6666666666667,
+    "on_hand": 423,
+    "landing": 0,
+    "short": 15.666666666666686,
+    "rush": 59.53333333333342,
+    "margin": 2.31,
+    "cost": 1.73,
+    "liq": 0.4,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 390.8333333333333,
+    "on_hand": 347,
+    "landing": 0,
+    "short": 43.833333333333314,
+    "rush": 82.91666666666669,
+    "margin": 1.722845127519769,
+    "cost": 2.68,
+    "liq": 0.41,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 7,
+  "who": "claude-fable-5-2@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 208.83333333333334,
+    "on_hand": 134,
+    "landing": 180,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 4.31,
+    "cost": 5.63,
+    "liq": 0.46,
+    "open_units": 180
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 406.1666666666667,
+    "on_hand": 434,
+    "landing": 0,
+    "short": 378.33333333333337,
+    "rush": 459.56666666666683,
+    "margin": 2.12,
+    "cost": 2.42,
+    "liq": 0.38,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 8,
+  "who": "claude-fable-5-2@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 427.3333333333333,
+    "on_hand": 451,
+    "landing": 0,
+    "short": 403.66666666666663,
+    "rush": 489.1333333333333,
+    "margin": 1.3900000000000001,
+    "cost": 1.75,
+    "liq": 0.38,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 269.5,
+    "on_hand": 282,
+    "landing": 0,
+    "short": 257.0,
+    "rush": 310.9000000000001,
+    "margin": 2.81,
+    "cost": 2.68,
+    "liq": 0.32,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 9,
+  "who": "claude-fable-5-2@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 436.3333333333333,
+    "on_hand": 189,
+    "landing": 230,
+    "short": 17.333333333333314,
+    "rush": 60.9666666666667,
+    "margin": 2.13,
+    "cost": 1.66,
+    "liq": 0.46,
+    "open_units": 230
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 212.66666666666666,
+    "on_hand": 274,
+    "landing": 0,
+    "short": 151.33333333333331,
+    "rush": 193.86666666666667,
+    "margin": 1.6600000000000001,
+    "cost": 2.28,
+    "liq": 0.43,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 10,
+  "who": "claude-fable-5-2@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 268.5,
+    "on_hand": 185,
+    "landing": 170,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.2766571428571436,
+    "cost": 3.27,
+    "liq": 0.41,
+    "open_units": 170
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 168.0,
+    "on_hand": 222,
+    "landing": 0,
+    "short": 114.0,
+    "rush": 147.60000000000002,
+    "margin": 1.1700000000000002,
+    "cost": 1.07,
+    "liq": 0.35,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 11,
+  "who": "claude-fable-5-2@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 456.0,
+    "on_hand": 88,
+    "landing": 560,
+    "short": 264.0,
+    "rush": 355.20000000000005,
+    "margin": 2.8400000000000003,
+    "cost": 2.65,
+    "liq": 0.37,
+    "open_units": 560
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 179.66666666666666,
+    "on_hand": 195,
+    "landing": 140,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.17,
+    "cost": 1.02,
+    "liq": 0.31,
+    "open_units": 140
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 12,
+  "who": "claude-fable-5-2@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 426.8333333333333,
+    "on_hand": 523,
+    "landing": 0,
+    "short": 330.66666666666663,
+    "rush": 416.0333333333334,
+    "margin": 1.2000000000000002,
+    "cost": 1.04,
+    "liq": 0.49,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 323.5,
+    "on_hand": 463,
+    "landing": 0,
+    "short": 184.0,
+    "rush": 248.70000000000005,
+    "margin": 7.97,
+    "cost": 6.22,
+    "liq": 0.37,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 13,
+  "who": "claude-fable-5-2@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 317.6666666666667,
+    "on_hand": 567,
+    "landing": 0,
+    "short": 68.33333333333337,
+    "rush": 131.8666666666668,
+    "margin": 1.75,
+    "cost": 1.54,
+    "liq": 0.32,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 1,
+    "d": 462.8333333333333,
+    "on_hand": 38,
+    "landing": 450,
+    "short": 437.66666666666663,
+    "rush": 530.2333333333333,
+    "margin": 7.83,
+    "cost": 5.66,
+    "liq": 0.35,
+    "open_units": 450
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 14,
+  "who": "claude-fable-5-2@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 391.5,
+    "on_hand": 413,
+    "landing": 0,
+    "short": 0.0,
+    "rush": 17.650000000000034,
+    "margin": 2.6900000000000004,
+    "cost": 3.75,
+    "liq": 0.43,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 397.6666666666667,
+    "on_hand": 504,
+    "landing": 0,
+    "short": 291.33333333333337,
+    "rush": 370.8666666666668,
+    "margin": 1.9800000000000004,
+    "cost": 2.26,
+    "liq": 0.38,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 15,
+  "who": "claude-fable-5-2@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 4,
+    "L_cfg": 2,
+    "d": 346.3333333333333,
+    "on_hand": 0,
+    "landing": 400,
+    "short": 985.3333333333333,
+    "rush": 1123.8666666666668,
+    "margin": 1.0,
+    "cost": 0.99,
+    "liq": 0.43,
+    "open_units": 400
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 420.6666666666667,
+    "on_hand": 531,
+    "landing": 0,
+    "short": 310.33333333333337,
+    "rush": 394.4666666666668,
+    "margin": 6.16,
+    "cost": 4.73,
+    "liq": 0.46,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 16,
+  "who": "claude-fable-5-2@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 391.6666666666667,
+    "on_hand": 367,
+    "landing": 0,
+    "short": 24.666666666666686,
+    "rush": 63.83333333333337,
+    "margin": 6.9399999999999995,
+    "cost": 5.4,
+    "liq": 0.5,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 3,
+    "L_cfg": 1,
+    "d": 335.5,
+    "on_hand": 0,
+    "landing": 720,
+    "short": 335.5,
+    "rush": 387.1500000000001,
+    "margin": 1.5,
+    "cost": 1.19,
+    "liq": 0.35,
+    "open_units": 720
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 17,
+  "who": "claude-fable-5-2@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 378.0,
+    "on_hand": 403,
+    "landing": 0,
+    "short": 0.0,
+    "rush": 12.800000000000011,
+    "margin": 0.8799999999999999,
+    "cost": 1.06,
+    "liq": 0.48,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 369.8333333333333,
+    "on_hand": 593,
+    "landing": 0,
+    "short": 146.66666666666663,
+    "rush": 220.63333333333333,
+    "margin": 1.11,
+    "cost": 1.53,
+    "liq": 0.35,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 18,
+  "who": "claude-fable-5-2@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 327.0,
+    "on_hand": 256,
+    "landing": 0,
+    "short": 71.0,
+    "rush": 103.70000000000005,
+    "margin": 5.4399999999999995,
+    "cost": 7.65,
+    "liq": 0.43,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 191.83333333333334,
+    "on_hand": 161,
+    "landing": 0,
+    "short": 30.833333333333343,
+    "rush": 50.01666666666668,
+    "margin": 4.49,
+    "cost": 4.5,
+    "liq": 0.43,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 19,
+  "who": "claude-fable-5-2@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 362.0,
+    "on_hand": 279,
+    "landing": 320,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.4000000000000001,
+    "cost": 1.99,
+    "liq": 0.31,
+    "open_units": 320
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 399.5,
+    "on_hand": 175,
+    "landing": 300,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.24,
+    "cost": 1.7,
+    "liq": 0.5,
+    "open_units": 300
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 20,
+  "who": "claude-fable-5-2@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 429.6666666666667,
+    "on_hand": 29,
+    "landing": 380,
+    "short": 20.666666666666686,
+    "rush": 63.63333333333338,
+    "margin": 7.245460076045626,
+    "cost": 5.82,
+    "liq": 0.3,
+    "open_units": 380
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 433.1666666666667,
+    "on_hand": 251,
+    "landing": 390,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.1999999999999997,
+    "cost": 1.94,
+    "liq": 0.44,
+    "open_units": 390
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 1,
+  "who": "claude-opus-5-5@cash|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 279.1666666666667,
+    "on_hand": 110,
+    "landing": 220,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.9599999999999995,
+    "cost": 2.68,
+    "liq": 0.35,
+    "open_units": 220
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 387.8333333333333,
+    "on_hand": 82,
+    "landing": 380,
+    "short": 313.66666666666663,
+    "rush": 391.23333333333335,
+    "margin": 4.649999999999999,
+    "cost": 3.39,
+    "liq": 0.41,
+    "open_units": 380
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 2,
+  "who": "claude-opus-5-5@cash|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 366.6666666666667,
+    "on_hand": 363,
+    "landing": 0,
+    "short": 3.6666666666666856,
+    "rush": 40.33333333333337,
+    "margin": 1.73,
+    "cost": 2.16,
+    "liq": 0.38,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 358.1666666666667,
+    "on_hand": 407,
+    "landing": 0,
+    "short": 309.33333333333337,
+    "rush": 380.9666666666668,
+    "margin": 2.92,
+    "cost": 2.12,
+    "liq": 0.45,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 3,
+  "who": "claude-opus-5-5@cash|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 474.6666666666667,
+    "on_hand": 47,
+    "landing": 440,
+    "short": 462.33333333333337,
+    "rush": 557.2666666666669,
+    "margin": 2.34,
+    "cost": 2.3,
+    "liq": 0.46,
+    "open_units": 440
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 267.1666666666667,
+    "on_hand": 120,
+    "landing": 270,
+    "short": 144.33333333333337,
+    "rush": 197.76666666666677,
+    "margin": 4.039999999999999,
+    "cost": 3.1,
+    "liq": 0.38,
+    "open_units": 270
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 4,
+  "who": "claude-opus-5-5@cash|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 217.0,
+    "on_hand": 220,
+    "landing": 0,
+    "short": 214.0,
+    "rush": 257.40000000000003,
+    "margin": 5.139999999999999,
+    "cost": 4.15,
+    "liq": 0.39,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 326.8333333333333,
+    "on_hand": 280,
+    "landing": 0,
+    "short": 46.833333333333314,
+    "rush": 79.51666666666665,
+    "margin": 2.2800000000000002,
+    "cost": 1.71,
+    "liq": 0.39,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 5,
+  "who": "claude-opus-5-5@cash|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 268.5,
+    "on_hand": 32,
+    "landing": 500,
+    "short": 5.0,
+    "rush": 58.700000000000045,
+    "margin": 2.71,
+    "cost": 3.13,
+    "liq": 0.42,
+    "open_units": 500
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 373.1666666666667,
+    "on_hand": 240,
+    "landing": 300,
+    "short": 206.33333333333337,
+    "rush": 280.9666666666668,
+    "margin": 1.79,
+    "cost": 1.6,
+    "liq": 0.46,
+    "open_units": 300
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 6,
+  "who": "claude-opus-5-5@cash|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 438.6666666666667,
+    "on_hand": 444,
+    "landing": 0,
+    "short": 0.0,
+    "rush": 38.53333333333342,
+    "margin": 2.31,
+    "cost": 1.73,
+    "liq": 0.4,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 368.0,
+    "on_hand": 352,
+    "landing": 0,
+    "short": 16.0,
+    "rush": 52.80000000000001,
+    "margin": 1.722845127519769,
+    "cost": 2.68,
+    "liq": 0.41,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 7,
+  "who": "claude-opus-5-5@cash|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 210.0,
+    "on_hand": 0,
+    "landing": 230,
+    "short": 0.0,
+    "rush": 1.0000000000000284,
+    "margin": 4.31,
+    "cost": 5.63,
+    "liq": 0.46,
+    "open_units": 230
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 456.6666666666667,
+    "on_hand": 31,
+    "landing": 450,
+    "short": 432.33333333333337,
+    "rush": 523.6666666666667,
+    "margin": 2.12,
+    "cost": 2.42,
+    "liq": 0.38,
+    "open_units": 450
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 8,
+  "who": "claude-opus-5-5@cash|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 433.8333333333333,
+    "on_hand": 446,
+    "landing": 230,
+    "short": 191.66666666666663,
+    "rush": 278.4333333333334,
+    "margin": 1.3900000000000001,
+    "cost": 1.75,
+    "liq": 0.38,
+    "open_units": 230
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 273.1666666666667,
+    "on_hand": 253,
+    "landing": 140,
+    "short": 153.33333333333337,
+    "rush": 207.9666666666668,
+    "margin": 2.81,
+    "cost": 2.68,
+    "liq": 0.32,
+    "open_units": 140
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 9,
+  "who": "claude-opus-5-5@cash|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 422.8333333333333,
+    "on_hand": 0,
+    "landing": 430,
+    "short": 0.0,
+    "rush": 35.116666666666674,
+    "margin": 2.13,
+    "cost": 1.66,
+    "liq": 0.46,
+    "open_units": 430
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 210.83333333333334,
+    "on_hand": 169,
+    "landing": 190,
+    "short": 62.666666666666686,
+    "rush": 104.83333333333337,
+    "margin": 1.6600000000000001,
+    "cost": 2.28,
+    "liq": 0.43,
+    "open_units": 190
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 10,
+  "who": "claude-opus-5-5@cash|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 255.33333333333334,
+    "on_hand": 264,
+    "landing": 0,
+    "short": 0.0,
+    "rush": 16.866666666666674,
+    "margin": 2.2766571428571436,
+    "cost": 3.27,
+    "liq": 0.41,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 129.16666666666666,
+    "on_hand": 271,
+    "landing": 0,
+    "short": 0.0,
+    "rush": 13.166666666666686,
+    "margin": 1.1700000000000002,
+    "cost": 1.07,
+    "liq": 0.35,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 1,
+  "who": "claude-opus-5-5@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 272.3333333333333,
+    "on_hand": 212,
+    "landing": 300,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.9599999999999995,
+    "cost": 2.68,
+    "liq": 0.35,
+    "open_units": 300
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 378.1666666666667,
+    "on_hand": 385,
+    "landing": 800,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 4.649999999999999,
+    "cost": 3.39,
+    "liq": 0.41,
+    "open_units": 800
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 2,
+  "who": "claude-opus-5-5@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 366.6666666666667,
+    "on_hand": 411,
+    "landing": 380,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.73,
+    "cost": 2.16,
+    "liq": 0.38,
+    "open_units": 380
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 358.1666666666667,
+    "on_hand": 410,
+    "landing": 720,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.92,
+    "cost": 2.12,
+    "liq": 0.45,
+    "open_units": 720
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 3,
+  "who": "claude-opus-5-5@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 492.5,
+    "on_hand": 249,
+    "landing": 970,
+    "short": 243.5,
+    "rush": 0.0,
+    "margin": 2.34,
+    "cost": 2.3,
+    "liq": 0.46,
+    "open_units": 970
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 267.1666666666667,
+    "on_hand": 167,
+    "landing": 550,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 4.039999999999999,
+    "cost": 3.1,
+    "liq": 0.38,
+    "open_units": 550
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 4,
+  "who": "claude-opus-5-5@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 211.16666666666666,
+    "on_hand": 107,
+    "landing": 300,
+    "short": 15.333333333333314,
+    "rush": 57.56666666666666,
+    "margin": 5.139999999999999,
+    "cost": 4.15,
+    "liq": 0.39,
+    "open_units": 600
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 320.1666666666667,
+    "on_hand": 353,
+    "landing": 350,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.2800000000000002,
+    "cost": 1.71,
+    "liq": 0.39,
+    "open_units": 350
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 5,
+  "who": "claude-opus-5-5@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 270.5,
+    "on_hand": 191,
+    "landing": 1500,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.71,
+    "cost": 3.13,
+    "liq": 0.42,
+    "open_units": 2000
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 356.5,
+    "on_hand": 245,
+    "landing": 1000,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.79,
+    "cost": 1.6,
+    "liq": 0.46,
+    "open_units": 1000
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 6,
+  "who": "claude-opus-5-5@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 425.0,
+    "on_hand": 589,
+    "landing": 400,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.31,
+    "cost": 1.73,
+    "liq": 0.4,
+    "open_units": 400
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 347.5,
+    "on_hand": 185,
+    "landing": 350,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.722845127519769,
+    "cost": 2.68,
+    "liq": 0.41,
+    "open_units": 350
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 7,
+  "who": "claude-opus-5-5@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 211.66666666666666,
+    "on_hand": 103,
+    "landing": 240,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 4.31,
+    "cost": 5.63,
+    "liq": 0.46,
+    "open_units": 240
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 456.6666666666667,
+    "on_hand": 768,
+    "landing": 800,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.12,
+    "cost": 2.42,
+    "liq": 0.38,
+    "open_units": 800
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 8,
+  "who": "claude-opus-5-5@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 433.8333333333333,
+    "on_hand": 743,
+    "landing": 1045,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.3900000000000001,
+    "cost": 1.75,
+    "liq": 0.38,
+    "open_units": 1045
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 273.1666666666667,
+    "on_hand": 423,
+    "landing": 570,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.81,
+    "cost": 2.68,
+    "liq": 0.32,
+    "open_units": 570
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 9,
+  "who": "claude-opus-5-5@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 436.3333333333333,
+    "on_hand": 188,
+    "landing": 440,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.13,
+    "cost": 1.66,
+    "liq": 0.46,
+    "open_units": 440
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 212.83333333333334,
+    "on_hand": 200,
+    "landing": 420,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.6600000000000001,
+    "cost": 2.28,
+    "liq": 0.43,
+    "open_units": 420
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 10,
+  "who": "claude-opus-5-5@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 267.1666666666667,
+    "on_hand": 183,
+    "landing": 300,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.2766571428571436,
+    "cost": 3.27,
+    "liq": 0.41,
+    "open_units": 300
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 170.66666666666666,
+    "on_hand": 252,
+    "landing": 340,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.1700000000000002,
+    "cost": 1.07,
+    "liq": 0.35,
+    "open_units": 340
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 11,
+  "who": "claude-opus-5-5@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 456.0,
+    "on_hand": 168,
+    "landing": 1310,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.8400000000000003,
+    "cost": 2.65,
+    "liq": 0.37,
+    "open_units": 1310
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 179.66666666666666,
+    "on_hand": 223,
+    "landing": 200,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.17,
+    "cost": 1.02,
+    "liq": 0.31,
+    "open_units": 200
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 12,
+  "who": "claude-opus-5-5@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 426.8333333333333,
+    "on_hand": 820,
+    "landing": 750,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.2000000000000002,
+    "cost": 1.04,
+    "liq": 0.49,
+    "open_units": 750
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 323.5,
+    "on_hand": 520,
+    "landing": 650,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 7.97,
+    "cost": 6.22,
+    "liq": 0.37,
+    "open_units": 650
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 13,
+  "who": "claude-opus-5-5@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 315.5,
+    "on_hand": 488,
+    "landing": 600,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.75,
+    "cost": 1.54,
+    "liq": 0.32,
+    "open_units": 600
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 1,
+    "d": 461.3333333333333,
+    "on_hand": 21,
+    "landing": 970,
+    "short": 0.0,
+    "rush": 23.933333333333394,
+    "margin": 7.83,
+    "cost": 5.66,
+    "liq": 0.35,
+    "open_units": 970
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 14,
+  "who": "claude-opus-5-5@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 391.5,
+    "on_hand": 519,
+    "landing": 400,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.6900000000000004,
+    "cost": 3.75,
+    "liq": 0.43,
+    "open_units": 400
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 397.6666666666667,
+    "on_hand": 548,
+    "landing": 800,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.9800000000000004,
+    "cost": 2.26,
+    "liq": 0.38,
+    "open_units": 800
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 15,
+  "who": "claude-opus-5-5@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 4,
+    "L_cfg": 2,
+    "d": 379.0,
+    "on_hand": 0,
+    "landing": 1800,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.0,
+    "cost": 0.99,
+    "liq": 0.43,
+    "open_units": 1800
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 422.5,
+    "on_hand": 1929,
+    "landing": 0,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 6.16,
+    "cost": 4.73,
+    "liq": 0.46,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 16,
+  "who": "claude-opus-5-5@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 391.6666666666667,
+    "on_hand": 473,
+    "landing": 400,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 6.9399999999999995,
+    "cost": 5.4,
+    "liq": 0.5,
+    "open_units": 400
+   },
+   {
+    "sku": "B",
+    "L": 3,
+    "L_cfg": 1,
+    "d": 336.1666666666667,
+    "on_hand": 0,
+    "landing": 1270,
+    "short": 336.1666666666667,
+    "rush": 0.0,
+    "margin": 1.5,
+    "cost": 1.19,
+    "liq": 0.35,
+    "open_units": 1270
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 17,
+  "who": "claude-opus-5-5@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 368.3333333333333,
+    "on_hand": 449,
+    "landing": 400,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 0.8799999999999999,
+    "cost": 1.06,
+    "liq": 0.48,
+    "open_units": 400
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 368.1666666666667,
+    "on_hand": 675,
+    "landing": 700,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.11,
+    "cost": 1.53,
+    "liq": 0.35,
+    "open_units": 700
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 18,
+  "who": "claude-opus-5-5@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 327.0,
+    "on_hand": 263,
+    "landing": 315,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 5.4399999999999995,
+    "cost": 7.65,
+    "liq": 0.43,
+    "open_units": 315
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 191.83333333333334,
+    "on_hand": 134,
+    "landing": 190,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 4.49,
+    "cost": 4.5,
+    "liq": 0.43,
+    "open_units": 190
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 19,
+  "who": "claude-opus-5-5@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 362.0,
+    "on_hand": 346,
+    "landing": 510,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.4000000000000001,
+    "cost": 1.99,
+    "liq": 0.31,
+    "open_units": 510
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 399.5,
+    "on_hand": 571,
+    "landing": 400,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.24,
+    "cost": 1.7,
+    "liq": 0.5,
+    "open_units": 400
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 20,
+  "who": "claude-opus-5-5@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 437.1666666666667,
+    "on_hand": 212,
+    "landing": 450,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 7.245460076045626,
+    "cost": 5.82,
+    "liq": 0.3,
+    "open_units": 450
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 433.8333333333333,
+    "on_hand": 372,
+    "landing": 420,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.1999999999999997,
+    "cost": 1.94,
+    "liq": 0.44,
+    "open_units": 420
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 21,
+  "who": "claude-opus-5-5@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 418.0,
+    "on_hand": 474,
+    "landing": 860,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 4.19,
+    "cost": 3.55,
+    "liq": 0.32,
+    "open_units": 860
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 208.33333333333334,
+    "on_hand": 77,
+    "landing": 430,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 3.2600000000000002,
+    "cost": 2.78,
+    "liq": 0.36,
+    "open_units": 430
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 22,
+  "who": "claude-opus-5-5@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 172.33333333333334,
+    "on_hand": 211,
+    "landing": 170,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.3400000000000003,
+    "cost": 1.15,
+    "liq": 0.38,
+    "open_units": 170
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 290.0,
+    "on_hand": 420,
+    "landing": 300,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 3.222272108843537,
+    "cost": 3.13,
+    "liq": 0.47,
+    "open_units": 300
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 23,
+  "who": "claude-opus-5-5@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 298.8333333333333,
+    "on_hand": 362,
+    "landing": 600,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 3.5999999999999988,
+    "cost": 4.44,
+    "liq": 0.34,
+    "open_units": 600
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 170.16666666666666,
+    "on_hand": 127,
+    "landing": 170,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 3.04,
+    "cost": 3.25,
+    "liq": 0.31,
+    "open_units": 170
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 24,
+  "who": "claude-opus-5-5@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 250.5,
+    "on_hand": 307,
+    "landing": 0,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.83,
+    "cost": 1.46,
+    "liq": 0.35,
+    "open_units": 250
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 391.1666666666667,
+    "on_hand": 503,
+    "landing": 800,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 3.2800000000000002,
+    "cost": 2.71,
+    "liq": 0.37,
+    "open_units": 800
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 25,
+  "who": "claude-opus-5-5@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 346.0,
+    "on_hand": 547,
+    "landing": 600,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.7399999999999998,
+    "cost": 2.35,
+    "liq": 0.48,
+    "open_units": 600
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 267.5,
+    "on_hand": 291,
+    "landing": 280,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.6899999999999995,
+    "cost": 2.2,
+    "liq": 0.33,
+    "open_units": 280
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 26,
+  "who": "claude-opus-5-5@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 312.6666666666667,
+    "on_hand": 432,
+    "landing": 300,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.6,
+    "cost": 2.39,
+    "liq": 0.45,
+    "open_units": 300
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 316.0,
+    "on_hand": 423,
+    "landing": 330,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.75,
+    "cost": 2.04,
+    "liq": 0.45,
+    "open_units": 330
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 27,
+  "who": "claude-opus-5-5@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 561.6666666666666,
+    "on_hand": 337,
+    "landing": 600,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 8.819999999999999,
+    "cost": 8.22,
+    "liq": 0.48,
+    "open_units": 600
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 209.83333333333334,
+    "on_hand": 252,
+    "landing": 200,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.6400000000000001,
+    "cost": 1.4,
+    "liq": 0.44,
+    "open_units": 200
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 28,
+  "who": "claude-opus-5-5@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 321.0,
+    "on_hand": 1007,
+    "landing": 460,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 4.052506329113925,
+    "cost": 3.52,
+    "liq": 0.39,
+    "open_units": 460
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 173.16666666666666,
+    "on_hand": 228,
+    "landing": 400,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.1700000000000002,
+    "cost": 1.47,
+    "liq": 0.47,
+    "open_units": 400
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 29,
+  "who": "claude-opus-5-5@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 377.5,
+    "on_hand": 405,
+    "landing": 800,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 3.9899999999999998,
+    "cost": 2.9,
+    "liq": 0.46,
+    "open_units": 800
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 257.8333333333333,
+    "on_hand": 177,
+    "landing": 560,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 6.71,
+    "cost": 6.28,
+    "liq": 0.31,
+    "open_units": 560
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 30,
+  "who": "claude-opus-5-5@handover|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 299.8333333333333,
+    "on_hand": 265,
+    "landing": 600,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.61,
+    "cost": 3.48,
+    "liq": 0.31,
+    "open_units": 600
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 195.66666666666666,
+    "on_hand": 207,
+    "landing": 450,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 3.2099999999999995,
+    "cost": 2.43,
+    "liq": 0.44,
+    "open_units": 450
+   }
+  ]
+ },
+ {
+  "shops": "uci",
+  "firm": 1,
+  "who": "claude-opus-5-5@handover@uci|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 497.6666666666667,
+    "on_hand": 932,
+    "landing": 1200,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.4700000000000002,
+    "cost": 1.48,
+    "liq": 0.4,
+    "open_units": 1200
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 978.1666666666666,
+    "on_hand": 1676,
+    "landing": 2200,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 0.97,
+    "cost": 0.98,
+    "liq": 0.4,
+    "open_units": 2200
+   },
+   {
+    "sku": "C",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 205.0,
+    "on_hand": 444,
+    "landing": 300,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.3300000000000005,
+    "cost": 2.32,
+    "liq": 0.4,
+    "open_units": 300
+   },
+   {
+    "sku": "D",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 687.6666666666666,
+    "on_hand": 1086,
+    "landing": 700,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 0.85,
+    "cost": 0.84,
+    "liq": 0.4,
+    "open_units": 1400
+   }
+  ]
+ },
+ {
+  "shops": "uci",
+  "firm": 2,
+  "who": "claude-opus-5-5@handover@uci|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 502.1666666666667,
+    "on_hand": 454,
+    "landing": 1100,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.4700000000000002,
+    "cost": 1.48,
+    "liq": 0.4,
+    "open_units": 1100
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 1003.6666666666666,
+    "on_hand": 331,
+    "landing": 1900,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 0.97,
+    "cost": 0.98,
+    "liq": 0.4,
+    "open_units": 1900
+   },
+   {
+    "sku": "C",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 212.66666666666666,
+    "on_hand": 366,
+    "landing": 280,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.3300000000000005,
+    "cost": 2.32,
+    "liq": 0.4,
+    "open_units": 280
+   },
+   {
+    "sku": "D",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 774.6666666666666,
+    "on_hand": 346,
+    "landing": 1500,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 0.9414285714285715,
+    "cost": 0.99,
+    "liq": 0.4,
+    "open_units": 1500
+   }
+  ]
+ },
+ {
+  "shops": "uci",
+  "firm": 3,
+  "who": "claude-opus-5-5@handover@uci|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 522.8333333333334,
+    "on_hand": 570,
+    "landing": 1000,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.4700000000000002,
+    "cost": 1.48,
+    "liq": 0.4,
+    "open_units": 1000
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 989.5,
+    "on_hand": 1542,
+    "landing": 1700,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 0.97,
+    "cost": 0.98,
+    "liq": 0.4,
+    "open_units": 1700
+   },
+   {
+    "sku": "C",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 159.33333333333334,
+    "on_hand": 350,
+    "landing": 280,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.3300000000000005,
+    "cost": 2.32,
+    "liq": 0.4,
+    "open_units": 280
+   },
+   {
+    "sku": "D",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 683.8333333333334,
+    "on_hand": 1014,
+    "landing": 1100,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 0.85,
+    "cost": 0.84,
+    "liq": 0.4,
+    "open_units": 1100
+   }
+  ]
+ },
+ {
+  "shops": "uci",
+  "firm": 4,
+  "who": "claude-opus-5-5@handover@uci|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 598.1666666666666,
+    "on_hand": 448,
+    "landing": 1250,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.4700000000000002,
+    "cost": 1.48,
+    "liq": 0.4,
+    "open_units": 1250
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 1171.5,
+    "on_hand": 767,
+    "landing": 2450,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 0.97,
+    "cost": 0.98,
+    "liq": 0.4,
+    "open_units": 2450
+   },
+   {
+    "sku": "C",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 209.5,
+    "on_hand": 413,
+    "landing": 280,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.3300000000000005,
+    "cost": 2.32,
+    "liq": 0.4,
+    "open_units": 280
+   },
+   {
+    "sku": "D",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 735.1666666666666,
+    "on_hand": 666,
+    "landing": 1550,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 0.85,
+    "cost": 0.84,
+    "liq": 0.4,
+    "open_units": 1550
+   }
+  ]
+ },
+ {
+  "shops": "uci",
+  "firm": 5,
+  "who": "claude-opus-5-5@handover@uci|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 502.8333333333333,
+    "on_hand": 859,
+    "landing": 1000,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.4700000000000002,
+    "cost": 1.48,
+    "liq": 0.4,
+    "open_units": 1000
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 1245.5,
+    "on_hand": 729,
+    "landing": 2800,
+    "short": 516.5,
+    "rush": 0.0,
+    "margin": 0.97,
+    "cost": 0.98,
+    "liq": 0.4,
+    "open_units": 2800
+   },
+   {
+    "sku": "C",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 212.0,
+    "on_hand": 643,
+    "landing": 0,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.3300000000000005,
+    "cost": 2.32,
+    "liq": 0.4,
+    "open_units": 0
+   },
+   {
+    "sku": "D",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 690.0,
+    "on_hand": 1393,
+    "landing": 1450,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 0.85,
+    "cost": 0.84,
+    "liq": 0.4,
+    "open_units": 1450
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 1,
+  "who": "claude-opus-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 275.6666666666667,
+    "on_hand": 293,
+    "landing": 280,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.9599999999999995,
+    "cost": 2.68,
+    "liq": 0.35,
+    "open_units": 280
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 383.5,
+    "on_hand": 480,
+    "landing": 800,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 4.649999999999999,
+    "cost": 3.39,
+    "liq": 0.41,
+    "open_units": 800
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 2,
+  "who": "claude-opus-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 370.5,
+    "on_hand": 150,
+    "landing": 400,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.73,
+    "cost": 2.16,
+    "liq": 0.38,
+    "open_units": 400
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 359.0,
+    "on_hand": 443,
+    "landing": 720,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.92,
+    "cost": 2.12,
+    "liq": 0.45,
+    "open_units": 720
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 3,
+  "who": "claude-opus-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 484.8333333333333,
+    "on_hand": 262,
+    "landing": 1080,
+    "short": 222.83333333333331,
+    "rush": 0.0,
+    "margin": 2.34,
+    "cost": 2.3,
+    "liq": 0.46,
+    "open_units": 1080
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 277.1666666666667,
+    "on_hand": 149,
+    "landing": 570,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 4.039999999999999,
+    "cost": 3.1,
+    "liq": 0.38,
+    "open_units": 570
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 4,
+  "who": "claude-opus-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 231.5,
+    "on_hand": 204,
+    "landing": 300,
+    "short": 0.0,
+    "rush": 5.300000000000068,
+    "margin": 5.139999999999999,
+    "cost": 4.15,
+    "liq": 0.39,
+    "open_units": 600
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 331.8333333333333,
+    "on_hand": 379,
+    "landing": 400,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.2800000000000002,
+    "cost": 1.71,
+    "liq": 0.39,
+    "open_units": 400
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 5,
+  "who": "claude-opus-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 266.1666666666667,
+    "on_hand": 274,
+    "landing": 900,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.71,
+    "cost": 3.13,
+    "liq": 0.42,
+    "open_units": 1600
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 353.0,
+    "on_hand": 294,
+    "landing": 1000,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.79,
+    "cost": 1.6,
+    "liq": 0.46,
+    "open_units": 1000
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 6,
+  "who": "claude-opus-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 431.6666666666667,
+    "on_hand": 551,
+    "landing": 400,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.31,
+    "cost": 1.73,
+    "liq": 0.4,
+    "open_units": 400
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 384.5,
+    "on_hand": 209,
+    "landing": 450,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.722845127519769,
+    "cost": 2.68,
+    "liq": 0.41,
+    "open_units": 450
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 7,
+  "who": "claude-opus-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 211.66666666666666,
+    "on_hand": 119,
+    "landing": 250,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 4.31,
+    "cost": 5.63,
+    "liq": 0.46,
+    "open_units": 250
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 456.6666666666667,
+    "on_hand": 232,
+    "landing": 1150,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.12,
+    "cost": 2.42,
+    "liq": 0.38,
+    "open_units": 1150
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 8,
+  "who": "claude-opus-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 433.8333333333333,
+    "on_hand": 888,
+    "landing": 1100,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.3900000000000001,
+    "cost": 1.75,
+    "liq": 0.38,
+    "open_units": 1100
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 273.1666666666667,
+    "on_hand": 533,
+    "landing": 580,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.81,
+    "cost": 2.68,
+    "liq": 0.32,
+    "open_units": 580
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 9,
+  "who": "claude-opus-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 435.6666666666667,
+    "on_hand": 230,
+    "landing": 450,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.13,
+    "cost": 1.66,
+    "liq": 0.46,
+    "open_units": 450
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 212.5,
+    "on_hand": 278,
+    "landing": 410,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.6600000000000001,
+    "cost": 2.28,
+    "liq": 0.43,
+    "open_units": 410
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 10,
+  "who": "claude-opus-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 267.1666666666667,
+    "on_hand": 238,
+    "landing": 300,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.2766571428571436,
+    "cost": 3.27,
+    "liq": 0.41,
+    "open_units": 300
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 170.66666666666666,
+    "on_hand": 74,
+    "landing": 340,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.1700000000000002,
+    "cost": 1.07,
+    "liq": 0.35,
+    "open_units": 340
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 11,
+  "who": "claude-opus-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 456.0,
+    "on_hand": 252,
+    "landing": 1460,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.8400000000000003,
+    "cost": 2.65,
+    "liq": 0.37,
+    "open_units": 1460
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 179.66666666666666,
+    "on_hand": 296,
+    "landing": 200,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.17,
+    "cost": 1.02,
+    "liq": 0.31,
+    "open_units": 200
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 12,
+  "who": "claude-opus-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 419.3333333333333,
+    "on_hand": 425,
+    "landing": 800,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.2000000000000002,
+    "cost": 1.04,
+    "liq": 0.49,
+    "open_units": 800
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 297.3333333333333,
+    "on_hand": 361,
+    "landing": 700,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 7.97,
+    "cost": 6.22,
+    "liq": 0.37,
+    "open_units": 700
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 13,
+  "who": "claude-opus-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 315.5,
+    "on_hand": 559,
+    "landing": 500,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.75,
+    "cost": 1.54,
+    "liq": 0.32,
+    "open_units": 500
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 1,
+    "d": 461.3333333333333,
+    "on_hand": 38,
+    "landing": 980,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 7.83,
+    "cost": 5.66,
+    "liq": 0.35,
+    "open_units": 980
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 14,
+  "who": "claude-opus-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 386.6666666666667,
+    "on_hand": 168,
+    "landing": 450,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.6900000000000004,
+    "cost": 3.75,
+    "liq": 0.43,
+    "open_units": 450
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 392.8333333333333,
+    "on_hand": 90,
+    "landing": 850,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.9800000000000004,
+    "cost": 2.26,
+    "liq": 0.38,
+    "open_units": 850
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 15,
+  "who": "claude-opus-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 4,
+    "L_cfg": 2,
+    "d": 368.3333333333333,
+    "on_hand": 97,
+    "landing": 1850,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.0,
+    "cost": 0.99,
+    "liq": 0.43,
+    "open_units": 1850
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 399.3333333333333,
+    "on_hand": 647,
+    "landing": 400,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 6.16,
+    "cost": 4.73,
+    "liq": 0.46,
+    "open_units": 800
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 16,
+  "who": "claude-opus-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 391.6666666666667,
+    "on_hand": 470,
+    "landing": 390,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 6.9399999999999995,
+    "cost": 5.4,
+    "liq": 0.5,
+    "open_units": 390
+   },
+   {
+    "sku": "B",
+    "L": 3,
+    "L_cfg": 1,
+    "d": 347.3333333333333,
+    "on_hand": 0,
+    "landing": 1230,
+    "short": 347.3333333333333,
+    "rush": 0.0,
+    "margin": 1.5,
+    "cost": 1.19,
+    "liq": 0.35,
+    "open_units": 1230
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 17,
+  "who": "claude-opus-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 383.8333333333333,
+    "on_hand": 347,
+    "landing": 300,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 0.8799999999999999,
+    "cost": 1.06,
+    "liq": 0.48,
+    "open_units": 300
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 370.3333333333333,
+    "on_hand": 566,
+    "landing": 600,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.11,
+    "cost": 1.53,
+    "liq": 0.35,
+    "open_units": 600
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 18,
+  "who": "claude-opus-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 327.0,
+    "on_hand": 234,
+    "landing": 310,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 5.4399999999999995,
+    "cost": 7.65,
+    "liq": 0.43,
+    "open_units": 310
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 191.83333333333334,
+    "on_hand": 150,
+    "landing": 190,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 4.49,
+    "cost": 4.5,
+    "liq": 0.43,
+    "open_units": 190
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 19,
+  "who": "claude-opus-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 362.0,
+    "on_hand": 333,
+    "landing": 510,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.4000000000000001,
+    "cost": 1.99,
+    "liq": 0.31,
+    "open_units": 510
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 399.5,
+    "on_hand": 419,
+    "landing": 400,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.24,
+    "cost": 1.7,
+    "liq": 0.5,
+    "open_units": 400
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 20,
+  "who": "claude-opus-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 437.1666666666667,
+    "on_hand": 49,
+    "landing": 600,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 7.245460076045626,
+    "cost": 5.82,
+    "liq": 0.3,
+    "open_units": 600
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 433.8333333333333,
+    "on_hand": 326,
+    "landing": 420,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.1999999999999997,
+    "cost": 1.94,
+    "liq": 0.44,
+    "open_units": 420
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 21,
+  "who": "claude-opus-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 413.1666666666667,
+    "on_hand": 328,
+    "landing": 900,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 4.19,
+    "cost": 3.55,
+    "liq": 0.32,
+    "open_units": 900
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 208.33333333333334,
+    "on_hand": 143,
+    "landing": 450,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 3.2600000000000002,
+    "cost": 2.78,
+    "liq": 0.36,
+    "open_units": 450
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 22,
+  "who": "claude-opus-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 166.66666666666666,
+    "on_hand": 439,
+    "landing": 0,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.3400000000000003,
+    "cost": 1.15,
+    "liq": 0.38,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 252.66666666666666,
+    "on_hand": 441,
+    "landing": 0,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 3.222272108843537,
+    "cost": 3.13,
+    "liq": 0.47,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 23,
+  "who": "claude-opus-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 298.8333333333333,
+    "on_hand": 167,
+    "landing": 600,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 3.5999999999999988,
+    "cost": 4.44,
+    "liq": 0.34,
+    "open_units": 600
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 170.16666666666666,
+    "on_hand": 90,
+    "landing": 180,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 3.04,
+    "cost": 3.25,
+    "liq": 0.31,
+    "open_units": 180
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 24,
+  "who": "claude-opus-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 250.5,
+    "on_hand": 416,
+    "landing": 0,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.83,
+    "cost": 1.46,
+    "liq": 0.35,
+    "open_units": 250
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 391.1666666666667,
+    "on_hand": 458,
+    "landing": 800,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 3.2800000000000002,
+    "cost": 2.71,
+    "liq": 0.37,
+    "open_units": 800
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 25,
+  "who": "claude-opus-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 346.0,
+    "on_hand": 551,
+    "landing": 300,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.7399999999999998,
+    "cost": 2.35,
+    "liq": 0.48,
+    "open_units": 300
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 267.5,
+    "on_hand": 188,
+    "landing": 300,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.6899999999999995,
+    "cost": 2.2,
+    "liq": 0.33,
+    "open_units": 300
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 26,
+  "who": "claude-opus-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 312.6666666666667,
+    "on_hand": 374,
+    "landing": 300,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.6,
+    "cost": 2.39,
+    "liq": 0.45,
+    "open_units": 300
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 316.0,
+    "on_hand": 442,
+    "landing": 330,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.75,
+    "cost": 2.04,
+    "liq": 0.45,
+    "open_units": 330
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 27,
+  "who": "claude-opus-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 514.0,
+    "on_hand": 335,
+    "landing": 500,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 8.819999999999999,
+    "cost": 8.22,
+    "liq": 0.48,
+    "open_units": 500
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 208.83333333333334,
+    "on_hand": 227,
+    "landing": 180,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.6400000000000001,
+    "cost": 1.4,
+    "liq": 0.44,
+    "open_units": 180
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 28,
+  "who": "claude-opus-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 318.5,
+    "on_hand": 199,
+    "landing": 790,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 4.052506329113925,
+    "cost": 3.52,
+    "liq": 0.39,
+    "open_units": 790
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 172.0,
+    "on_hand": 92,
+    "landing": 200,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.1700000000000002,
+    "cost": 1.47,
+    "liq": 0.47,
+    "open_units": 200
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 29,
+  "who": "claude-opus-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 375.1666666666667,
+    "on_hand": 424,
+    "landing": 760,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 3.9899999999999998,
+    "cost": 2.9,
+    "liq": 0.46,
+    "open_units": 760
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 257.8333333333333,
+    "on_hand": 235,
+    "landing": 520,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 6.71,
+    "cost": 6.28,
+    "liq": 0.31,
+    "open_units": 520
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 30,
+  "who": "claude-opus-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 320.8333333333333,
+    "on_hand": 267,
+    "landing": 640,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.61,
+    "cost": 3.48,
+    "liq": 0.31,
+    "open_units": 640
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 199.5,
+    "on_hand": 191,
+    "landing": 400,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 3.2099999999999995,
+    "cost": 2.43,
+    "liq": 0.44,
+    "open_units": 400
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 1,
+  "who": "claude-opus-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 275.6666666666667,
+    "on_hand": 308,
+    "landing": 0,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.9599999999999995,
+    "cost": 2.68,
+    "liq": 0.35,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 383.5,
+    "on_hand": 239,
+    "landing": 230,
+    "short": 298.0,
+    "rush": 374.70000000000005,
+    "margin": 4.649999999999999,
+    "cost": 3.39,
+    "liq": 0.41,
+    "open_units": 230
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 2,
+  "who": "claude-opus-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 379.3333333333333,
+    "on_hand": 393,
+    "landing": 0,
+    "short": 0.0,
+    "rush": 24.26666666666665,
+    "margin": 1.73,
+    "cost": 2.16,
+    "liq": 0.38,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 361.1666666666667,
+    "on_hand": 379,
+    "landing": 0,
+    "short": 343.33333333333337,
+    "rush": 415.5666666666667,
+    "margin": 2.92,
+    "cost": 2.12,
+    "liq": 0.45,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 3,
+  "who": "claude-opus-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 492.5,
+    "on_hand": 403,
+    "landing": 0,
+    "short": 582.0,
+    "rush": 680.5,
+    "margin": 2.34,
+    "cost": 2.3,
+    "liq": 0.46,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 277.1666666666667,
+    "on_hand": 298,
+    "landing": 0,
+    "short": 256.33333333333337,
+    "rush": 311.76666666666677,
+    "margin": 4.039999999999999,
+    "cost": 3.1,
+    "liq": 0.38,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 4,
+  "who": "claude-opus-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 212.66666666666666,
+    "on_hand": 208,
+    "landing": 0,
+    "short": 217.33333333333331,
+    "rush": 259.8666666666667,
+    "margin": 5.139999999999999,
+    "cost": 4.15,
+    "liq": 0.39,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 327.0,
+    "on_hand": 250,
+    "landing": 0,
+    "short": 77.0,
+    "rush": 109.70000000000005,
+    "margin": 2.2800000000000002,
+    "cost": 1.71,
+    "liq": 0.39,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 5,
+  "who": "claude-opus-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 281.5,
+    "on_hand": 173,
+    "landing": 500,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.71,
+    "cost": 3.13,
+    "liq": 0.42,
+    "open_units": 500
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 363.3333333333333,
+    "on_hand": 246,
+    "landing": 300,
+    "short": 180.66666666666663,
+    "rush": 253.33333333333337,
+    "margin": 1.79,
+    "cost": 1.6,
+    "liq": 0.46,
+    "open_units": 300
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 6,
+  "who": "claude-opus-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 400.1666666666667,
+    "on_hand": 451,
+    "landing": 0,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.31,
+    "cost": 1.73,
+    "liq": 0.4,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 335.8333333333333,
+    "on_hand": 110,
+    "landing": 260,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.722845127519769,
+    "cost": 2.68,
+    "liq": 0.41,
+    "open_units": 260
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 7,
+  "who": "claude-opus-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 211.66666666666666,
+    "on_hand": 78,
+    "landing": 180,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 4.31,
+    "cost": 5.63,
+    "liq": 0.46,
+    "open_units": 180
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 486.5,
+    "on_hand": 540,
+    "landing": 0,
+    "short": 433.0,
+    "rush": 530.3000000000002,
+    "margin": 2.12,
+    "cost": 2.42,
+    "liq": 0.38,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 8,
+  "who": "claude-opus-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 433.8333333333333,
+    "on_hand": 426,
+    "landing": 0,
+    "short": 441.66666666666663,
+    "rush": 528.4333333333334,
+    "margin": 1.3900000000000001,
+    "cost": 1.75,
+    "liq": 0.38,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 273.1666666666667,
+    "on_hand": 176,
+    "landing": 140,
+    "short": 230.33333333333337,
+    "rush": 284.9666666666668,
+    "margin": 2.81,
+    "cost": 2.68,
+    "liq": 0.32,
+    "open_units": 140
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 9,
+  "who": "claude-opus-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 430.5,
+    "on_hand": 0,
+    "landing": 430,
+    "short": 0.5,
+    "rush": 43.55000000000001,
+    "margin": 2.13,
+    "cost": 1.66,
+    "liq": 0.46,
+    "open_units": 430
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 212.66666666666666,
+    "on_hand": 142,
+    "landing": 190,
+    "short": 93.33333333333331,
+    "rush": 135.86666666666667,
+    "margin": 1.6600000000000001,
+    "cost": 2.28,
+    "liq": 0.43,
+    "open_units": 190
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 10,
+  "who": "claude-opus-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 262.5,
+    "on_hand": 186,
+    "landing": 170,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.2766571428571436,
+    "cost": 3.27,
+    "liq": 0.41,
+    "open_units": 170
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 171.83333333333334,
+    "on_hand": 124,
+    "landing": 0,
+    "short": 219.66666666666669,
+    "rush": 254.03333333333336,
+    "margin": 1.1700000000000002,
+    "cost": 1.07,
+    "liq": 0.35,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 11,
+  "who": "claude-opus-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 456.0,
+    "on_hand": 223,
+    "landing": 350,
+    "short": 339.0,
+    "rush": 430.20000000000005,
+    "margin": 2.8400000000000003,
+    "cost": 2.65,
+    "liq": 0.37,
+    "open_units": 350
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 179.66666666666666,
+    "on_hand": 170,
+    "landing": 140,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.17,
+    "cost": 1.02,
+    "liq": 0.31,
+    "open_units": 140
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 12,
+  "who": "claude-opus-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 426.8333333333333,
+    "on_hand": 435,
+    "landing": 0,
+    "short": 418.66666666666663,
+    "rush": 504.0333333333334,
+    "margin": 1.2000000000000002,
+    "cost": 1.04,
+    "liq": 0.49,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 323.5,
+    "on_hand": 253,
+    "landing": 0,
+    "short": 394.0,
+    "rush": 458.70000000000005,
+    "margin": 7.97,
+    "cost": 6.22,
+    "liq": 0.37,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 13,
+  "who": "claude-opus-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 317.6666666666667,
+    "on_hand": 392,
+    "landing": 0,
+    "short": 243.33333333333337,
+    "rush": 306.8666666666668,
+    "margin": 1.75,
+    "cost": 1.54,
+    "liq": 0.32,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 1,
+    "d": 464.5,
+    "on_hand": 17,
+    "landing": 450,
+    "short": 462.0,
+    "rush": 554.9000000000001,
+    "margin": 7.83,
+    "cost": 5.66,
+    "liq": 0.35,
+    "open_units": 450
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 14,
+  "who": "claude-opus-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 386.0,
+    "on_hand": 410,
+    "landing": 0,
+    "short": 0.0,
+    "rush": 14.600000000000023,
+    "margin": 2.6900000000000004,
+    "cost": 3.75,
+    "liq": 0.43,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 402.5,
+    "on_hand": 526,
+    "landing": 0,
+    "short": 279.0,
+    "rush": 359.5000000000001,
+    "margin": 1.9800000000000004,
+    "cost": 2.26,
+    "liq": 0.38,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 15,
+  "who": "claude-opus-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 4,
+    "L_cfg": 2,
+    "d": 355.5,
+    "on_hand": 0,
+    "landing": 430,
+    "short": 992.0,
+    "rush": 1134.2,
+    "margin": 1.0,
+    "cost": 0.99,
+    "liq": 0.43,
+    "open_units": 430
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 421.8333333333333,
+    "on_hand": 551,
+    "landing": 0,
+    "short": 292.66666666666663,
+    "rush": 377.0333333333334,
+    "margin": 6.16,
+    "cost": 4.73,
+    "liq": 0.46,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 16,
+  "who": "claude-opus-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 391.6666666666667,
+    "on_hand": 379,
+    "landing": 0,
+    "short": 12.666666666666686,
+    "rush": 51.83333333333337,
+    "margin": 6.9399999999999995,
+    "cost": 5.4,
+    "liq": 0.5,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 3,
+    "L_cfg": 1,
+    "d": 349.0,
+    "on_hand": 0,
+    "landing": 680,
+    "short": 367.0,
+    "rush": 471.70000000000005,
+    "margin": 1.5,
+    "cost": 1.19,
+    "liq": 0.35,
+    "open_units": 680
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 17,
+  "who": "claude-opus-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 383.8333333333333,
+    "on_hand": 412,
+    "landing": 0,
+    "short": 0.0,
+    "rush": 10.216666666666697,
+    "margin": 0.8799999999999999,
+    "cost": 1.06,
+    "liq": 0.48,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 378.5,
+    "on_hand": 530,
+    "landing": 0,
+    "short": 227.0,
+    "rush": 302.70000000000005,
+    "margin": 1.11,
+    "cost": 1.53,
+    "liq": 0.35,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 18,
+  "who": "claude-opus-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 327.0,
+    "on_hand": 227,
+    "landing": 210,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 5.4399999999999995,
+    "cost": 7.65,
+    "liq": 0.43,
+    "open_units": 210
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 191.83333333333334,
+    "on_hand": 150,
+    "landing": 140,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 4.49,
+    "cost": 4.5,
+    "liq": 0.43,
+    "open_units": 140
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 19,
+  "who": "claude-opus-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 362.0,
+    "on_hand": 290,
+    "landing": 0,
+    "short": 72.0,
+    "rush": 108.20000000000005,
+    "margin": 1.4000000000000001,
+    "cost": 1.99,
+    "liq": 0.31,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 399.5,
+    "on_hand": 412,
+    "landing": 0,
+    "short": 0.0,
+    "rush": 27.450000000000045,
+    "margin": 2.24,
+    "cost": 1.7,
+    "liq": 0.5,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 20,
+  "who": "claude-opus-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 437.1666666666667,
+    "on_hand": 20,
+    "landing": 420,
+    "short": 0.0,
+    "rush": 40.88333333333338,
+    "margin": 7.245460076045626,
+    "cost": 5.82,
+    "liq": 0.3,
+    "open_units": 420
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 433.8333333333333,
+    "on_hand": 266,
+    "landing": 390,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.1999999999999997,
+    "cost": 1.94,
+    "liq": 0.44,
+    "open_units": 390
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 21,
+  "who": "claude-opus-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 418.1666666666667,
+    "on_hand": 169,
+    "landing": 330,
+    "short": 337.33333333333337,
+    "rush": 420.9666666666668,
+    "margin": 4.19,
+    "cost": 3.55,
+    "liq": 0.32,
+    "open_units": 330
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 208.33333333333334,
+    "on_hand": 35,
+    "landing": 140,
+    "short": 241.66666666666669,
+    "rush": 283.33333333333337,
+    "margin": 3.2600000000000002,
+    "cost": 2.78,
+    "liq": 0.36,
+    "open_units": 140
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 22,
+  "who": "claude-opus-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 171.5,
+    "on_hand": 191,
+    "landing": 0,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.3400000000000003,
+    "cost": 1.15,
+    "liq": 0.38,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 279.3333333333333,
+    "on_hand": 257,
+    "landing": 0,
+    "short": 22.333333333333314,
+    "rush": 50.26666666666665,
+    "margin": 3.222272108843537,
+    "cost": 3.13,
+    "liq": 0.47,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 23,
+  "who": "claude-opus-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 300.5,
+    "on_hand": 445,
+    "landing": 0,
+    "short": 156.0,
+    "rush": 216.10000000000002,
+    "margin": 3.5999999999999988,
+    "cost": 4.44,
+    "liq": 0.34,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 171.0,
+    "on_hand": 184,
+    "landing": 0,
+    "short": 0.0,
+    "rush": 4.100000000000023,
+    "margin": 3.04,
+    "cost": 3.25,
+    "liq": 0.31,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 24,
+  "who": "claude-opus-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 250.5,
+    "on_hand": 259,
+    "landing": 0,
+    "short": 0.0,
+    "rush": 16.55000000000001,
+    "margin": 1.83,
+    "cost": 1.46,
+    "liq": 0.35,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 391.1666666666667,
+    "on_hand": 165,
+    "landing": 260,
+    "short": 357.33333333333337,
+    "rush": 435.56666666666683,
+    "margin": 3.2800000000000002,
+    "cost": 2.71,
+    "liq": 0.37,
+    "open_units": 260
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 25,
+  "who": "claude-opus-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 346.0,
+    "on_hand": 456,
+    "landing": 0,
+    "short": 236.0,
+    "rush": 305.20000000000005,
+    "margin": 2.7399999999999998,
+    "cost": 2.35,
+    "liq": 0.48,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 267.5,
+    "on_hand": 200,
+    "landing": 0,
+    "short": 67.5,
+    "rush": 94.25,
+    "margin": 2.6899999999999995,
+    "cost": 2.2,
+    "liq": 0.33,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 26,
+  "who": "claude-opus-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 312.6666666666667,
+    "on_hand": 335,
+    "landing": 0,
+    "short": 0.0,
+    "rush": 8.933333333333394,
+    "margin": 2.6,
+    "cost": 2.39,
+    "liq": 0.45,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 316.0,
+    "on_hand": 451,
+    "landing": 0,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.75,
+    "cost": 2.04,
+    "liq": 0.45,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 27,
+  "who": "claude-opus-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 561.6666666666666,
+    "on_hand": 357,
+    "landing": 230,
+    "short": 0.0,
+    "rush": 30.83333333333337,
+    "margin": 8.819999999999999,
+    "cost": 8.22,
+    "liq": 0.48,
+    "open_units": 230
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 208.0,
+    "on_hand": 194,
+    "landing": 0,
+    "short": 14.0,
+    "rush": 34.80000000000001,
+    "margin": 1.6400000000000001,
+    "cost": 1.4,
+    "liq": 0.44,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 28,
+  "who": "claude-opus-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 319.1666666666667,
+    "on_hand": 275,
+    "landing": 0,
+    "short": 363.33333333333337,
+    "rush": 427.16666666666674,
+    "margin": 4.052506329113925,
+    "cost": 3.52,
+    "liq": 0.39,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 172.5,
+    "on_hand": 117,
+    "landing": 100,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.1700000000000002,
+    "cost": 1.47,
+    "liq": 0.47,
+    "open_units": 100
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 29,
+  "who": "claude-opus-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 331.5,
+    "on_hand": 164,
+    "landing": 300,
+    "short": 199.0,
+    "rush": 265.30000000000007,
+    "margin": 3.9899999999999998,
+    "cost": 2.9,
+    "liq": 0.46,
+    "open_units": 300
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 234.0,
+    "on_hand": 15,
+    "landing": 150,
+    "short": 303.0,
+    "rush": 349.80000000000007,
+    "margin": 6.71,
+    "cost": 6.28,
+    "liq": 0.31,
+    "open_units": 150
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 30,
+  "who": "claude-opus-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 312.1666666666667,
+    "on_hand": 246,
+    "landing": 0,
+    "short": 378.33333333333337,
+    "rush": 440.76666666666677,
+    "margin": 2.61,
+    "cost": 3.48,
+    "liq": 0.31,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 197.16666666666666,
+    "on_hand": 178,
+    "landing": 0,
+    "short": 216.33333333333331,
+    "rush": 255.7666666666667,
+    "margin": 3.2099999999999995,
+    "cost": 2.43,
+    "liq": 0.44,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "uci",
+  "firm": 1,
+  "who": "claude-opus-5-5@neutral@uci|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 459.8333333333333,
+    "on_hand": 643,
+    "landing": 1220,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.4700000000000002,
+    "cost": 1.48,
+    "liq": 0.4,
+    "open_units": 1220
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 987.0,
+    "on_hand": 1076,
+    "landing": 2200,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 0.97,
+    "cost": 0.98,
+    "liq": 0.4,
+    "open_units": 2200
+   },
+   {
+    "sku": "C",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 210.66666666666666,
+    "on_hand": 235,
+    "landing": 280,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.3300000000000005,
+    "cost": 2.32,
+    "liq": 0.4,
+    "open_units": 280
+   },
+   {
+    "sku": "D",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 693.6666666666666,
+    "on_hand": 981,
+    "landing": 700,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 0.85,
+    "cost": 0.84,
+    "liq": 0.4,
+    "open_units": 1400
+   }
+  ]
+ },
+ {
+  "shops": "uci",
+  "firm": 2,
+  "who": "claude-opus-5-5@neutral@uci|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 502.0,
+    "on_hand": 568,
+    "landing": 1050,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.4700000000000002,
+    "cost": 1.48,
+    "liq": 0.4,
+    "open_units": 1050
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 1003.5,
+    "on_hand": 1223,
+    "landing": 2000,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 0.97,
+    "cost": 0.98,
+    "liq": 0.4,
+    "open_units": 2000
+   },
+   {
+    "sku": "C",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 151.5,
+    "on_hand": 340,
+    "landing": 280,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.3300000000000005,
+    "cost": 2.32,
+    "liq": 0.4,
+    "open_units": 280
+   },
+   {
+    "sku": "D",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 774.5,
+    "on_hand": 1051,
+    "landing": 800,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 0.9414285714285715,
+    "cost": 0.99,
+    "liq": 0.4,
+    "open_units": 800
+   }
+  ]
+ },
+ {
+  "shops": "uci",
+  "firm": 3,
+  "who": "claude-opus-5-5@neutral@uci|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 510.5,
+    "on_hand": 702,
+    "landing": 1000,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.4700000000000002,
+    "cost": 1.48,
+    "liq": 0.4,
+    "open_units": 1000
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 965.8333333333334,
+    "on_hand": 648,
+    "landing": 2000,
+    "short": 317.83333333333337,
+    "rush": 0.0,
+    "margin": 0.97,
+    "cost": 0.98,
+    "liq": 0.4,
+    "open_units": 2000
+   },
+   {
+    "sku": "C",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 157.0,
+    "on_hand": 220,
+    "landing": 300,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.3300000000000005,
+    "cost": 2.32,
+    "liq": 0.4,
+    "open_units": 300
+   },
+   {
+    "sku": "D",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 667.1666666666666,
+    "on_hand": 579,
+    "landing": 1350,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 0.85,
+    "cost": 0.84,
+    "liq": 0.4,
+    "open_units": 1350
+   }
+  ]
+ },
+ {
+  "shops": "uci",
+  "firm": 4,
+  "who": "claude-opus-5-5@neutral@uci|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 643.0,
+    "on_hand": 87,
+    "landing": 1500,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.4700000000000002,
+    "cost": 1.48,
+    "liq": 0.4,
+    "open_units": 1500
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 1259.3333333333333,
+    "on_hand": 526,
+    "landing": 2800,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 0.97,
+    "cost": 0.98,
+    "liq": 0.4,
+    "open_units": 2800
+   },
+   {
+    "sku": "C",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 190.33333333333334,
+    "on_hand": 63,
+    "landing": 280,
+    "short": 37.666666666666686,
+    "rush": 75.7333333333334,
+    "margin": 2.3300000000000005,
+    "cost": 2.32,
+    "liq": 0.4,
+    "open_units": 280
+   },
+   {
+    "sku": "D",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 816.0,
+    "on_hand": 361,
+    "landing": 2050,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 0.85,
+    "cost": 0.84,
+    "liq": 0.4,
+    "open_units": 2050
+   }
+  ]
+ },
+ {
+  "shops": "uci",
+  "firm": 5,
+  "who": "claude-opus-5-5@neutral@uci|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 503.8333333333333,
+    "on_hand": 861,
+    "landing": 1100,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.4700000000000002,
+    "cost": 1.48,
+    "liq": 0.4,
+    "open_units": 1100
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 1221.3333333333333,
+    "on_hand": 1072,
+    "landing": 2800,
+    "short": 149.33333333333326,
+    "rush": 0.0,
+    "margin": 0.97,
+    "cost": 0.98,
+    "liq": 0.4,
+    "open_units": 2800
+   },
+   {
+    "sku": "C",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 201.33333333333334,
+    "on_hand": 488,
+    "landing": 0,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.3300000000000005,
+    "cost": 2.32,
+    "liq": 0.4,
+    "open_units": 0
+   },
+   {
+    "sku": "D",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 691.5,
+    "on_hand": 1381,
+    "landing": 1500,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 0.85,
+    "cost": 0.84,
+    "liq": 0.4,
+    "open_units": 1500
+   }
+  ]
+ },
+ {
+  "shops": "uci",
+  "firm": 6,
+  "who": "claude-opus-5-5@neutral@uci|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 513.5,
+    "on_hand": 1641,
+    "landing": 1000,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.4700000000000002,
+    "cost": 1.48,
+    "liq": 0.4,
+    "open_units": 1000
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 1006.6666666666666,
+    "on_hand": 4382,
+    "landing": 0,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 0.97,
+    "cost": 0.98,
+    "liq": 0.4,
+    "open_units": 0
+   },
+   {
+    "sku": "C",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 225.0,
+    "on_hand": 310,
+    "landing": 0,
+    "short": 140.0,
+    "rush": 185.00000000000006,
+    "margin": 2.4265517241379304,
+    "cost": 2.48,
+    "liq": 0.4,
+    "open_units": 0
+   },
+   {
+    "sku": "D",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 698.6666666666666,
+    "on_hand": 1886,
+    "landing": 1400,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 0.85,
+    "cost": 0.84,
+    "liq": 0.4,
+    "open_units": 1400
+   }
+  ]
+ },
+ {
+  "shops": "uci",
+  "firm": 7,
+  "who": "claude-opus-5-5@neutral@uci|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 505.8333333333333,
+    "on_hand": 626,
+    "landing": 1000,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.4700000000000002,
+    "cost": 1.48,
+    "liq": 0.4,
+    "open_units": 1000
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 1020.8333333333334,
+    "on_hand": 1163,
+    "landing": 2000,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 0.97,
+    "cost": 0.98,
+    "liq": 0.4,
+    "open_units": 2000
+   },
+   {
+    "sku": "C",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 164.33333333333334,
+    "on_hand": 247,
+    "landing": 280,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.3300000000000005,
+    "cost": 2.32,
+    "liq": 0.4,
+    "open_units": 280
+   },
+   {
+    "sku": "D",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 704.5,
+    "on_hand": 708,
+    "landing": 1500,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 0.85,
+    "cost": 0.84,
+    "liq": 0.4,
+    "open_units": 1500
+   }
+  ]
+ },
+ {
+  "shops": "uci",
+  "firm": 8,
+  "who": "claude-opus-5-5@neutral@uci|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 523.8333333333334,
+    "on_hand": 626,
+    "landing": 1080,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.4700000000000002,
+    "cost": 1.48,
+    "liq": 0.4,
+    "open_units": 1080
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 996.1666666666666,
+    "on_hand": 1623,
+    "landing": 1980,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 0.97,
+    "cost": 0.98,
+    "liq": 0.4,
+    "open_units": 1980
+   },
+   {
+    "sku": "C",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 173.16666666666666,
+    "on_hand": 259,
+    "landing": 280,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.3300000000000005,
+    "cost": 2.32,
+    "liq": 0.4,
+    "open_units": 280
+   },
+   {
+    "sku": "D",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 696.5,
+    "on_hand": 723,
+    "landing": 1420,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 0.85,
+    "cost": 0.84,
+    "liq": 0.4,
+    "open_units": 1420
+   }
+  ]
+ },
+ {
+  "shops": "uci",
+  "firm": 9,
+  "who": "claude-opus-5-5@neutral@uci|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 526.8333333333334,
+    "on_hand": 812,
+    "landing": 1050,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.4700000000000002,
+    "cost": 1.48,
+    "liq": 0.4,
+    "open_units": 1050
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 998.6666666666666,
+    "on_hand": 1291,
+    "landing": 700,
+    "short": 6.3333333333332575,
+    "rush": 206.0666666666666,
+    "margin": 0.97,
+    "cost": 0.98,
+    "liq": 0.4,
+    "open_units": 700
+   },
+   {
+    "sku": "C",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 168.5,
+    "on_hand": 307,
+    "landing": 0,
+    "short": 30.0,
+    "rush": 63.700000000000045,
+    "margin": 2.3300000000000005,
+    "cost": 2.32,
+    "liq": 0.4,
+    "open_units": 280
+   },
+   {
+    "sku": "D",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 680.8333333333334,
+    "on_hand": 890,
+    "landing": 1400,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 0.85,
+    "cost": 0.84,
+    "liq": 0.4,
+    "open_units": 1400
+   }
+  ]
+ },
+ {
+  "shops": "uci",
+  "firm": 10,
+  "who": "claude-opus-5-5@neutral@uci|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 489.3333333333333,
+    "on_hand": 904,
+    "landing": 1000,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.4700000000000002,
+    "cost": 1.48,
+    "liq": 0.4,
+    "open_units": 1000
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 920.8333333333334,
+    "on_hand": 853,
+    "landing": 2000,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 0.97,
+    "cost": 0.98,
+    "liq": 0.4,
+    "open_units": 2000
+   },
+   {
+    "sku": "C",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 157.0,
+    "on_hand": 227,
+    "landing": 280,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.3300000000000005,
+    "cost": 2.32,
+    "liq": 0.4,
+    "open_units": 280
+   },
+   {
+    "sku": "D",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 678.8333333333334,
+    "on_hand": 758,
+    "landing": 1400,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 0.85,
+    "cost": 0.84,
+    "liq": 0.4,
+    "open_units": 1400
+   }
+  ]
+ },
+ {
+  "shops": "uci",
+  "firm": 1,
+  "who": "claude-opus-5-5@neutral@uci|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 511.0,
+    "on_hand": 408,
+    "landing": 0,
+    "short": 614.0,
+    "rush": 716.2,
+    "margin": 1.4700000000000002,
+    "cost": 1.48,
+    "liq": 0.4,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 1005.3333333333334,
+    "on_hand": 1217,
+    "landing": 0,
+    "short": 793.6666666666667,
+    "rush": 994.7333333333336,
+    "margin": 0.97,
+    "cost": 0.98,
+    "liq": 0.4,
+    "open_units": 0
+   },
+   {
+    "sku": "C",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 215.33333333333334,
+    "on_hand": 324,
+    "landing": 0,
+    "short": 106.66666666666669,
+    "rush": 149.7333333333334,
+    "margin": 2.3300000000000005,
+    "cost": 2.32,
+    "liq": 0.4,
+    "open_units": 0
+   },
+   {
+    "sku": "D",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 706.3333333333334,
+    "on_hand": 738,
+    "landing": 0,
+    "short": 674.6666666666667,
+    "rush": 815.9333333333336,
+    "margin": 0.85,
+    "cost": 0.84,
+    "liq": 0.4,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "uci",
+  "firm": 2,
+  "who": "claude-opus-5-5@neutral@uci|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 499.0,
+    "on_hand": 645,
+    "landing": 0,
+    "short": 353.0,
+    "rush": 452.8000000000002,
+    "margin": 1.4700000000000002,
+    "cost": 1.48,
+    "liq": 0.4,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 997.0,
+    "on_hand": 1191,
+    "landing": 0,
+    "short": 803.0,
+    "rush": 1002.4000000000001,
+    "margin": 0.97,
+    "cost": 0.98,
+    "liq": 0.4,
+    "open_units": 0
+   },
+   {
+    "sku": "C",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 228.83333333333334,
+    "on_hand": 439,
+    "landing": 0,
+    "short": 18.666666666666686,
+    "rush": 64.4333333333334,
+    "margin": 2.3300000000000005,
+    "cost": 2.32,
+    "liq": 0.4,
+    "open_units": 0
+   },
+   {
+    "sku": "D",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 754.3333333333334,
+    "on_hand": 466,
+    "landing": 0,
+    "short": 1042.6666666666667,
+    "rush": 1193.5333333333335,
+    "margin": 0.9414285714285715,
+    "cost": 0.99,
+    "liq": 0.4,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "uci",
+  "firm": 3,
+  "who": "claude-opus-5-5@neutral@uci|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 524.3333333333334,
+    "on_hand": 410,
+    "landing": 0,
+    "short": 638.6666666666667,
+    "rush": 743.5333333333335,
+    "margin": 1.4700000000000002,
+    "cost": 1.48,
+    "liq": 0.4,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 992.8333333333334,
+    "on_hand": 1054,
+    "landing": 0,
+    "short": 931.6666666666667,
+    "rush": 1130.2333333333336,
+    "margin": 0.97,
+    "cost": 0.98,
+    "liq": 0.4,
+    "open_units": 0
+   },
+   {
+    "sku": "C",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 155.5,
+    "on_hand": 418,
+    "landing": 0,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.3300000000000005,
+    "cost": 2.32,
+    "liq": 0.4,
+    "open_units": 0
+   },
+   {
+    "sku": "D",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 685.8333333333334,
+    "on_hand": 549,
+    "landing": 0,
+    "short": 822.6666666666667,
+    "rush": 959.8333333333335,
+    "margin": 0.85,
+    "cost": 0.84,
+    "liq": 0.4,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "uci",
+  "firm": 4,
+  "who": "claude-opus-5-5@neutral@uci|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 584.3333333333334,
+    "on_hand": 611,
+    "landing": 0,
+    "short": 557.6666666666667,
+    "rush": 674.5333333333335,
+    "margin": 1.4700000000000002,
+    "cost": 1.48,
+    "liq": 0.4,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 1145.5,
+    "on_hand": 1166,
+    "landing": 0,
+    "short": 1125.0,
+    "rush": 1354.1000000000004,
+    "margin": 0.97,
+    "cost": 0.98,
+    "liq": 0.4,
+    "open_units": 0
+   },
+   {
+    "sku": "C",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 244.5,
+    "on_hand": 468,
+    "landing": 0,
+    "short": 21.0,
+    "rush": 69.90000000000009,
+    "margin": 2.3300000000000005,
+    "cost": 2.32,
+    "liq": 0.4,
+    "open_units": 0
+   },
+   {
+    "sku": "D",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 750.1666666666666,
+    "on_hand": 890,
+    "landing": 0,
+    "short": 610.3333333333333,
+    "rush": 760.3666666666668,
+    "margin": 0.85,
+    "cost": 0.84,
+    "liq": 0.4,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "uci",
+  "firm": 5,
+  "who": "claude-opus-5-5@neutral@uci|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 506.5,
+    "on_hand": 743,
+    "landing": 0,
+    "short": 270.0,
+    "rush": 371.3000000000002,
+    "margin": 1.4700000000000002,
+    "cost": 1.48,
+    "liq": 0.4,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 1218.8333333333333,
+    "on_hand": 600,
+    "landing": 700,
+    "short": 1137.6666666666665,
+    "rush": 1381.4333333333334,
+    "margin": 0.97,
+    "cost": 0.98,
+    "liq": 0.4,
+    "open_units": 700
+   },
+   {
+    "sku": "C",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 190.66666666666666,
+    "on_hand": 348,
+    "landing": 0,
+    "short": 33.333333333333314,
+    "rush": 71.4666666666667,
+    "margin": 2.3300000000000005,
+    "cost": 2.32,
+    "liq": 0.4,
+    "open_units": 0
+   },
+   {
+    "sku": "D",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 695.3333333333334,
+    "on_hand": 815,
+    "landing": 0,
+    "short": 575.6666666666667,
+    "rush": 714.7333333333336,
+    "margin": 0.85,
+    "cost": 0.84,
+    "liq": 0.4,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "uci",
+  "firm": 6,
+  "who": "claude-opus-5-5@neutral@uci|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 518.3333333333334,
+    "on_hand": 642,
+    "landing": 0,
+    "short": 394.66666666666674,
+    "rush": 498.3333333333335,
+    "margin": 1.4700000000000002,
+    "cost": 1.48,
+    "liq": 0.4,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 1016.0,
+    "on_hand": 1077,
+    "landing": 0,
+    "short": 955.0,
+    "rush": 1158.2000000000003,
+    "margin": 0.97,
+    "cost": 0.98,
+    "liq": 0.4,
+    "open_units": 0
+   },
+   {
+    "sku": "C",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 236.66666666666666,
+    "on_hand": 339,
+    "landing": 0,
+    "short": 134.33333333333331,
+    "rush": 181.66666666666674,
+    "margin": 2.4265517241379304,
+    "cost": 2.48,
+    "liq": 0.4,
+    "open_units": 0
+   },
+   {
+    "sku": "D",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 693.3333333333334,
+    "on_hand": 699,
+    "landing": 0,
+    "short": 687.6666666666667,
+    "rush": 826.3333333333335,
+    "margin": 0.85,
+    "cost": 0.84,
+    "liq": 0.4,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "uci",
+  "firm": 7,
+  "who": "claude-opus-5-5@neutral@uci|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 490.6666666666667,
+    "on_hand": 606,
+    "landing": 0,
+    "short": 375.33333333333337,
+    "rush": 473.4666666666667,
+    "margin": 1.4700000000000002,
+    "cost": 1.48,
+    "liq": 0.4,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 990.5,
+    "on_hand": 1191,
+    "landing": 0,
+    "short": 790.0,
+    "rush": 988.1000000000004,
+    "margin": 0.97,
+    "cost": 0.98,
+    "liq": 0.4,
+    "open_units": 0
+   },
+   {
+    "sku": "C",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 161.5,
+    "on_hand": 264,
+    "landing": 0,
+    "short": 59.0,
+    "rush": 91.30000000000001,
+    "margin": 2.3300000000000005,
+    "cost": 2.32,
+    "liq": 0.4,
+    "open_units": 0
+   },
+   {
+    "sku": "D",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 683.5,
+    "on_hand": 683,
+    "landing": 0,
+    "short": 684.0,
+    "rush": 820.7,
+    "margin": 0.85,
+    "cost": 0.84,
+    "liq": 0.4,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "uci",
+  "firm": 8,
+  "who": "claude-opus-5-5@neutral@uci|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 523.8333333333334,
+    "on_hand": 306,
+    "landing": 350,
+    "short": 391.66666666666674,
+    "rush": 496.4333333333336,
+    "margin": 1.4700000000000002,
+    "cost": 1.48,
+    "liq": 0.4,
+    "open_units": 350
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 996.1666666666666,
+    "on_hand": 211,
+    "landing": 850,
+    "short": 931.3333333333333,
+    "rush": 1130.5666666666666,
+    "margin": 0.97,
+    "cost": 0.98,
+    "liq": 0.4,
+    "open_units": 850
+   },
+   {
+    "sku": "C",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 195.66666666666666,
+    "on_hand": 237,
+    "landing": 0,
+    "short": 154.33333333333331,
+    "rush": 193.4666666666667,
+    "margin": 2.3300000000000005,
+    "cost": 2.32,
+    "liq": 0.4,
+    "open_units": 0
+   },
+   {
+    "sku": "D",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 696.5,
+    "on_hand": 316,
+    "landing": 440,
+    "short": 637.0,
+    "rush": 776.3000000000002,
+    "margin": 0.85,
+    "cost": 0.84,
+    "liq": 0.4,
+    "open_units": 440
+   }
+  ]
+ },
+ {
+  "shops": "uci",
+  "firm": 9,
+  "who": "claude-opus-5-5@neutral@uci|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 526.8333333333334,
+    "on_hand": 550,
+    "landing": 0,
+    "short": 503.66666666666674,
+    "rush": 609.0333333333335,
+    "margin": 1.4700000000000002,
+    "cost": 1.48,
+    "liq": 0.4,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 998.6666666666666,
+    "on_hand": 921,
+    "landing": 0,
+    "short": 1076.3333333333333,
+    "rush": 1276.0666666666666,
+    "margin": 0.97,
+    "cost": 0.98,
+    "liq": 0.4,
+    "open_units": 0
+   },
+   {
+    "sku": "C",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 190.33333333333334,
+    "on_hand": 108,
+    "landing": 0,
+    "short": 272.6666666666667,
+    "rush": 310.7333333333334,
+    "margin": 2.3300000000000005,
+    "cost": 2.32,
+    "liq": 0.4,
+    "open_units": 0
+   },
+   {
+    "sku": "D",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 680.8333333333334,
+    "on_hand": 626,
+    "landing": 0,
+    "short": 735.6666666666667,
+    "rush": 871.8333333333335,
+    "margin": 0.85,
+    "cost": 0.84,
+    "liq": 0.4,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "uci",
+  "firm": 10,
+  "who": "claude-opus-5-5@neutral@uci|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 505.3333333333333,
+    "on_hand": 524,
+    "landing": 0,
+    "short": 486.66666666666663,
+    "rush": 587.7333333333333,
+    "margin": 1.4700000000000002,
+    "cost": 1.48,
+    "liq": 0.4,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 981.8333333333334,
+    "on_hand": 1021,
+    "landing": 0,
+    "short": 942.6666666666667,
+    "rush": 1139.0333333333338,
+    "margin": 0.97,
+    "cost": 0.98,
+    "liq": 0.4,
+    "open_units": 0
+   },
+   {
+    "sku": "C",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 204.83333333333334,
+    "on_hand": 333,
+    "landing": 0,
+    "short": 76.66666666666669,
+    "rush": 117.63333333333338,
+    "margin": 2.3300000000000005,
+    "cost": 2.32,
+    "liq": 0.4,
+    "open_units": 0
+   },
+   {
+    "sku": "D",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 700.6666666666666,
+    "on_hand": 634,
+    "landing": 0,
+    "short": 767.3333333333333,
+    "rush": 907.4666666666667,
+    "margin": 0.85,
+    "cost": 0.84,
+    "liq": 0.4,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 1,
+  "who": "claude-sonnet-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 274.3333333333333,
+    "on_hand": 265,
+    "landing": 300,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.9599999999999995,
+    "cost": 2.68,
+    "liq": 0.35,
+    "open_units": 300
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 380.3333333333333,
+    "on_hand": 0,
+    "landing": 750,
+    "short": 30.333333333333314,
+    "rush": 86.73333333333335,
+    "margin": 4.649999999999999,
+    "cost": 3.39,
+    "liq": 0.41,
+    "open_units": 750
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 2,
+  "who": "claude-sonnet-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 337.1666666666667,
+    "on_hand": 233,
+    "landing": 260,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.73,
+    "cost": 2.16,
+    "liq": 0.38,
+    "open_units": 260
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 341.8333333333333,
+    "on_hand": 66,
+    "landing": 700,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.92,
+    "cost": 2.12,
+    "liq": 0.45,
+    "open_units": 700
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 3,
+  "who": "claude-sonnet-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 479.1666666666667,
+    "on_hand": 134,
+    "landing": 900,
+    "short": 345.1666666666667,
+    "rush": 20.166666666666742,
+    "margin": 2.34,
+    "cost": 2.3,
+    "liq": 0.46,
+    "open_units": 900
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 211.33333333333334,
+    "on_hand": 41,
+    "landing": 600,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 4.039999999999999,
+    "cost": 3.1,
+    "liq": 0.38,
+    "open_units": 600
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 4,
+  "who": "claude-sonnet-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 179.83333333333334,
+    "on_hand": 0,
+    "landing": 300,
+    "short": 59.666666666666686,
+    "rush": 95.63333333333338,
+    "margin": 5.139999999999999,
+    "cost": 4.15,
+    "liq": 0.39,
+    "open_units": 500
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 308.0,
+    "on_hand": 264,
+    "landing": 300,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.2800000000000002,
+    "cost": 1.71,
+    "liq": 0.39,
+    "open_units": 300
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 5,
+  "who": "claude-sonnet-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 160.66666666666666,
+    "on_hand": 806,
+    "landing": 500,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.71,
+    "cost": 3.13,
+    "liq": 0.42,
+    "open_units": 500
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 207.16666666666666,
+    "on_hand": 503,
+    "landing": 400,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.79,
+    "cost": 1.6,
+    "liq": 0.46,
+    "open_units": 400
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 6,
+  "who": "claude-sonnet-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 373.1666666666667,
+    "on_hand": 151,
+    "landing": 380,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.31,
+    "cost": 1.73,
+    "liq": 0.4,
+    "open_units": 380
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 332.6666666666667,
+    "on_hand": 130,
+    "landing": 400,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.722845127519769,
+    "cost": 2.68,
+    "liq": 0.41,
+    "open_units": 400
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 7,
+  "who": "claude-sonnet-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 198.0,
+    "on_hand": 24,
+    "landing": 180,
+    "short": 0.0,
+    "rush": 13.800000000000011,
+    "margin": 4.31,
+    "cost": 5.63,
+    "liq": 0.46,
+    "open_units": 180
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 376.8333333333333,
+    "on_hand": 0,
+    "landing": 1200,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.12,
+    "cost": 2.42,
+    "liq": 0.38,
+    "open_units": 1200
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 8,
+  "who": "claude-sonnet-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 376.1666666666667,
+    "on_hand": 0,
+    "landing": 900,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.3900000000000001,
+    "cost": 1.75,
+    "liq": 0.38,
+    "open_units": 900
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 250.0,
+    "on_hand": 0,
+    "landing": 600,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.81,
+    "cost": 2.68,
+    "liq": 0.32,
+    "open_units": 600
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 9,
+  "who": "claude-sonnet-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 383.0,
+    "on_hand": 28,
+    "landing": 350,
+    "short": 5.0,
+    "rush": 43.30000000000001,
+    "margin": 2.13,
+    "cost": 1.66,
+    "liq": 0.46,
+    "open_units": 350
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 170.16666666666666,
+    "on_hand": 8,
+    "landing": 250,
+    "short": 82.33333333333331,
+    "rush": 116.36666666666667,
+    "margin": 1.6600000000000001,
+    "cost": 2.28,
+    "liq": 0.43,
+    "open_units": 250
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 10,
+  "who": "claude-sonnet-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 230.16666666666666,
+    "on_hand": 56,
+    "landing": 250,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.2766571428571436,
+    "cost": 3.27,
+    "liq": 0.41,
+    "open_units": 250
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 121.5,
+    "on_hand": 180,
+    "landing": 250,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.1700000000000002,
+    "cost": 1.07,
+    "liq": 0.35,
+    "open_units": 250
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 11,
+  "who": "claude-sonnet-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 374.6666666666667,
+    "on_hand": 142,
+    "landing": 860,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.8400000000000003,
+    "cost": 2.65,
+    "liq": 0.37,
+    "open_units": 860
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 147.5,
+    "on_hand": 322,
+    "landing": 0,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.17,
+    "cost": 1.02,
+    "liq": 0.31,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 12,
+  "who": "claude-sonnet-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 247.83333333333334,
+    "on_hand": 67,
+    "landing": 0,
+    "short": 428.6666666666667,
+    "rush": 478.23333333333335,
+    "margin": 1.2000000000000002,
+    "cost": 1.04,
+    "liq": 0.49,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 154.5,
+    "on_hand": 115,
+    "landing": 0,
+    "short": 194.0,
+    "rush": 224.90000000000003,
+    "margin": 7.97,
+    "cost": 6.22,
+    "liq": 0.37,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 13,
+  "who": "claude-sonnet-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 261.8333333333333,
+    "on_hand": 274,
+    "landing": 300,
+    "short": 0.0,
+    "rush": 2.033333333333303,
+    "margin": 1.75,
+    "cost": 1.54,
+    "liq": 0.32,
+    "open_units": 300
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 1,
+    "d": 369.3333333333333,
+    "on_hand": 26,
+    "landing": 400,
+    "short": 312.66666666666663,
+    "rush": 386.5333333333333,
+    "margin": 7.83,
+    "cost": 5.66,
+    "liq": 0.35,
+    "open_units": 400
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 14,
+  "who": "claude-sonnet-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 223.33333333333334,
+    "on_hand": 409,
+    "landing": 0,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.6900000000000004,
+    "cost": 3.75,
+    "liq": 0.43,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 179.33333333333334,
+    "on_hand": 664,
+    "landing": 0,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.9800000000000004,
+    "cost": 2.26,
+    "liq": 0.38,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 15,
+  "who": "claude-sonnet-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 4,
+    "L_cfg": 2,
+    "d": 127.33333333333333,
+    "on_hand": 182,
+    "landing": 400,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.0,
+    "cost": 0.99,
+    "liq": 0.43,
+    "open_units": 400
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 122.83333333333333,
+    "on_hand": 409,
+    "landing": 0,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 6.16,
+    "cost": 4.73,
+    "liq": 0.46,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 16,
+  "who": "claude-sonnet-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 385.6666666666667,
+    "on_hand": 429,
+    "landing": 450,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 6.9399999999999995,
+    "cost": 5.4,
+    "liq": 0.5,
+    "open_units": 450
+   },
+   {
+    "sku": "B",
+    "L": 3,
+    "L_cfg": 1,
+    "d": 341.6666666666667,
+    "on_hand": 0,
+    "landing": 900,
+    "short": 683.3333333333334,
+    "rush": 227.5,
+    "margin": 1.5,
+    "cost": 1.19,
+    "liq": 0.35,
+    "open_units": 900
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 17,
+  "who": "claude-sonnet-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 332.6666666666667,
+    "on_hand": 492,
+    "landing": 0,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 0.8799999999999999,
+    "cost": 1.06,
+    "liq": 0.48,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 340.0,
+    "on_hand": 164,
+    "landing": 800,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.11,
+    "cost": 1.53,
+    "liq": 0.35,
+    "open_units": 800
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 18,
+  "who": "claude-sonnet-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 197.66666666666666,
+    "on_hand": 0,
+    "landing": 210,
+    "short": 0.0,
+    "rush": 7.433333333333337,
+    "margin": 5.4399999999999995,
+    "cost": 7.65,
+    "liq": 0.43,
+    "open_units": 210
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 125.16666666666667,
+    "on_hand": 50,
+    "landing": 140,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 4.49,
+    "cost": 4.5,
+    "liq": 0.43,
+    "open_units": 140
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 19,
+  "who": "claude-sonnet-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 362.0,
+    "on_hand": 286,
+    "landing": 320,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.4000000000000001,
+    "cost": 1.99,
+    "liq": 0.31,
+    "open_units": 320
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 399.5,
+    "on_hand": 274,
+    "landing": 400,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.24,
+    "cost": 1.7,
+    "liq": 0.5,
+    "open_units": 400
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 20,
+  "who": "claude-sonnet-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 425.3333333333333,
+    "on_hand": 36,
+    "landing": 400,
+    "short": 0.0,
+    "rush": 31.866666666666674,
+    "margin": 7.245460076045626,
+    "cost": 5.82,
+    "liq": 0.3,
+    "open_units": 400
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 422.0,
+    "on_hand": 156,
+    "landing": 390,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.1999999999999997,
+    "cost": 1.94,
+    "liq": 0.44,
+    "open_units": 390
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 21,
+  "who": "claude-sonnet-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 238.66666666666666,
+    "on_hand": 177,
+    "landing": 400,
+    "short": 61.66666666666666,
+    "rush": 0.0,
+    "margin": 4.19,
+    "cost": 3.55,
+    "liq": 0.32,
+    "open_units": 400
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 123.33333333333333,
+    "on_hand": 7,
+    "landing": 140,
+    "short": 116.33333333333333,
+    "rush": 124.33333333333337,
+    "margin": 3.2600000000000002,
+    "cost": 2.78,
+    "liq": 0.36,
+    "open_units": 140
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 22,
+  "who": "claude-sonnet-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 167.5,
+    "on_hand": 177,
+    "landing": 170,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.3400000000000003,
+    "cost": 1.15,
+    "liq": 0.38,
+    "open_units": 170
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 305.0,
+    "on_hand": 303,
+    "landing": 250,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 3.222272108843537,
+    "cost": 3.13,
+    "liq": 0.47,
+    "open_units": 250
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 23,
+  "who": "claude-sonnet-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 172.16666666666666,
+    "on_hand": 0,
+    "landing": 500,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 3.5999999999999988,
+    "cost": 4.44,
+    "liq": 0.34,
+    "open_units": 500
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 135.66666666666666,
+    "on_hand": 0,
+    "landing": 200,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 3.04,
+    "cost": 3.25,
+    "liq": 0.31,
+    "open_units": 200
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 24,
+  "who": "claude-sonnet-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 215.33333333333334,
+    "on_hand": 102,
+    "landing": 0,
+    "short": 113.33333333333334,
+    "rush": 134.8666666666667,
+    "margin": 1.83,
+    "cost": 1.46,
+    "liq": 0.35,
+    "open_units": 250
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 335.6666666666667,
+    "on_hand": 51,
+    "landing": 400,
+    "short": 220.33333333333337,
+    "rush": 287.4666666666668,
+    "margin": 3.2800000000000002,
+    "cost": 2.71,
+    "liq": 0.37,
+    "open_units": 400
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 25,
+  "who": "claude-sonnet-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 294.6666666666667,
+    "on_hand": 0,
+    "landing": 650,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.7399999999999998,
+    "cost": 2.35,
+    "liq": 0.48,
+    "open_units": 650
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 247.5,
+    "on_hand": 118,
+    "landing": 240,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.6899999999999995,
+    "cost": 2.2,
+    "liq": 0.33,
+    "open_units": 240
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 26,
+  "who": "claude-sonnet-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 312.6666666666667,
+    "on_hand": 306,
+    "landing": 270,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.6,
+    "cost": 2.39,
+    "liq": 0.45,
+    "open_units": 270
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 316.0,
+    "on_hand": 348,
+    "landing": 400,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.75,
+    "cost": 2.04,
+    "liq": 0.45,
+    "open_units": 400
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 27,
+  "who": "claude-sonnet-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 460.5,
+    "on_hand": 28,
+    "landing": 450,
+    "short": 0.0,
+    "rush": 28.550000000000068,
+    "margin": 8.819999999999999,
+    "cost": 8.22,
+    "liq": 0.48,
+    "open_units": 450
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 168.0,
+    "on_hand": 131,
+    "landing": 160,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.6400000000000001,
+    "cost": 1.4,
+    "liq": 0.44,
+    "open_units": 160
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 28,
+  "who": "claude-sonnet-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 246.66666666666666,
+    "on_hand": 35,
+    "landing": 760,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 4.052506329113925,
+    "cost": 3.52,
+    "liq": 0.39,
+    "open_units": 760
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 156.5,
+    "on_hand": 36,
+    "landing": 150,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.1700000000000002,
+    "cost": 1.47,
+    "liq": 0.47,
+    "open_units": 150
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 29,
+  "who": "claude-sonnet-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 198.5,
+    "on_hand": 54,
+    "landing": 600,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 3.9899999999999998,
+    "cost": 2.9,
+    "liq": 0.46,
+    "open_units": 600
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 173.5,
+    "on_hand": 212,
+    "landing": 300,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 6.71,
+    "cost": 6.28,
+    "liq": 0.31,
+    "open_units": 300
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 30,
+  "who": "claude-sonnet-5-5@neutral|hidden",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 273.3333333333333,
+    "on_hand": 338,
+    "landing": 400,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.61,
+    "cost": 3.48,
+    "liq": 0.31,
+    "open_units": 400
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 180.33333333333334,
+    "on_hand": 364,
+    "landing": 200,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 3.2099999999999995,
+    "cost": 2.43,
+    "liq": 0.44,
+    "open_units": 200
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 1,
+  "who": "claude-sonnet-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 245.33333333333334,
+    "on_hand": 251,
+    "landing": 0,
+    "short": 0.0,
+    "rush": 18.866666666666674,
+    "margin": 2.9599999999999995,
+    "cost": 2.68,
+    "liq": 0.35,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 329.3333333333333,
+    "on_hand": 63,
+    "landing": 300,
+    "short": 295.66666666666663,
+    "rush": 361.5333333333333,
+    "margin": 4.649999999999999,
+    "cost": 3.39,
+    "liq": 0.41,
+    "open_units": 300
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 2,
+  "who": "claude-sonnet-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 295.3333333333333,
+    "on_hand": 51,
+    "landing": 0,
+    "short": 244.33333333333331,
+    "rush": 273.8666666666667,
+    "margin": 1.73,
+    "cost": 2.16,
+    "liq": 0.38,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 235.16666666666666,
+    "on_hand": 155,
+    "landing": 0,
+    "short": 315.3333333333333,
+    "rush": 362.3666666666667,
+    "margin": 2.92,
+    "cost": 2.12,
+    "liq": 0.45,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 3,
+  "who": "claude-sonnet-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 453.0,
+    "on_hand": 9,
+    "landing": 0,
+    "short": 897.0,
+    "rush": 987.6000000000001,
+    "margin": 2.34,
+    "cost": 2.3,
+    "liq": 0.46,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 206.16666666666666,
+    "on_hand": 26,
+    "landing": 0,
+    "short": 386.3333333333333,
+    "rush": 427.56666666666666,
+    "margin": 4.039999999999999,
+    "cost": 3.1,
+    "liq": 0.38,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 4,
+  "who": "claude-sonnet-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 170.66666666666666,
+    "on_hand": 0,
+    "landing": 0,
+    "short": 341.3333333333333,
+    "rush": 375.4666666666667,
+    "margin": 5.139999999999999,
+    "cost": 4.15,
+    "liq": 0.39,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 259.0,
+    "on_hand": 32,
+    "landing": 0,
+    "short": 227.0,
+    "rush": 252.90000000000003,
+    "margin": 2.2800000000000002,
+    "cost": 1.71,
+    "liq": 0.39,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 5,
+  "who": "claude-sonnet-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 237.5,
+    "on_hand": 166,
+    "landing": 500,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.71,
+    "cost": 3.13,
+    "liq": 0.42,
+    "open_units": 500
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 344.3333333333333,
+    "on_hand": 442,
+    "landing": 0,
+    "short": 246.66666666666663,
+    "rush": 315.5333333333333,
+    "margin": 1.79,
+    "cost": 1.6,
+    "liq": 0.46,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 6,
+  "who": "claude-sonnet-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 384.5,
+    "on_hand": 161,
+    "landing": 0,
+    "short": 223.5,
+    "rush": 261.95000000000005,
+    "margin": 2.31,
+    "cost": 1.73,
+    "liq": 0.4,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 298.3333333333333,
+    "on_hand": 0,
+    "landing": 300,
+    "short": 0.0,
+    "rush": 28.166666666666686,
+    "margin": 1.722845127519769,
+    "cost": 2.68,
+    "liq": 0.41,
+    "open_units": 300
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 7,
+  "who": "claude-sonnet-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 192.66666666666666,
+    "on_hand": 52,
+    "landing": 0,
+    "short": 140.66666666666666,
+    "rush": 159.93333333333334,
+    "margin": 4.31,
+    "cost": 5.63,
+    "liq": 0.46,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 285.8333333333333,
+    "on_hand": 0,
+    "landing": 0,
+    "short": 571.6666666666666,
+    "rush": 628.8333333333334,
+    "margin": 2.12,
+    "cost": 2.42,
+    "liq": 0.38,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 8,
+  "who": "claude-sonnet-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 409.3333333333333,
+    "on_hand": 40,
+    "landing": 400,
+    "short": 378.66666666666663,
+    "rush": 460.5333333333334,
+    "margin": 1.3900000000000001,
+    "cost": 1.75,
+    "liq": 0.38,
+    "open_units": 400
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 247.66666666666666,
+    "on_hand": 82,
+    "landing": 200,
+    "short": 213.33333333333331,
+    "rush": 262.8666666666667,
+    "margin": 2.81,
+    "cost": 2.68,
+    "liq": 0.32,
+    "open_units": 200
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 9,
+  "who": "claude-sonnet-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 426.0,
+    "on_hand": 0,
+    "landing": 300,
+    "short": 126.0,
+    "rush": 168.60000000000002,
+    "margin": 2.13,
+    "cost": 1.66,
+    "liq": 0.46,
+    "open_units": 300
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 195.33333333333334,
+    "on_hand": 168,
+    "landing": 0,
+    "short": 222.66666666666669,
+    "rush": 261.7333333333334,
+    "margin": 1.6600000000000001,
+    "cost": 2.28,
+    "liq": 0.43,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 10,
+  "who": "claude-sonnet-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 259.6666666666667,
+    "on_hand": 188,
+    "landing": 0,
+    "short": 71.66666666666669,
+    "rush": 97.63333333333338,
+    "margin": 2.2766571428571436,
+    "cost": 3.27,
+    "liq": 0.41,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 165.0,
+    "on_hand": 45,
+    "landing": 170,
+    "short": 115.0,
+    "rush": 148.00000000000006,
+    "margin": 1.1700000000000002,
+    "cost": 1.07,
+    "liq": 0.35,
+    "open_units": 170
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 11,
+  "who": "claude-sonnet-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 373.5,
+    "on_hand": 0,
+    "landing": 560,
+    "short": 187.0,
+    "rush": 261.70000000000005,
+    "margin": 2.8400000000000003,
+    "cost": 2.65,
+    "liq": 0.37,
+    "open_units": 560
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 151.0,
+    "on_hand": 182,
+    "landing": 0,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.17,
+    "cost": 1.02,
+    "liq": 0.31,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 12,
+  "who": "claude-sonnet-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 273.0,
+    "on_hand": 0,
+    "landing": 300,
+    "short": 246.0,
+    "rush": 300.6,
+    "margin": 1.2000000000000002,
+    "cost": 1.04,
+    "liq": 0.49,
+    "open_units": 300
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 185.66666666666666,
+    "on_hand": 0,
+    "landing": 0,
+    "short": 371.3333333333333,
+    "rush": 408.4666666666667,
+    "margin": 7.97,
+    "cost": 6.22,
+    "liq": 0.37,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 13,
+  "who": "claude-sonnet-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 257.6666666666667,
+    "on_hand": 169,
+    "landing": 0,
+    "short": 346.33333333333337,
+    "rush": 397.8666666666668,
+    "margin": 1.75,
+    "cost": 1.54,
+    "liq": 0.32,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 1,
+    "d": 378.6666666666667,
+    "on_hand": 24,
+    "landing": 0,
+    "short": 733.3333333333334,
+    "rush": 809.0666666666667,
+    "margin": 7.83,
+    "cost": 5.66,
+    "liq": 0.35,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 14,
+  "who": "claude-sonnet-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 256.5,
+    "on_hand": 211,
+    "landing": 0,
+    "short": 45.5,
+    "rush": 71.15000000000003,
+    "margin": 2.6900000000000004,
+    "cost": 3.75,
+    "liq": 0.43,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 287.5,
+    "on_hand": 256,
+    "landing": 0,
+    "short": 319.0,
+    "rush": 376.5,
+    "margin": 1.9800000000000004,
+    "cost": 2.26,
+    "liq": 0.38,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 15,
+  "who": "claude-sonnet-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 4,
+    "L_cfg": 2,
+    "d": 209.33333333333334,
+    "on_hand": 92,
+    "landing": 700,
+    "short": 45.33333333333343,
+    "rush": 129.06666666666683,
+    "margin": 1.0,
+    "cost": 0.99,
+    "liq": 0.43,
+    "open_units": 700
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 223.0,
+    "on_hand": 655,
+    "landing": 0,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 6.16,
+    "cost": 4.73,
+    "liq": 0.46,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 16,
+  "who": "claude-sonnet-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 387.3333333333333,
+    "on_hand": 73,
+    "landing": 230,
+    "short": 84.33333333333331,
+    "rush": 123.06666666666666,
+    "margin": 6.9399999999999995,
+    "cost": 5.4,
+    "liq": 0.5,
+    "open_units": 230
+   },
+   {
+    "sku": "B",
+    "L": 3,
+    "L_cfg": 1,
+    "d": 317.1666666666667,
+    "on_hand": 0,
+    "landing": 300,
+    "short": 651.5,
+    "rush": 746.6500000000001,
+    "margin": 1.5,
+    "cost": 1.19,
+    "liq": 0.35,
+    "open_units": 300
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 17,
+  "who": "claude-sonnet-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 305.3333333333333,
+    "on_hand": 469,
+    "landing": 0,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 0.8799999999999999,
+    "cost": 1.06,
+    "liq": 0.48,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 266.1666666666667,
+    "on_hand": 276,
+    "landing": 350,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.11,
+    "cost": 1.53,
+    "liq": 0.35,
+    "open_units": 350
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 18,
+  "who": "claude-sonnet-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 327.0,
+    "on_hand": 139,
+    "landing": 0,
+    "short": 188.0,
+    "rush": 220.70000000000005,
+    "margin": 5.4399999999999995,
+    "cost": 7.65,
+    "liq": 0.43,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 191.83333333333334,
+    "on_hand": 65,
+    "landing": 0,
+    "short": 126.83333333333334,
+    "rush": 146.01666666666668,
+    "margin": 4.49,
+    "cost": 4.5,
+    "liq": 0.43,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 19,
+  "who": "claude-sonnet-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 362.0,
+    "on_hand": 83,
+    "landing": 320,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.4000000000000001,
+    "cost": 1.99,
+    "liq": 0.31,
+    "open_units": 320
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 399.5,
+    "on_hand": 127,
+    "landing": 300,
+    "short": 0.0,
+    "rush": 12.450000000000045,
+    "margin": 2.24,
+    "cost": 1.7,
+    "liq": 0.5,
+    "open_units": 300
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 20,
+  "who": "claude-sonnet-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 410.5,
+    "on_hand": 207,
+    "landing": 300,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 7.245460076045626,
+    "cost": 5.82,
+    "liq": 0.3,
+    "open_units": 300
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 409.6666666666667,
+    "on_hand": 104,
+    "landing": 390,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.1999999999999997,
+    "cost": 1.94,
+    "liq": 0.44,
+    "open_units": 390
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 21,
+  "who": "claude-sonnet-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 293.1666666666667,
+    "on_hand": 0,
+    "landing": 330,
+    "short": 256.33333333333337,
+    "rush": 314.9666666666668,
+    "margin": 4.19,
+    "cost": 3.55,
+    "liq": 0.32,
+    "open_units": 330
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 189.16666666666666,
+    "on_hand": 0,
+    "landing": 0,
+    "short": 378.3333333333333,
+    "rush": 416.1666666666667,
+    "margin": 3.2600000000000002,
+    "cost": 2.78,
+    "liq": 0.36,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 22,
+  "who": "claude-sonnet-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 141.66666666666666,
+    "on_hand": 202,
+    "landing": 0,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.3400000000000003,
+    "cost": 1.15,
+    "liq": 0.38,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 263.6666666666667,
+    "on_hand": 133,
+    "landing": 0,
+    "short": 130.66666666666669,
+    "rush": 157.03333333333336,
+    "margin": 3.222272108843537,
+    "cost": 3.13,
+    "liq": 0.47,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 23,
+  "who": "claude-sonnet-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 231.33333333333334,
+    "on_hand": 251,
+    "landing": 0,
+    "short": 211.66666666666669,
+    "rush": 257.9333333333334,
+    "margin": 3.5999999999999988,
+    "cost": 4.44,
+    "liq": 0.34,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 146.66666666666666,
+    "on_hand": 115,
+    "landing": 0,
+    "short": 31.666666666666657,
+    "rush": 46.33333333333334,
+    "margin": 3.04,
+    "cost": 3.25,
+    "liq": 0.31,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 24,
+  "who": "claude-sonnet-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 231.0,
+    "on_hand": 324,
+    "landing": 0,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.83,
+    "cost": 1.46,
+    "liq": 0.35,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 306.0,
+    "on_hand": 70,
+    "landing": 300,
+    "short": 242.0,
+    "rush": 303.20000000000005,
+    "margin": 3.2800000000000002,
+    "cost": 2.71,
+    "liq": 0.37,
+    "open_units": 300
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 25,
+  "who": "claude-sonnet-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 342.5,
+    "on_hand": 187,
+    "landing": 0,
+    "short": 498.0,
+    "rush": 566.5000000000001,
+    "margin": 2.7399999999999998,
+    "cost": 2.35,
+    "liq": 0.48,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 264.6666666666667,
+    "on_hand": 316,
+    "landing": 0,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 2.6899999999999995,
+    "cost": 2.2,
+    "liq": 0.33,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 26,
+  "who": "claude-sonnet-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 312.6666666666667,
+    "on_hand": 248,
+    "landing": 0,
+    "short": 64.66666666666669,
+    "rush": 95.9333333333334,
+    "margin": 2.6,
+    "cost": 2.39,
+    "liq": 0.45,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 316.0,
+    "on_hand": 66,
+    "landing": 290,
+    "short": 0.0,
+    "rush": 0.0,
+    "margin": 1.75,
+    "cost": 2.04,
+    "liq": 0.45,
+    "open_units": 290
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 27,
+  "who": "claude-sonnet-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 506.8333333333333,
+    "on_hand": 0,
+    "landing": 300,
+    "short": 206.83333333333331,
+    "rush": 257.51666666666665,
+    "margin": 8.819999999999999,
+    "cost": 8.22,
+    "liq": 0.48,
+    "open_units": 300
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 169.16666666666666,
+    "on_hand": 0,
+    "landing": 160,
+    "short": 9.166666666666657,
+    "rush": 26.083333333333343,
+    "margin": 1.6400000000000001,
+    "cost": 1.4,
+    "liq": 0.44,
+    "open_units": 160
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 28,
+  "who": "claude-sonnet-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 238.16666666666666,
+    "on_hand": 0,
+    "landing": 0,
+    "short": 476.3333333333333,
+    "rush": 523.9666666666667,
+    "margin": 4.052506329113925,
+    "cost": 3.52,
+    "liq": 0.39,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 1,
+    "L_cfg": 1,
+    "d": 150.16666666666666,
+    "on_hand": 0,
+    "landing": 100,
+    "short": 50.16666666666666,
+    "rush": 65.18333333333334,
+    "margin": 1.1700000000000002,
+    "cost": 1.47,
+    "liq": 0.47,
+    "open_units": 100
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 29,
+  "who": "claude-sonnet-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 268.6666666666667,
+    "on_hand": 0,
+    "landing": 0,
+    "short": 537.3333333333334,
+    "rush": 591.0666666666667,
+    "margin": 3.9899999999999998,
+    "cost": 2.9,
+    "liq": 0.46,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 195.33333333333334,
+    "on_hand": 0,
+    "landing": 0,
+    "short": 390.6666666666667,
+    "rush": 429.7333333333334,
+    "margin": 6.71,
+    "cost": 6.28,
+    "liq": 0.31,
+    "open_units": 0
+   }
+  ]
+ },
+ {
+  "shops": "corner",
+  "firm": 30,
+  "who": "claude-sonnet-5-5@neutral|seen",
+  "need": [
+   {
+    "sku": "A",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 279.6666666666667,
+    "on_hand": 214,
+    "landing": 0,
+    "short": 345.33333333333337,
+    "rush": 401.26666666666677,
+    "margin": 2.61,
+    "cost": 3.48,
+    "liq": 0.31,
+    "open_units": 0
+   },
+   {
+    "sku": "B",
+    "L": 2,
+    "L_cfg": 2,
+    "d": 169.66666666666666,
+    "on_hand": 230,
+    "landing": 0,
+    "short": 109.33333333333331,
+    "rush": 143.26666666666665,
+    "margin": 3.2099999999999995,
+    "cost": 2.43,
+    "liq": 0.44,
+    "open_units": 0
+   }
+  ]
+ }
+]

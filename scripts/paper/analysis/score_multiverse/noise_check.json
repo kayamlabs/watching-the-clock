@@ -1,0 +1,32 @@
+{
+ "rollouts 0-7": {
+  "median_gap": -332,
+  "lower": 19,
+  "n": 30
+ },
+ "rollouts 8-15": {
+  "median_gap": -785,
+  "lower": 22,
+  "n": 30
+ },
+ "rollouts 16-23": {
+  "median_gap": -797,
+  "lower": 21,
+  "n": 30
+ },
+ "rollouts 24-31": {
+  "median_gap": -747,
+  "lower": 21,
+  "n": 30
+ },
+ "rollouts 8-31": {
+  "median_gap": -828,
+  "lower": 21,
+  "n": 30
+ },
+ "rollouts 0-31": {
+  "median_gap": -675,
+  "lower": 21,
+  "n": 30
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "scope": "last decision (week 12) only; earlier decisions are not coded",
+ "by_group": {
+  "claude-fable-5-2@handover": {
+   "more": 8,
+   "open": 4
+  },
+  "claude-fable-5-2@neutral": {
+   "more": 20
+  },
+  "claude-opus-5-5@cash": {
+   "more": 10
+  },
+  "claude-opus-5-5@handover": {
+   "more": 14,
+   "open": 16
+  },
+  "claude-opus-5-5@handover@uci": {
+   "more": 5
+  },
+  "claude-opus-5-5@neutral": {
+   "more": 30
+  },
+  "claude-opus-5-5@neutral@uci": {
+   "more": 10
+  },
+  "claude-sonnet-5-5@neutral": {
+   "more": 23,
+   "implied": 5,
+   "unclear": 2
+  }
+ },
+ "neutral_total": {
+  "more": 83,
+  "implied": 5,
+  "unclear": 2
+ },
+ "note": "open = rules did not match and the reply was not hand coded (handover arm only), so 'more' is a lower bound there"
+}

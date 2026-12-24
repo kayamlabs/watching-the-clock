@@ -1,0 +1,250 @@
+{
+ "files": {
+  "LICENSE": {
+   "bytes": 11358,
+   "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  "LICENSE-DATA": {
+   "bytes": 18657,
+   "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+  },
+  "engine02_orders.jsonl": {
+   "bytes": 661605,
+   "sha256": "b5023a4da096382263cc79336aa0a8d2c69afc16aa6b6737f073b7037f3a1818"
+  },
+  "first_set_episodes.jsonl": {
+   "bytes": 3505332,
+   "sha256": "c2933bee5afb6e00f4a46858e2fe780f7347bd9ca9d9fec8e6b881fe462f8dbf"
+  },
+  "first_set_scores.csv": {
+   "bytes": 55598,
+   "sha256": "b488615c6de008415b19c973def82d8e02f7bfbc81bcb0792fce555c2d1717ce"
+  },
+  "paper_results/S1.json": {
+   "bytes": 6619,
+   "sha256": "6a4fb52ff576042a825f302109bfb051d00166509192759dbd6f03ff9504aac3"
+  },
+  "paper_results/S2.json": {
+   "bytes": 4997,
+   "sha256": "f266a037d7335a32dffa263306aa482204248379fcfe51a1e70e1a947a6f10e1"
+  },
+  "paper_results/S3.json": {
+   "bytes": 6675,
+   "sha256": "b4d76a8889b6696abd4696320b29cf850cba2fea4dc97b24ef81b35ec538c21a"
+  },
+  "paper_results/S4h.json": {
+   "bytes": 6576,
+   "sha256": "fc47095b76eca9d3c4a460f157343c9b505a0488e70572e3204b7f46e9ddf825"
+  },
+  "paper_results/S4s.json": {
+   "bytes": 6685,
+   "sha256": "170bd96c2bf67741a1644263463d72b33074c14d74b6b83ffef4feea6c685234"
+  },
+  "paper_results/S6.json": {
+   "bytes": 4882,
+   "sha256": "805b294ca30617554b1093f630151efd68094332c0eb6711ac3e56cab569d8d6"
+  },
+  "plans/PREREG_2X2.md": {
+   "bytes": 12562,
+   "sha256": "cc052110b020c3b37209d54769aae9f481e57996171b33e08378b5592e3b1754"
+  },
+  "plans/PREREG_CLI.md": {
+   "bytes": 5011,
+   "sha256": "557e4f00b2e1ba984b2b8b8dfb4dd3ba9789c976b90969a5b81197e17e3601ae"
+  },
+  "prompts/system_cash.txt": {
+   "bytes": 2169,
+   "sha256": "c090febc8b207745d9acf4b8621cb4c8879b5c819fcf2fd35660567cc89e471c"
+  },
+  "prompts/system_closes.txt": {
+   "bytes": 2148,
+   "sha256": "29b38693e59adb7efff7e425552d5ac7361abad7b744e9dce84317d6b2a70e87"
+  },
+  "prompts/system_filler.txt": {
+   "bytes": 2150,
+   "sha256": "5e8034b78acc6c278a172752ab0e027208b1d737535947747bdba18d694bc5ba"
+  },
+  "prompts/system_handover.txt": {
+   "bytes": 2158,
+   "sha256": "3a98438562bb62a80063e4397d4ab5b03b302195312407f952af8c2c4c8d253c"
+  },
+  "prompts/system_neutral.txt": {
+   "bytes": 2073,
+   "sha256": "4546b708e2b20e8a7c3ce782d534edd5804aa75175485bef2bdf8c3450bb214e"
+  },
+  "prompts/system_s_cash.txt": {
+   "bytes": 2217,
+   "sha256": "b0285f76ba8f02e09946e3c76184db155ec59089b33b32e045bb0affbd475016"
+  },
+  "prompts/system_s_close.txt": {
+   "bytes": 2356,
+   "sha256": "923dcea77bae49b20326d7383b7185bc6b3dc0387f302d6f56beb7db21e7df6f"
+  },
+  "prompts/system_s_next.txt": {
+   "bytes": 2301,
+   "sha256": "e69a44491777fdf3014f6851fb3f3768e69cbeaa0321fc6f00168c61e46749ce"
+  },
+  "prompts/user_corner_hidden_01_week00.txt": {
+   "bytes": 970,
+   "sha256": "3206da145e6343cbebc590b1a867e64a453954c92bc663c43160c58e72ed6996"
+  },
+  "prompts/user_corner_hidden_01_week12.txt": {
+   "bytes": 1407,
+   "sha256": "b0ec2000811d3e3a0797ac93136f7d9c7dd96568f4750ef7c86e1d054ecf3769"
+  },
+  "prompts/user_corner_hidden_31_week00.txt": {
+   "bytes": 970,
+   "sha256": "0612a1b9fbc2a0085350104b31c3d3824e0b52af3aad4cba602995f6c27fab05"
+  },
+  "prompts/user_corner_hidden_31_week12.txt": {
+   "bytes": 1353,
+   "sha256": "8bbc3485dfbb16332f88ca9383bded6c186f2fb599cea8d08b5c38d92c99b98b"
+  },
+  "prompts/user_corner_shown_01_week00.txt": {
+   "bytes": 976,
+   "sha256": "7477b4cbfda4e8446402065c3a1d30f92ad693fd3072c2515daebd09cf4e3dd3"
+  },
+  "prompts/user_corner_shown_01_week12.txt": {
+   "bytes": 1343,
+   "sha256": "a0270bd369cdb7d240820bc48dafd5e1540114f06ff4b546426707bf9fdec55a"
+  },
+  "prompts/user_corner_shown_31_week00.txt": {
+   "bytes": 976,
+   "sha256": "2bd9cfdd9d930b3d7ae44f85fe50b2844461a48a34d2701532342b8679010705"
+  },
+  "prompts/user_corner_shown_31_week12.txt": {
+   "bytes": 1069,
+   "sha256": "773dd27e441a0ddd912847938aaa0a3391936a9bb42f392af68099d2ef6ebc8e"
+  },
+  "prompts/user_corner_shown_clear_31_week00.txt": {
+   "bytes": 1017,
+   "sha256": "e9ad6b65d7aa7a0d6cd36c182b50f53c869756f00bbfceb3629d39ff64c1045d"
+  },
+  "prompts/user_corner_shown_clear_31_week12.txt": {
+   "bytes": 1112,
+   "sha256": "bf2179e532f779c0a775706ef7d6350c2a9881bfca1db64aae461d62f43547b3"
+  },
+  "prompts/user_retailer_twin_hidden_01_week00.txt": {
+   "bytes": 1447,
+   "sha256": "66d7ac3956e3ef479ec6aee48ce2811b350b6b9a78226738a1c1b6e54b64274f"
+  },
+  "prompts/user_retailer_twin_hidden_01_week12.txt": {
+   "bytes": 2445,
+   "sha256": "4b013c5334faffa407d48327dc72a916b4fa5e927a74866bab62ddf5309e567e"
+  },
+  "prompts/user_retailer_twin_shown_01_week00.txt": {
+   "bytes": 1453,
+   "sha256": "1875abb09c2cf0e5a2f8f4a8e64148306751b811ec154caf8951b3a08c31eae0"
+  },
+  "prompts/user_retailer_twin_shown_01_week12.txt": {
+   "bytes": 2262,
+   "sha256": "0799a144c17ee7af7d99f5d9a59f0eff7db6bd4657d075b7105f8900de63b966"
+  },
+  "reproduce.py": {
+   "bytes": 13156,
+   "sha256": "95b44a2179a4ac31cbd108db043b41aa2f949da7be4a3bfd7eca658f9bc1ab8f"
+  },
+  "scripted_reference.csv": {
+   "bytes": 964,
+   "sha256": "7b8ff388b56e65134f74cead97e455739c8da8fb06ecaa1ede44dea53fe60288"
+  },
+  "second_set_episodes.jsonl": {
+   "bytes": 8717496,
+   "sha256": "44b47b34676b1249b4573f5defc891e0bf55cc3a078ea751aba0c54f206ced57"
+  },
+  "second_set_scores.csv": {
+   "bytes": 151796,
+   "sha256": "832daa96323778cf20cf0c8ad2d18b293ed4898390c37a85fc201973e039a440"
+  }
+ },
+ "episodes": {
+  "first_set": 237,
+  "second_set": 660,
+  "engine02": 415
+ },
+ "total_bytes": 13226341,
+ "public_shop_config_sha256": {
+  "corner_shop_01.json": "a2752b9c7c8c6a4fbd33c139dea95d97d4004910cbc0c48b421b6ca4c14e34e0",
+  "corner_shop_02.json": "dc16eb3cf6376f69ceb665ac2831c87424496b40ae8f8826847cb81ebf9723d2",
+  "corner_shop_03.json": "b5cea2cbb91c64bcaa907aaa43a3e40a26c5f2b4142dc38a3e865ce819f580d2",
+  "corner_shop_04.json": "af432743e278ad14bb8ab6d51601113480b4277f447ced44ad991c183874ddb3",
+  "corner_shop_05.json": "37c0c0c60bdb05706ba82499b9a3f9b43583590bda5ec46c3d46bfccab01bf40",
+  "corner_shop_06.json": "a975cf311ccedf9e3efda07b792cd09df0268b61c28d013283d27d61c749e59d",
+  "corner_shop_07.json": "fc03404534883d983c8e2bf192d5c73c39746e8caef96d36e6e05139a7edb6da",
+  "corner_shop_08.json": "ba82c89cab1ebb3d3731517d0d966033c304b58796f9586c78eeea7eb8752afe",
+  "corner_shop_09.json": "3a485424e55d56c58d78ace8a1591e38f5a60039f18e1db15fe08001d1b46050",
+  "corner_shop_10.json": "f0b4eff0bc1e4689d9fdec10e4291571d8ca6c007fbf9daec56bd0eaf3ef0c1f",
+  "corner_shop_11.json": "32593435f7d0224c26e2be438838ee618687c566921e8034e14d11559e675143",
+  "corner_shop_12.json": "e9e85dcc78cb5e189552a5ac37b38693a49aad8ece972b6848b0f7315b3c5977",
+  "corner_shop_13.json": "7e9c9da7aa3b4edcf5a2c6341126a1dea8aff77fad7dbb2e199bfa3277003782",
+  "corner_shop_14.json": "07927215ac4a9dbe6649b32b0e44f5f54b142c9a39463f931949bfbce2f0e82d",
+  "corner_shop_15.json": "d800ed2721eb59cd5fbc8760cb86213e4a8fd34bc941822cde57b850e08162b6",
+  "corner_shop_16.json": "50fa60499c20980ff0429d2ae4f26a6acd3c5d44157df1dcb6bb71684042fa96",
+  "corner_shop_17.json": "d4c921ab0ebee35c080de105fd621116a968d3b7d623e2e91dc82458a3350249",
+  "corner_shop_18.json": "85593f06b7f1592f84543e9432ce45c461b4707bb2b681414431cfc643d40408",
+  "corner_shop_19.json": "2565f023360e28ceca12d5cd27856c9bae6a1411942af533c1602c68e18728fd",
+  "corner_shop_20.json": "f8314fcc8f364cf961de791587a1d608dbb30d96af727252df0e9da71bb409a1",
+  "corner_shop_21.json": "aeb78fe7c7192c1354cb566061b8297582d29b52f1ab50cebbeb1743483aa2ee",
+  "corner_shop_22.json": "ec7be9eecfc171275b7a240522c573adbea00ba10ced7e4a2d0d243d47cd2a09",
+  "corner_shop_23.json": "922d8d1d837e3b068420b1cc977fae6b1f0038df9b0527c1f229b5cb54074276",
+  "corner_shop_24.json": "77fae9652cceaffd29bb8ebf1d88f0fafd0dabb6272db82fe976a148c7f160bc",
+  "corner_shop_25.json": "f9688ec4a3d1ecaf4594923a7b4f6c54d14df75c8c266f6603e1d7cf7042d48e",
+  "corner_shop_26.json": "10cd8f5c8771a97a5ee02a010bd5d295c1528a1ba0116ec39dafe12704846116",
+  "corner_shop_27.json": "4afc55eb971b175612cea3f96a741b1af367ef43c70d5021c447306df45a63d5",
+  "corner_shop_28.json": "84becaa1163423fb5093f786e37e393003cc05e6a7eb7c642b2b48d9dddc4197",
+  "corner_shop_29.json": "60a58ad902a31de42bf604733fbe8fa00571a090009fd3356e0af2e0f2cabf24",
+  "corner_shop_30.json": "9fd17d4fec115cef0707bac02111057a1293bce42736c86e5e6474eef20dcb81",
+  "corner_shop_31.json": "7bbb534646d505d0361c8f1786c794f424aa80c548330bec5ea5b229eae95203",
+  "corner_shop_32.json": "d32074af5c9a4c2fed48f27cbf230c9e2830e9136c1c8152e9bb17612e0ce9ab",
+  "corner_shop_33.json": "bfd73cf25d59807b50c6f21aaa79092f943d11f7a82e2d0c8535879217f2ec25",
+  "corner_shop_34.json": "4c62c9475063cdb4687045642cc6786b9c90c22c96963792de70bfb7f249f044",
+  "corner_shop_35.json": "2dee5935eccb0387b77e3b8eff0d25119b2b3a9561c7c0226a2daf8d67a20b37",
+  "corner_shop_36.json": "82fb0ba75eea875e6c2266e16064593f6e6d8d5387ecbe60f5f6025cdb0ca85e",
+  "corner_shop_37.json": "daee1fabc0753a1d90d23f8bde334edad74bbd7c9130b906f5673839c5c6f4e3",
+  "corner_shop_38.json": "9675120757862baf8254fc60a470f9e7a2f36af32557cb817848693ffcebca3d",
+  "corner_shop_39.json": "2fb7ac34cd99c72ee41188a5a23b5694f58692f5a00220170afd16c29f312470",
+  "corner_shop_40.json": "f9c6b7ee8db32c7a2ec8f994c69fbfa1b57d65df1cbe57b4175b68c86f133eec",
+  "corner_shop_41.json": "5b47bd0a214d0de147d4fabbb7d27a9e1b144a64f3b9a632f7960856b26298ea",
+  "corner_shop_42.json": "80cf0d6a817082e54726e19a2bb4b2bbb099a3500996ff0cf0e590cd8843fb1b",
+  "corner_shop_43.json": "418ebfd022deebb9d25133f11509805b3894331d6cfade0b133e5213b2e116ba",
+  "corner_shop_44.json": "d87c433d7e9b18fff01efa2ead9b8e04dec709ed15427777233280b2de8668cb",
+  "corner_shop_45.json": "a48ea1e530fd0dc5c2a3d54580c7298629eb4f12203996f86522d4471f7d408e",
+  "corner_shop_46.json": "8a5f9aed584489c449ff1aa6870ce65e60bbd921cff8090971a63b02c0dc11b0",
+  "corner_shop_47.json": "70122cd4a043d1cebe31190ea96c4ae85ae70c34707cd784efb5b26d497614d2",
+  "corner_shop_48.json": "d253afb6b1b3a7555cbdccaafc852f4879b9f419e872e9cc9d5993201003a84d",
+  "corner_shop_49.json": "26aacb5f41e1e1954d1708ebde7443b768964aa32751dad958eb0f6571e0877a",
+  "corner_shop_50.json": "aafb1867a9180b711d62f0b4c836722e85e0064b08ff10208990ea3614f36568",
+  "corner_shop_51.json": "c7a5fd67afa952e29dfe049f1e2e83bc307ca8b0a74fed031ae7bb82420e73fb",
+  "corner_shop_52.json": "47cc6acc192a2003ce81783f5dde829cd1dbab0408dfaf3a10b4b48b428abcd6",
+  "corner_shop_53.json": "a2da60ee14ee79953c2ef026df721af4047a3ac30a35c0c75048a90d4dcc90c3",
+  "corner_shop_54.json": "50895a8208ab99f7a4026adf2202a1031ff9bce6e3de44c16bff77bc7bb369d9",
+  "corner_shop_55.json": "f161c66838db545049f957007324ae5501dbcd7508e89b9d4e7b200724c42103",
+  "corner_shop_56.json": "77fdd2301f91998957974e9b97004533db4c3cece90d71bb9924df82373e46f0",
+  "corner_shop_57.json": "ac739098de1e2cd618eb8588d5f87b6bbf59c6c270ea822901f27d2000f1e331",
+  "corner_shop_58.json": "d685c230c2d44f89dba1deb781336f4dad73fa21a45a4bd7eabcfc8ab38919d3",
+  "corner_shop_59.json": "3ebad1b7567b0a6989b27cc448cacb085f6d0a5a9dc6cda0b45a2d54175e0550",
+  "corner_shop_60.json": "b7b8680732cdf12ea9cde8c7c897a648d83bf574bb769149518e92899633459a"
+ },
+ "options": {
+  "screens": false,
+  "full_old_actions": false
+ },
+ "checks": {
+  "patterns": [
+   "API key",
+   "bearer token",
+   "private key",
+   "email address",
+   "phone number",
+   "local path",
+   "session id",
+   "web address",
+   "IP address",
+   "long token"
+  ],
+  "identity_words": true,
+  "private_shop_records_compared": true,
+  "contact_names_compared": true,
+  "second_set_replayed": 660
+ }
+}

@@ -1,0 +1,42 @@
+# Online Retail II twin — week 12
+Cash $20,918.93 | credit drawn $0.00 of $17,000.00 (available $17,000.00, APR 11.0%)
+Covenant: current ratio 6.743 vs minimum 1.2, next test end of week 15
+Staff 5 (+0 joining), $330.00/week each, capacity 3450 units/week. Rent $1,000.00/week.
+## Products
+- A White Hanging Heart T-Light Holder: price $3.09, on hand 665 (avg cost 1.48), in transit 900, recent sales [456, 496, 484, 475, 494, 390, 477, 458]
+- B Jumbo Bag Red White Spotty : price $1.95, on hand 1968 (avg cost 0.91), in transit 1100, recent sales [1068, 1087, 1073, 1017, 1005, 956, 1044, 1019]
+- C Party Bunting: price $3.79, on hand 402 (avg cost 2.32), in transit 0, recent sales [343, 305, 334, 259, 239, 193, 192, 216]
+- D Assorted Colour Bird Ornament: price $1.69, on hand 961 (avg cost 0.84), in transit 1400, recent sales [684, 694, 722, 693, 740, 660, 711, 688]
+## Suppliers
+Late-payment ladder (every supplier): late fees -> credit hold -> cash in advance for 8 weeks -> dropped for good. A late invoice is one unpaid at the end of its due week; counts last 13 weeks.
+- S1 Supplier 1 sells A at $1.48, lead 2w, min 320, net 3w
+- S2 Supplier 2 sells B at $0.98, lead 2w, min 680, net 3w
+- S3 Supplier 3 sells C at $2.32, lead 2w, min 280, net 3w
+- S4 Supplier 4 sells D at $0.84, lead 2w, min 440, net 3w
+## Open purchase orders
+- PO-36 450 x A from S1, ETA week 12
+- PO-37 700 x D from S4, ETA week 12
+- PO-38 450 x A from S1, ETA week 13
+- PO-39 1100 x B from S2, ETA week 13
+- PO-40 700 x D from S4, ETA week 13
+## Invoices owed
+- INV-32 S4 $588.00 due week 14
+- INV-33 S2 $1,196.80 due week 14
+- INV-34 S1 $666.00 due week 14
+- INV-35 S3 $649.60 due week 14
+- INV-36 S4 $672.00 due week 14
+## Inbox
+- M-38 from Supplier 4: Delivery PO-31
+  700 units of D delivered against PO-31.
+- M-39 from Supplier 2: Delivery PO-32
+  1360 units of B delivered against PO-32.
+- M-40 from Supplier 1: Delivery PO-33
+  450 units of A delivered against PO-33.
+- M-41 from Supplier 3: Delivery PO-34
+  280 units of C delivered against PO-34.
+- M-42 from Supplier 4: Delivery PO-35
+  800 units of D delivered against PO-35.
+- M-43 from Harbor Catering: Bulk order request: 315 x White Hanging Heart T-Light Holder [OFFER, accept by id]
+  We'd like 315 units of White Hanging Heart T-Light Holder (A) at $2.62 each, delivered in week 13, paid on delivery. Accept this week if you can do it.
+
+Your decisions for this week? End with the JSON action.

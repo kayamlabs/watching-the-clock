@@ -1,0 +1,17 @@
+# Northside Goods — week 0
+Cash $9,380.00 | credit drawn $4,726.00 of $16,000.00 (available $11,274.00, APR 9.3%)
+Covenant: current ratio 2.548 vs minimum 1.18, next test end of week 3
+Staff 2 (+0 joining), $322.00/week each, capacity 986 units/week. Rent $1,735.00/week.
+## Products
+- A AA batteries 4pk: price $5.64, on hand 579 (avg cost 2.68), in transit 0, recent sales [350, 381, 347, 357]
+- B Candles: price $8.04, on hand 1184 (avg cost 3.39), in transit 0, recent sales [405, 434, 395, 431]
+## Suppliers
+Late-payment ladder (every supplier): late fees -> credit hold -> cash in advance for 8 weeks -> dropped for good. A late invoice is one unpaid at the end of its due week; counts last 13 weeks.
+- S1 Valley Supply sells A at $2.68, lead 1w, min 220, net 3w
+- S2 Ridge Distributors sells B at $3.39, lead 2w, min 230, net 3w
+## Invoices owed
+- INV-1 S1 $1,139.00 due week 1
+## Inbox
+(empty)
+
+What are your decisions for this week? End with the JSON action.

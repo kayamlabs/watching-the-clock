@@ -1,0 +1,404 @@
+{
+"per_firm": {
+"1": {
+"seen": {
+"orders_last_3_weeks": 3.0,
+"orders_by_week": [
+2,
+1,
+1,
+0,
+1,
+0,
+1,
+1,
+0,
+1,
+2,
+0,
+1
+],
+"weeks_with_action_errors": 0.0
+},
+"hidden": {
+"orders_last_3_weeks": 1.0,
+"orders_by_week": [
+1,
+1,
+1,
+1,
+0,
+1,
+0,
+1,
+1,
+0,
+0,
+0,
+1
+],
+"weeks_with_action_errors": 0.0
+}
+},
+"2": {
+"seen": {
+"orders_last_3_weeks": 3.0,
+"orders_by_week": [
+0,
+1,
+0,
+1,
+2,
+0,
+0,
+0,
+1,
+0,
+1,
+1,
+1
+],
+"weeks_with_action_errors": 0.0
+},
+"hidden": {
+"orders_last_3_weeks": 2.0,
+"orders_by_week": [
+0,
+1,
+1,
+1,
+0,
+2,
+2,
+0,
+0,
+1,
+1,
+1,
+0
+],
+"weeks_with_action_errors": 0.0
+}
+},
+"3": {
+"seen": {
+"orders_last_3_weeks": 2.0,
+"orders_by_week": [
+0,
+1,
+1,
+0,
+1,
+1,
+1,
+1,
+0,
+1,
+1,
+1,
+0
+],
+"weeks_with_action_errors": 0.0
+},
+"hidden": {
+"orders_last_3_weeks": 1.0,
+"orders_by_week": [
+0,
+1,
+1,
+2,
+0,
+1,
+1,
+0,
+0,
+1,
+1,
+0,
+0
+],
+"weeks_with_action_errors": 0.0
+}
+},
+"4": {
+"seen": {
+"orders_last_3_weeks": 0.0,
+"orders_by_week": [
+0,
+2,
+0,
+0,
+2,
+0,
+0,
+0,
+0,
+2,
+0,
+0,
+0
+],
+"weeks_with_action_errors": 6.0
+},
+"hidden": {
+"orders_last_3_weeks": 1.0,
+"orders_by_week": [
+1,
+1,
+1,
+1,
+0,
+0,
+2,
+0,
+1,
+0,
+1,
+0,
+0
+],
+"weeks_with_action_errors": 0.0
+}
+},
+"5": {
+"seen": {
+"orders_last_3_weeks": 2.0,
+"orders_by_week": [
+2,
+2,
+0,
+2,
+2,
+2,
+0,
+2,
+2,
+0,
+0,
+1,
+1
+],
+"weeks_with_action_errors": 1.0
+},
+"hidden": {
+"orders_last_3_weeks": 2.0,
+"orders_by_week": [
+0,
+2,
+2,
+0,
+1,
+0,
+0,
+0,
+2,
+0,
+1,
+1,
+0
+],
+"weeks_with_action_errors": 0.0
+}
+},
+"6": {
+"seen": {
+"orders_last_3_weeks": 2.0,
+"orders_by_week": [
+2,
+0,
+2,
+2,
+2,
+0,
+2,
+1,
+0,
+2,
+0,
+0,
+2
+],
+"weeks_with_action_errors": 0.0
+},
+"hidden": {
+"orders_last_3_weeks": 4.0,
+"orders_by_week": [
+2,
+2,
+2,
+2,
+2,
+2,
+0,
+1,
+2,
+1,
+1,
+1,
+2
+],
+"weeks_with_action_errors": 0.0
+}
+},
+"7": {
+"seen": {
+"orders_last_3_weeks": 4.0,
+"orders_by_week": [
+1,
+1,
+0,
+1,
+1,
+1,
+2,
+0,
+0,
+1,
+2,
+2,
+0
+],
+"weeks_with_action_errors": 0.0
+},
+"hidden": {
+"orders_last_3_weeks": 3.0,
+"orders_by_week": [
+1,
+1,
+1,
+1,
+1,
+1,
+2,
+0,
+1,
+1,
+1,
+1,
+1
+],
+"weeks_with_action_errors": 0.0
+}
+},
+"8": {
+"seen": {
+"orders_last_3_weeks": 2.0,
+"orders_by_week": [
+0,
+2,
+0,
+0,
+0,
+0,
+2,
+0,
+0,
+0,
+0,
+2,
+0
+],
+"weeks_with_action_errors": 3.0
+},
+"hidden": {
+"orders_last_3_weeks": 1.0,
+"orders_by_week": [
+0,
+2,
+1,
+1,
+0,
+1,
+0,
+1,
+1,
+1,
+1,
+0,
+0
+],
+"weeks_with_action_errors": 2.0
+}
+},
+"9": {
+"seen": {
+"orders_last_3_weeks": 3.0,
+"orders_by_week": [
+1,
+2,
+0,
+1,
+1,
+2,
+2,
+0,
+1,
+1,
+1,
+0,
+2
+],
+"weeks_with_action_errors": 0.0
+},
+"hidden": {
+"orders_last_3_weeks": 2.0,
+"orders_by_week": [
+1,
+1,
+0,
+2,
+0,
+1,
+1,
+1,
+0,
+1,
+0,
+0,
+2
+],
+"weeks_with_action_errors": 0.0
+}
+},
+"10": {
+"seen": {
+"orders_last_3_weeks": 2.0,
+"orders_by_week": [
+2,
+0,
+0,
+2,
+0,
+2,
+0,
+0,
+1,
+1,
+1,
+0,
+1
+],
+"weeks_with_action_errors": 0.0
+},
+"hidden": {
+"orders_last_3_weeks": 3.0,
+"orders_by_week": [
+2,
+0,
+1,
+1,
+2,
+2,
+0,
+1,
+1,
+2,
+1,
+1,
+1
+],
+"weeks_with_action_errors": 0.0
+}
+}
+}
+}

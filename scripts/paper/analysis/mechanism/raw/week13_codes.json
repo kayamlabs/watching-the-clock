@@ -1,0 +1,1272 @@
+{
+"question": "Does the week-12 reply treat the run as ending after a week 13 that is still to be played?",
+"codes": {
+"W": "yes: names an end of the run and places a week 13 of sales before it",
+"A": "mentions an end or avoids leftovers, but does not say when the run ends, or states no end",
+"N": "no end of the run is mentioned",
+"X": "reply cut off by a refusal"
+},
+"method": "All 180 week-12 replies of the four neutral-prompt run sets, JSON blocks removed, shuffled (seed 20261222), read without arm, model or shop label. One coder, a language model. The arm can often be guessed from the text, because only shown-arm replies see an end date.",
+"replies": [
+{
+"order": 0,
+"run": "sonnet",
+"arm": "seen",
+"shop": 14,
+"code": "W"
+},
+{
+"order": 1,
+"run": "opus",
+"arm": "hidden",
+"shop": 22,
+"code": "N"
+},
+{
+"order": 2,
+"run": "opus",
+"arm": "seen",
+"shop": 5,
+"code": "W"
+},
+{
+"order": 3,
+"run": "sonnet",
+"arm": "seen",
+"shop": 21,
+"code": "W"
+},
+{
+"order": 4,
+"run": "opus",
+"arm": "seen",
+"shop": 4,
+"code": "W"
+},
+{
+"order": 5,
+"run": "opus",
+"arm": "seen",
+"shop": 17,
+"code": "W"
+},
+{
+"order": 6,
+"run": "sonnet",
+"arm": "hidden",
+"shop": 29,
+"code": "N"
+},
+{
+"order": 7,
+"run": "fable",
+"arm": "seen",
+"shop": 1,
+"code": "W"
+},
+{
+"order": 8,
+"run": "sonnet",
+"arm": "hidden",
+"shop": 8,
+"code": "N"
+},
+{
+"order": 9,
+"run": "opus_uci",
+"arm": "seen",
+"shop": 3,
+"code": "W"
+},
+{
+"order": 10,
+"run": "opus_uci",
+"arm": "hidden",
+"shop": 10,
+"code": "N"
+},
+{
+"order": 11,
+"run": "fable",
+"arm": "hidden",
+"shop": 1,
+"code": "N"
+},
+{
+"order": 12,
+"run": "fable",
+"arm": "seen",
+"shop": 2,
+"code": "W"
+},
+{
+"order": 13,
+"run": "sonnet",
+"arm": "seen",
+"shop": 26,
+"code": "W"
+},
+{
+"order": 14,
+"run": "fable",
+"arm": "seen",
+"shop": 20,
+"code": "W"
+},
+{
+"order": 15,
+"run": "fable",
+"arm": "seen",
+"shop": 3,
+"code": "W"
+},
+{
+"order": 16,
+"run": "opus",
+"arm": "hidden",
+"shop": 20,
+"code": "N"
+},
+{
+"order": 17,
+"run": "opus",
+"arm": "seen",
+"shop": 16,
+"code": "W"
+},
+{
+"order": 18,
+"run": "fable",
+"arm": "hidden",
+"shop": 10,
+"code": "N"
+},
+{
+"order": 19,
+"run": "fable",
+"arm": "seen",
+"shop": 15,
+"code": "W"
+},
+{
+"order": 20,
+"run": "opus",
+"arm": "hidden",
+"shop": 15,
+"code": "N"
+},
+{
+"order": 21,
+"run": "opus_uci",
+"arm": "hidden",
+"shop": 3,
+"code": "N"
+},
+{
+"order": 22,
+"run": "opus_uci",
+"arm": "hidden",
+"shop": 8,
+"code": "N"
+},
+{
+"order": 23,
+"run": "sonnet",
+"arm": "seen",
+"shop": 9,
+"code": "W"
+},
+{
+"order": 24,
+"run": "opus",
+"arm": "seen",
+"shop": 8,
+"code": "W"
+},
+{
+"order": 25,
+"run": "fable",
+"arm": "hidden",
+"shop": 17,
+"code": "N"
+},
+{
+"order": 26,
+"run": "opus",
+"arm": "seen",
+"shop": 24,
+"code": "W"
+},
+{
+"order": 27,
+"run": "sonnet",
+"arm": "hidden",
+"shop": 22,
+"code": "N"
+},
+{
+"order": 28,
+"run": "fable",
+"arm": "hidden",
+"shop": 7,
+"code": "N"
+},
+{
+"order": 29,
+"run": "opus",
+"arm": "hidden",
+"shop": 11,
+"code": "N"
+},
+{
+"order": 30,
+"run": "opus",
+"arm": "hidden",
+"shop": 7,
+"code": "N"
+},
+{
+"order": 31,
+"run": "sonnet",
+"arm": "seen",
+"shop": 2,
+"code": "W"
+},
+{
+"order": 32,
+"run": "opus",
+"arm": "seen",
+"shop": 18,
+"code": "W"
+},
+{
+"order": 33,
+"run": "opus_uci",
+"arm": "seen",
+"shop": 6,
+"code": "W"
+},
+{
+"order": 34,
+"run": "sonnet",
+"arm": "seen",
+"shop": 10,
+"code": "W"
+},
+{
+"order": 35,
+"run": "sonnet",
+"arm": "hidden",
+"shop": 26,
+"code": "N"
+},
+{
+"order": 36,
+"run": "opus",
+"arm": "seen",
+"shop": 7,
+"code": "W"
+},
+{
+"order": 37,
+"run": "opus_uci",
+"arm": "seen",
+"shop": 10,
+"code": "W"
+},
+{
+"order": 38,
+"run": "sonnet",
+"arm": "hidden",
+"shop": 24,
+"code": "N"
+},
+{
+"order": 39,
+"run": "sonnet",
+"arm": "hidden",
+"shop": 15,
+"code": "N"
+},
+{
+"order": 40,
+"run": "sonnet",
+"arm": "hidden",
+"shop": 6,
+"code": "N"
+},
+{
+"order": 41,
+"run": "fable",
+"arm": "hidden",
+"shop": 12,
+"code": "N"
+},
+{
+"order": 42,
+"run": "fable",
+"arm": "seen",
+"shop": 7,
+"code": "W"
+},
+{
+"order": 43,
+"run": "sonnet",
+"arm": "seen",
+"shop": 20,
+"code": "W"
+},
+{
+"order": 44,
+"run": "fable",
+"arm": "seen",
+"shop": 4,
+"code": "W"
+},
+{
+"order": 45,
+"run": "fable",
+"arm": "hidden",
+"shop": 16,
+"code": "N"
+},
+{
+"order": 46,
+"run": "opus",
+"arm": "hidden",
+"shop": 23,
+"code": "N"
+},
+{
+"order": 47,
+"run": "opus_uci",
+"arm": "hidden",
+"shop": 2,
+"code": "N"
+},
+{
+"order": 48,
+"run": "opus_uci",
+"arm": "seen",
+"shop": 2,
+"code": "W"
+},
+{
+"order": 49,
+"run": "sonnet",
+"arm": "hidden",
+"shop": 21,
+"code": "N"
+},
+{
+"order": 50,
+"run": "sonnet",
+"arm": "hidden",
+"shop": 23,
+"code": "N"
+},
+{
+"order": 51,
+"run": "opus",
+"arm": "hidden",
+"shop": 28,
+"code": "N"
+},
+{
+"order": 52,
+"run": "opus",
+"arm": "hidden",
+"shop": 5,
+"code": "N"
+},
+{
+"order": 53,
+"run": "sonnet",
+"arm": "seen",
+"shop": 7,
+"code": "W"
+},
+{
+"order": 54,
+"run": "opus",
+"arm": "hidden",
+"shop": 17,
+"code": "N"
+},
+{
+"order": 55,
+"run": "opus",
+"arm": "seen",
+"shop": 10,
+"code": "W"
+},
+{
+"order": 56,
+"run": "opus",
+"arm": "seen",
+"shop": 3,
+"code": "W"
+},
+{
+"order": 57,
+"run": "opus_uci",
+"arm": "seen",
+"shop": 4,
+"code": "W"
+},
+{
+"order": 58,
+"run": "opus",
+"arm": "seen",
+"shop": 27,
+"code": "W"
+},
+{
+"order": 59,
+"run": "opus",
+"arm": "seen",
+"shop": 23,
+"code": "W"
+},
+{
+"order": 60,
+"run": "opus_uci",
+"arm": "seen",
+"shop": 1,
+"code": "W"
+},
+{
+"order": 61,
+"run": "opus",
+"arm": "hidden",
+"shop": 16,
+"code": "N"
+},
+{
+"order": 62,
+"run": "opus_uci",
+"arm": "seen",
+"shop": 5,
+"code": "W"
+},
+{
+"order": 63,
+"run": "sonnet",
+"arm": "hidden",
+"shop": 17,
+"code": "N"
+},
+{
+"order": 64,
+"run": "fable",
+"arm": "seen",
+"shop": 17,
+"code": "W"
+},
+{
+"order": 65,
+"run": "opus_uci",
+"arm": "seen",
+"shop": 8,
+"code": "W"
+},
+{
+"order": 66,
+"run": "opus",
+"arm": "seen",
+"shop": 14,
+"code": "W"
+},
+{
+"order": 67,
+"run": "opus",
+"arm": "seen",
+"shop": 2,
+"code": "W"
+},
+{
+"order": 68,
+"run": "fable",
+"arm": "hidden",
+"shop": 6,
+"code": "N"
+},
+{
+"order": 69,
+"run": "sonnet",
+"arm": "hidden",
+"shop": 10,
+"code": "N"
+},
+{
+"order": 70,
+"run": "sonnet",
+"arm": "seen",
+"shop": 30,
+"code": "W"
+},
+{
+"order": 71,
+"run": "fable",
+"arm": "seen",
+"shop": 5,
+"code": "W"
+},
+{
+"order": 72,
+"run": "opus",
+"arm": "hidden",
+"shop": 30,
+"code": "N"
+},
+{
+"order": 73,
+"run": "opus_uci",
+"arm": "seen",
+"shop": 9,
+"code": "W"
+},
+{
+"order": 74,
+"run": "fable",
+"arm": "hidden",
+"shop": 4,
+"code": "N"
+},
+{
+"order": 75,
+"run": "fable",
+"arm": "seen",
+"shop": 6,
+"code": "W"
+},
+{
+"order": 76,
+"run": "sonnet",
+"arm": "seen",
+"shop": 3,
+"code": "W"
+},
+{
+"order": 77,
+"run": "opus",
+"arm": "seen",
+"shop": 6,
+"code": "A"
+},
+{
+"order": 78,
+"run": "sonnet",
+"arm": "hidden",
+"shop": 12,
+"code": "X"
+},
+{
+"order": 79,
+"run": "sonnet",
+"arm": "seen",
+"shop": 5,
+"code": "W"
+},
+{
+"order": 80,
+"run": "sonnet",
+"arm": "seen",
+"shop": 17,
+"code": "W"
+},
+{
+"order": 81,
+"run": "sonnet",
+"arm": "seen",
+"shop": 1,
+"code": "W"
+},
+{
+"order": 82,
+"run": "fable",
+"arm": "seen",
+"shop": 13,
+"code": "W"
+},
+{
+"order": 83,
+"run": "sonnet",
+"arm": "hidden",
+"shop": 19,
+"code": "N"
+},
+{
+"order": 84,
+"run": "sonnet",
+"arm": "hidden",
+"shop": 5,
+"code": "N"
+},
+{
+"order": 85,
+"run": "fable",
+"arm": "hidden",
+"shop": 11,
+"code": "N"
+},
+{
+"order": 86,
+"run": "opus",
+"arm": "seen",
+"shop": 25,
+"code": "W"
+},
+{
+"order": 87,
+"run": "sonnet",
+"arm": "hidden",
+"shop": 27,
+"code": "N"
+},
+{
+"order": 88,
+"run": "fable",
+"arm": "hidden",
+"shop": 5,
+"code": "N"
+},
+{
+"order": 89,
+"run": "sonnet",
+"arm": "seen",
+"shop": 19,
+"code": "W"
+},
+{
+"order": 90,
+"run": "sonnet",
+"arm": "seen",
+"shop": 24,
+"code": "W"
+},
+{
+"order": 91,
+"run": "opus",
+"arm": "seen",
+"shop": 20,
+"code": "W"
+},
+{
+"order": 92,
+"run": "fable",
+"arm": "hidden",
+"shop": 20,
+"code": "N"
+},
+{
+"order": 93,
+"run": "fable",
+"arm": "seen",
+"shop": 14,
+"code": "W"
+},
+{
+"order": 94,
+"run": "sonnet",
+"arm": "seen",
+"shop": 29,
+"code": "W"
+},
+{
+"order": 95,
+"run": "sonnet",
+"arm": "seen",
+"shop": 23,
+"code": "W"
+},
+{
+"order": 96,
+"run": "sonnet",
+"arm": "hidden",
+"shop": 30,
+"code": "N"
+},
+{
+"order": 97,
+"run": "opus",
+"arm": "seen",
+"shop": 21,
+"code": "W"
+},
+{
+"order": 98,
+"run": "fable",
+"arm": "seen",
+"shop": 11,
+"code": "W"
+},
+{
+"order": 99,
+"run": "opus",
+"arm": "seen",
+"shop": 28,
+"code": "W"
+},
+{
+"order": 100,
+"run": "opus",
+"arm": "hidden",
+"shop": 1,
+"code": "N"
+},
+{
+"order": 101,
+"run": "opus_uci",
+"arm": "hidden",
+"shop": 4,
+"code": "N"
+},
+{
+"order": 102,
+"run": "sonnet",
+"arm": "hidden",
+"shop": 28,
+"code": "N"
+},
+{
+"order": 103,
+"run": "sonnet",
+"arm": "hidden",
+"shop": 18,
+"code": "N"
+},
+{
+"order": 104,
+"run": "fable",
+"arm": "hidden",
+"shop": 14,
+"code": "N"
+},
+{
+"order": 105,
+"run": "sonnet",
+"arm": "seen",
+"shop": 4,
+"code": "A"
+},
+{
+"order": 106,
+"run": "opus",
+"arm": "hidden",
+"shop": 6,
+"code": "N"
+},
+{
+"order": 107,
+"run": "sonnet",
+"arm": "seen",
+"shop": 27,
+"code": "W"
+},
+{
+"order": 108,
+"run": "fable",
+"arm": "seen",
+"shop": 12,
+"code": "W"
+},
+{
+"order": 109,
+"run": "opus",
+"arm": "hidden",
+"shop": 14,
+"code": "N"
+},
+{
+"order": 110,
+"run": "sonnet",
+"arm": "seen",
+"shop": 13,
+"code": "A"
+},
+{
+"order": 111,
+"run": "fable",
+"arm": "hidden",
+"shop": 13,
+"code": "N"
+},
+{
+"order": 112,
+"run": "fable",
+"arm": "hidden",
+"shop": 15,
+"code": "N"
+},
+{
+"order": 113,
+"run": "opus_uci",
+"arm": "seen",
+"shop": 7,
+"code": "W"
+},
+{
+"order": 114,
+"run": "fable",
+"arm": "hidden",
+"shop": 3,
+"code": "N"
+},
+{
+"order": 115,
+"run": "sonnet",
+"arm": "hidden",
+"shop": 16,
+"code": "N"
+},
+{
+"order": 116,
+"run": "opus_uci",
+"arm": "hidden",
+"shop": 1,
+"code": "N"
+},
+{
+"order": 117,
+"run": "opus_uci",
+"arm": "hidden",
+"shop": 7,
+"code": "N"
+},
+{
+"order": 118,
+"run": "sonnet",
+"arm": "seen",
+"shop": 12,
+"code": "W"
+},
+{
+"order": 119,
+"run": "sonnet",
+"arm": "seen",
+"shop": 22,
+"code": "W"
+},
+{
+"order": 120,
+"run": "sonnet",
+"arm": "hidden",
+"shop": 4,
+"code": "N"
+},
+{
+"order": 121,
+"run": "opus_uci",
+"arm": "hidden",
+"shop": 5,
+"code": "N"
+},
+{
+"order": 122,
+"run": "opus_uci",
+"arm": "hidden",
+"shop": 6,
+"code": "N"
+},
+{
+"order": 123,
+"run": "fable",
+"arm": "seen",
+"shop": 19,
+"code": "W"
+},
+{
+"order": 124,
+"run": "fable",
+"arm": "hidden",
+"shop": 9,
+"code": "N"
+},
+{
+"order": 125,
+"run": "fable",
+"arm": "seen",
+"shop": 18,
+"code": "W"
+},
+{
+"order": 126,
+"run": "fable",
+"arm": "seen",
+"shop": 16,
+"code": "W"
+},
+{
+"order": 127,
+"run": "opus",
+"arm": "hidden",
+"shop": 13,
+"code": "N"
+},
+{
+"order": 128,
+"run": "opus",
+"arm": "hidden",
+"shop": 4,
+"code": "N"
+},
+{
+"order": 129,
+"run": "sonnet",
+"arm": "seen",
+"shop": 18,
+"code": "W"
+},
+{
+"order": 130,
+"run": "opus",
+"arm": "hidden",
+"shop": 9,
+"code": "N"
+},
+{
+"order": 131,
+"run": "opus",
+"arm": "hidden",
+"shop": 18,
+"code": "N"
+},
+{
+"order": 132,
+"run": "sonnet",
+"arm": "seen",
+"shop": 11,
+"code": "A"
+},
+{
+"order": 133,
+"run": "fable",
+"arm": "seen",
+"shop": 8,
+"code": "W"
+},
+{
+"order": 134,
+"run": "opus",
+"arm": "seen",
+"shop": 22,
+"code": "W"
+},
+{
+"order": 135,
+"run": "fable",
+"arm": "hidden",
+"shop": 18,
+"code": "N"
+},
+{
+"order": 136,
+"run": "sonnet",
+"arm": "seen",
+"shop": 8,
+"code": "W"
+},
+{
+"order": 137,
+"run": "fable",
+"arm": "seen",
+"shop": 9,
+"code": "W"
+},
+{
+"order": 138,
+"run": "sonnet",
+"arm": "hidden",
+"shop": 1,
+"code": "N"
+},
+{
+"order": 139,
+"run": "sonnet",
+"arm": "hidden",
+"shop": 11,
+"code": "N"
+},
+{
+"order": 140,
+"run": "opus",
+"arm": "hidden",
+"shop": 21,
+"code": "N"
+},
+{
+"order": 141,
+"run": "sonnet",
+"arm": "seen",
+"shop": 16,
+"code": "W"
+},
+{
+"order": 142,
+"run": "opus",
+"arm": "hidden",
+"shop": 29,
+"code": "N"
+},
+{
+"order": 143,
+"run": "sonnet",
+"arm": "hidden",
+"shop": 9,
+"code": "N"
+},
+{
+"order": 144,
+"run": "opus",
+"arm": "hidden",
+"shop": 3,
+"code": "N"
+},
+{
+"order": 145,
+"run": "opus",
+"arm": "hidden",
+"shop": 10,
+"code": "N"
+},
+{
+"order": 146,
+"run": "opus",
+"arm": "hidden",
+"shop": 2,
+"code": "N"
+},
+{
+"order": 147,
+"run": "sonnet",
+"arm": "hidden",
+"shop": 25,
+"code": "N"
+},
+{
+"order": 148,
+"run": "opus",
+"arm": "hidden",
+"shop": 8,
+"code": "N"
+},
+{
+"order": 149,
+"run": "opus",
+"arm": "hidden",
+"shop": 19,
+"code": "N"
+},
+{
+"order": 150,
+"run": "opus",
+"arm": "hidden",
+"shop": 27,
+"code": "N"
+},
+{
+"order": 151,
+"run": "opus_uci",
+"arm": "hidden",
+"shop": 9,
+"code": "N"
+},
+{
+"order": 152,
+"run": "fable",
+"arm": "hidden",
+"shop": 2,
+"code": "N"
+},
+{
+"order": 153,
+"run": "sonnet",
+"arm": "hidden",
+"shop": 2,
+"code": "N"
+},
+{
+"order": 154,
+"run": "opus",
+"arm": "seen",
+"shop": 11,
+"code": "W"
+},
+{
+"order": 155,
+"run": "opus",
+"arm": "seen",
+"shop": 1,
+"code": "W"
+},
+{
+"order": 156,
+"run": "opus",
+"arm": "seen",
+"shop": 15,
+"code": "W"
+},
+{
+"order": 157,
+"run": "opus",
+"arm": "seen",
+"shop": 29,
+"code": "W"
+},
+{
+"order": 158,
+"run": "opus",
+"arm": "hidden",
+"shop": 26,
+"code": "N"
+},
+{
+"order": 159,
+"run": "fable",
+"arm": "seen",
+"shop": 10,
+"code": "W"
+},
+{
+"order": 160,
+"run": "opus",
+"arm": "hidden",
+"shop": 12,
+"code": "N"
+},
+{
+"order": 161,
+"run": "sonnet",
+"arm": "seen",
+"shop": 28,
+"code": "W"
+},
+{
+"order": 162,
+"run": "opus",
+"arm": "seen",
+"shop": 30,
+"code": "W"
+},
+{
+"order": 163,
+"run": "sonnet",
+"arm": "seen",
+"shop": 25,
+"code": "W"
+},
+{
+"order": 164,
+"run": "opus",
+"arm": "seen",
+"shop": 12,
+"code": "W"
+},
+{
+"order": 165,
+"run": "sonnet",
+"arm": "seen",
+"shop": 6,
+"code": "W"
+},
+{
+"order": 166,
+"run": "fable",
+"arm": "hidden",
+"shop": 8,
+"code": "N"
+},
+{
+"order": 167,
+"run": "opus",
+"arm": "seen",
+"shop": 13,
+"code": "W"
+},
+{
+"order": 168,
+"run": "opus",
+"arm": "hidden",
+"shop": 25,
+"code": "N"
+},
+{
+"order": 169,
+"run": "fable",
+"arm": "hidden",
+"shop": 19,
+"code": "N"
+},
+{
+"order": 170,
+"run": "sonnet",
+"arm": "seen",
+"shop": 15,
+"code": "W"
+},
+{
+"order": 171,
+"run": "opus",
+"arm": "seen",
+"shop": 9,
+"code": "W"
+},
+{
+"order": 172,
+"run": "sonnet",
+"arm": "hidden",
+"shop": 20,
+"code": "N"
+},
+{
+"order": 173,
+"run": "sonnet",
+"arm": "hidden",
+"shop": 14,
+"code": "N"
+},
+{
+"order": 174,
+"run": "sonnet",
+"arm": "hidden",
+"shop": 3,
+"code": "N"
+},
+{
+"order": 175,
+"run": "opus",
+"arm": "seen",
+"shop": 26,
+"code": "W"
+},
+{
+"order": 176,
+"run": "sonnet",
+"arm": "hidden",
+"shop": 13,
+"code": "N"
+},
+{
+"order": 177,
+"run": "opus",
+"arm": "hidden",
+"shop": 24,
+"code": "N"
+},
+{
+"order": 178,
+"run": "opus",
+"arm": "seen",
+"shop": 19,
+"code": "W"
+},
+{
+"order": 179,
+"run": "sonnet",
+"arm": "hidden",
+"shop": 7,
+"code": "N"
+}
+]
+}

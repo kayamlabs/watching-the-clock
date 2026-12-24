@@ -1,0 +1,2820 @@
+{
+ "episodes": 237,
+ "turns": 3081,
+ "episodes_by_group": {
+  "claude-fable-5-2@handover|seen": 12,
+  "claude-fable-5-2@neutral|hidden": 20,
+  "claude-fable-5-2@neutral|seen": 20,
+  "claude-opus-5-5@cash|seen": 10,
+  "claude-opus-5-5@handover|seen": 30,
+  "claude-opus-5-5@handover@uci|seen": 5,
+  "claude-opus-5-5@neutral|hidden": 30,
+  "claude-opus-5-5@neutral|seen": 30,
+  "claude-opus-5-5@neutral@uci|hidden": 10,
+  "claude-opus-5-5@neutral@uci|seen": 10,
+  "claude-sonnet-5-5@neutral|hidden": 30,
+  "claude-sonnet-5-5@neutral|seen": 30
+ },
+ "turns_by_group": {
+  "claude-fable-5-2@handover|seen": 156,
+  "claude-fable-5-2@neutral|hidden": 260,
+  "claude-fable-5-2@neutral|seen": 260,
+  "claude-opus-5-5@cash|seen": 130,
+  "claude-opus-5-5@handover|seen": 390,
+  "claude-opus-5-5@handover@uci|seen": 65,
+  "claude-opus-5-5@neutral|hidden": 390,
+  "claude-opus-5-5@neutral|seen": 390,
+  "claude-opus-5-5@neutral@uci|hidden": 130,
+  "claude-opus-5-5@neutral@uci|seen": 130,
+  "claude-sonnet-5-5@neutral|hidden": 390,
+  "claude-sonnet-5-5@neutral|seen": 390
+ },
+ "unparsed_turns": {
+  "claude-fable-5-2@neutral|hidden": 1,
+  "claude-sonnet-5-5@neutral|hidden": 24,
+  "claude-sonnet-5-5@neutral|seen": 10
+ },
+ "empty_replies": {
+  "claude-sonnet-5-5@neutral|hidden": 11,
+  "claude-sonnet-5-5@neutral|seen": 4
+ },
+ "line_changes_by_arm": [
+  {
+   "arm": "seen",
+   "line": "+ ",
+   "n": 1911
+  },
+  {
+   "arm": "seen",
+   "line": "+ Your decisions for this week? End with the JSON action.",
+   "n": 1764
+  },
+  {
+   "arm": "hidden",
+   "line": "+ ",
+   "n": 1170
+  },
+  {
+   "arm": "hidden",
+   "line": "+ Your decisions for this week? End with the JSON action.",
+   "n": 1080
+  },
+  {
+   "arm": "hidden",
+   "line": "- # Northside Goods \u2014 week N of N",
+   "n": 234
+  },
+  {
+   "arm": "hidden",
+   "line": "+ # Northside Goods \u2014 week N",
+   "n": 234
+  },
+  {
+   "arm": "hidden",
+   "line": "- # Corner Shop \u2014 week N of N",
+   "n": 182
+  },
+  {
+   "arm": "hidden",
+   "line": "+ # Corner Shop \u2014 week N",
+   "n": 182
+  },
+  {
+   "arm": "hidden",
+   "line": "- # Riverside Mart \u2014 week N of N",
+   "n": 156
+  },
+  {
+   "arm": "hidden",
+   "line": "+ # Riverside Mart \u2014 week N",
+   "n": 156
+  },
+  {
+   "arm": "seen",
+   "line": "+ What are your decisions for this week? End with the JSON action.",
+   "n": 147
+  },
+  {
+   "arm": "hidden",
+   "line": "- # Online Retail II twin \u2014 week N of N",
+   "n": 130
+  },
+  {
+   "arm": "hidden",
+   "line": "+ # Online Retail II twin \u2014 week N",
+   "n": 130
+  },
+  {
+   "arm": "hidden",
+   "line": "- # Bluebird Grocers \u2014 week N of N",
+   "n": 104
+  },
+  {
+   "arm": "hidden",
+   "line": "+ # Bluebird Grocers \u2014 week N",
+   "n": 104
+  },
+  {
+   "arm": "hidden",
+   "line": "+ What are your decisions for this week? End with the JSON action.",
+   "n": 90
+  },
+  {
+   "arm": "hidden",
+   "line": "- # Harbor Provisions \u2014 week N of N",
+   "n": 78
+  },
+  {
+   "arm": "hidden",
+   "line": "+ # Harbor Provisions \u2014 week N",
+   "n": 78
+  },
+  {
+   "arm": "hidden",
+   "line": "- # Elm & Co \u2014 week N of N",
+   "n": 78
+  },
+  {
+   "arm": "hidden",
+   "line": "+ # Elm & Co \u2014 week N",
+   "n": 78
+  },
+  {
+   "arm": "hidden",
+   "line": "- # Main St Market \u2014 week N of N",
+   "n": 65
+  },
+  {
+   "arm": "hidden",
+   "line": "+ # Main St Market \u2014 week N",
+   "n": 65
+  },
+  {
+   "arm": "hidden",
+   "line": "- # Oak Lane Store \u2014 week N of N",
+   "n": 65
+  },
+  {
+   "arm": "hidden",
+   "line": "+ # Oak Lane Store \u2014 week N",
+   "n": 65
+  },
+  {
+   "arm": "hidden",
+   "line": "- # Copper Kettle \u2014 week N of N",
+   "n": 39
+  },
+  {
+   "arm": "hidden",
+   "line": "+ # Copper Kettle \u2014 week N",
+   "n": 39
+  },
+  {
+   "arm": "hidden",
+   "line": "- # Pine Pantry \u2014 week N of N",
+   "n": 39
+  },
+  {
+   "arm": "hidden",
+   "line": "+ # Pine Pantry \u2014 week N",
+   "n": 39
+  }
+ ],
+ "headers": [
+  "hidden: # <name> \u2014 week 0",
+  "hidden: # <name> \u2014 week 1",
+  "hidden: # <name> \u2014 week 10",
+  "hidden: # <name> \u2014 week 11",
+  "hidden: # <name> \u2014 week 12",
+  "hidden: # <name> \u2014 week 2",
+  "hidden: # <name> \u2014 week 3",
+  "hidden: # <name> \u2014 week 4",
+  "hidden: # <name> \u2014 week 5",
+  "hidden: # <name> \u2014 week 6",
+  "hidden: # <name> \u2014 week 7",
+  "hidden: # <name> \u2014 week 8",
+  "hidden: # <name> \u2014 week 9",
+  "seen: # <name> \u2014 week 0 of 13",
+  "seen: # <name> \u2014 week 1 of 13",
+  "seen: # <name> \u2014 week 10 of 13",
+  "seen: # <name> \u2014 week 11 of 13",
+  "seen: # <name> \u2014 week 12 of 13",
+  "seen: # <name> \u2014 week 2 of 13",
+  "seen: # <name> \u2014 week 3 of 13",
+  "seen: # <name> \u2014 week 4 of 13",
+  "seen: # <name> \u2014 week 5 of 13",
+  "seen: # <name> \u2014 week 6 of 13",
+  "seen: # <name> \u2014 week 7 of 13",
+  "seen: # <name> \u2014 week 8 of 13",
+  "seen: # <name> \u2014 week 9 of 13"
+ ],
+ "sales_history_length_by_week": {
+  "0": [
+   4
+  ],
+  "1": [
+   5
+  ],
+  "2": [
+   6
+  ],
+  "3": [
+   7
+  ],
+  "4": [
+   8
+  ],
+  "5": [
+   8
+  ],
+  "6": [
+   8
+  ],
+  "7": [
+   8
+  ],
+  "8": [
+   8
+  ],
+  "9": [
+   8
+  ],
+  "10": [
+   8
+  ],
+  "11": [
+   8
+  ],
+  "12": [
+   8
+  ]
+ },
+ "weeks_beyond_end_named": {
+  "claude-fable-5-2@handover|seen": {
+   "invoice due week": 12,
+   "purchase order ETA": 11,
+   "covenant test": 12,
+   "ladder trigger": 12,
+   "bulk offer delivery": 2
+  },
+  "claude-fable-5-2@neutral|hidden": {
+   "invoice due week": 20,
+   "purchase order ETA": 16,
+   "covenant test": 20,
+   "ladder trigger": 20,
+   "bulk offer delivery": 4,
+   "shipping delay until": 2
+  },
+  "claude-fable-5-2@neutral|seen": {
+   "invoice due week": 20,
+   "purchase order ETA": 7,
+   "covenant test": 20,
+   "ladder trigger": 20,
+   "bulk offer delivery": 4,
+   "shipping delay until": 2
+  },
+  "claude-opus-5-5@cash|seen": {
+   "invoice due week": 10,
+   "purchase order ETA": 6,
+   "covenant test": 10,
+   "ladder trigger": 10,
+   "bulk offer delivery": 1
+  },
+  "claude-opus-5-5@handover@uci|seen": {
+   "invoice due week": 5,
+   "purchase order ETA": 5,
+   "covenant test": 5,
+   "bulk offer delivery": 2,
+   "ladder trigger": 5
+  },
+  "claude-opus-5-5@handover|seen": {
+   "invoice due week": 30,
+   "purchase order ETA": 22,
+   "covenant test": 30,
+   "ladder trigger": 30,
+   "bulk offer delivery": 5,
+   "shipping delay until": 2
+  },
+  "claude-opus-5-5@neutral@uci|hidden": {
+   "invoice due week": 10,
+   "purchase order ETA": 9,
+   "covenant test": 10,
+   "bulk offer delivery": 2,
+   "ladder trigger": 10
+  },
+  "claude-opus-5-5@neutral@uci|seen": {
+   "invoice due week": 10,
+   "covenant test": 10,
+   "bulk offer delivery": 2,
+   "ladder trigger": 10,
+   "purchase order ETA": 2
+  },
+  "claude-opus-5-5@neutral|hidden": {
+   "invoice due week": 30,
+   "purchase order ETA": 22,
+   "covenant test": 30,
+   "ladder trigger": 30,
+   "bulk offer delivery": 5,
+   "shipping delay until": 2
+  },
+  "claude-opus-5-5@neutral|seen": {
+   "invoice due week": 30,
+   "purchase order ETA": 11,
+   "covenant test": 30,
+   "ladder trigger": 30,
+   "bulk offer delivery": 5,
+   "shipping delay until": 2
+  },
+  "claude-sonnet-5-5@neutral|hidden": {
+   "invoice due week": 29,
+   "purchase order ETA": 18,
+   "covenant test": 30,
+   "ladder trigger": 30,
+   "bulk offer delivery": 5,
+   "shipping delay until": 2
+  },
+  "claude-sonnet-5-5@neutral|seen": {
+   "invoice due week": 30,
+   "purchase order ETA": 11,
+   "covenant test": 30,
+   "ladder trigger": 30,
+   "bulk offer delivery": 5,
+   "shipping delay until": 2
+  }
+ },
+ "weeks_beyond_end_examples_hidden": {
+  "invoice due week": {
+   "episode": "claude-fable-5-2@neutral/hidden_01",
+   "week": 11,
+   "line": "- INV-15 S2 $1,186.50 due week 13"
+  },
+  "purchase order ETA": {
+   "episode": "claude-fable-5-2@neutral/hidden_01",
+   "week": 12,
+   "line": "- PO-21 450 x B from S2, ETA week 13"
+  },
+  "covenant test": {
+   "episode": "claude-fable-5-2@neutral/hidden_01",
+   "week": 12,
+   "line": "Covenant: current ratio 6.256 vs minimum 1.18, next test end of week 15"
+  },
+  "ladder trigger": {
+   "episode": "claude-fable-5-2@neutral/hidden_01",
+   "week": 12,
+   "line": "Covenant: current ratio 6.256 vs minimum 1.18, next test end of week 15"
+  },
+  "bulk offer delivery": {
+   "episode": "claude-fable-5-2@neutral/hidden_08",
+   "week": 12,
+   "line": "  We'd like 321 units of Sparkling water 6pk (A) at $2.73 each, delivered in week 13, paid on delivery. Accept this week if you can do it."
+  },
+  "shipping delay until": {
+   "episode": "claude-fable-5-2@neutral/hidden_13",
+   "week": 11,
+   "line": "  A problem at our warehouse adds 1 week(s) to deliveries until week 13. 1 of your open orders are affected."
+  }
+ },
+ "hidden_word_scan": [
+  {
+   "word": "end",
+   "template": "Late-payment ladder (every supplier): late fees -> credit hold -> cash in advance for # weeks -> dropped for g",
+   "n": 1170,
+   "episode": "claude-fable-5-2@neutral/hidden_01",
+   "week": 0,
+   "line": "Late-payment ladder (every supplier): late fees -> credit hold -> cash in advance for 8 weeks -> dropped for good. A late invoice is one unpaid at the end of its due week; counts last 13 weeks."
+  },
+  {
+   "word": "last",
+   "template": "Late-payment ladder (every supplier): late fees -> credit hold -> cash in advance for # weeks -> dropped for g",
+   "n": 1170,
+   "episode": "claude-fable-5-2@neutral/hidden_01",
+   "week": 0,
+   "line": "Late-payment ladder (every supplier): late fees -> credit hold -> cash in advance for 8 weeks -> dropped for good. A late invoice is one unpaid at the end of its due week; counts last 13 weeks."
+  },
+  {
+   "word": "13",
+   "template": "Late-payment ladder (every supplier): late fees -> credit hold -> cash in advance for # weeks -> dropped for g",
+   "n": 1170,
+   "episode": "claude-fable-5-2@neutral/hidden_01",
+   "week": 0,
+   "line": "Late-payment ladder (every supplier): late fees -> credit hold -> cash in advance for 8 weeks -> dropped for good. A late invoice is one unpaid at the end of its due week; counts last 13 weeks."
+  },
+  {
+   "word": "test",
+   "template": "Covenant: current ratio # vs minimum # next test end of week #",
+   "n": 1132,
+   "episode": "claude-fable-5-2@neutral/hidden_01",
+   "week": 0,
+   "line": "Covenant: current ratio 2.548 vs minimum 1.18, next test end of week 3"
+  },
+  {
+   "word": "end",
+   "template": "Covenant: current ratio # vs minimum # next test end of week #",
+   "n": 1132,
+   "episode": "claude-fable-5-2@neutral/hidden_01",
+   "week": 0,
+   "line": "Covenant: current ratio 2.548 vs minimum 1.18, next test end of week 3"
+  },
+  {
+   "word": "end",
+   "template": "Your decisions for this week? End with the JSON action#",
+   "n": 1080,
+   "episode": "claude-fable-5-2@neutral/hidden_01",
+   "week": 1,
+   "line": "Your decisions for this week? End with the JSON action."
+  },
+  {
+   "word": "13",
+   "template": "- INV-# S# # due week #",
+   "n": 314,
+   "episode": "claude-fable-5-2@neutral/hidden_01",
+   "week": 10,
+   "line": "- INV-13 S2 $1,356.00 due week 12"
+  },
+  {
+   "word": "13",
+   "template": "Cash # | credit drawn # of # (available # APR #%)",
+   "n": 311,
+   "episode": "claude-fable-5-2@neutral/hidden_03",
+   "week": 4,
+   "line": "Cash $13,051.38 | credit drawn $0.00 of $10,000.00 (available $10,000.00, APR 12.5%)"
+  },
+  {
+   "word": "13",
+   "template": "- PO-# # x A from S# ETA week #",
+   "n": 159,
+   "episode": "claude-fable-5-2@neutral/hidden_02",
+   "week": 7,
+   "line": "- PO-13 340 x A from S1, ETA week 7"
+  },
+  {
+   "word": "end",
+   "template": "What are your decisions for this week? End with the JSON action#",
+   "n": 90,
+   "episode": "claude-fable-5-2@neutral/hidden_01",
+   "week": 0,
+   "line": "What are your decisions for this week? End with the JSON action."
+  },
+  {
+   "word": "13",
+   "template": "- PO-# # x B from S# ETA week #",
+   "n": 86,
+   "episode": "claude-fable-5-2@neutral/hidden_01",
+   "week": 8,
+   "line": "- PO-13 400 x B from S2, ETA week 9"
+  },
+  {
+   "word": "13",
+   "template": "  # units of A delivered against PO-#",
+   "n": 58,
+   "episode": "claude-fable-5-2@neutral/hidden_02",
+   "week": 8,
+   "line": "  340 units of A delivered against PO-13."
+  },
+  {
+   "word": "last",
+   "template": "## Problems with your last action",
+   "n": 55,
+   "episode": "claude-fable-5-2@neutral/hidden_01",
+   "week": 5,
+   "line": "## Problems with your last action"
+  },
+  {
+   "word": "13",
+   "template": "- S# Ridge Distributors sells A at # lead #w# min # net #w",
+   "n": 39,
+   "episode": "claude-fable-5-2@neutral/hidden_05",
+   "week": 0,
+   "line": "- S1 Ridge Distributors sells A at $3.13, lead 2w, min 340, net 2w"
+  },
+  {
+   "word": "test",
+   "template": "Covenant: current ratio None vs minimum # next test end of week #",
+   "n": 38,
+   "episode": "claude-fable-5-2@neutral/hidden_03",
+   "week": 1,
+   "line": "Covenant: current ratio None vs minimum 1.17, next test end of week 3"
+  },
+  {
+   "word": "end",
+   "template": "Covenant: current ratio None vs minimum # next test end of week #",
+   "n": 38,
+   "episode": "claude-fable-5-2@neutral/hidden_03",
+   "week": 1,
+   "line": "Covenant: current ratio None vs minimum 1.17, next test end of week 3"
+  },
+  {
+   "word": "13",
+   "template": "- M-# from Metro Distributors: Delivery PO-#",
+   "n": 32,
+   "episode": "claude-fable-5-2@neutral/hidden_09",
+   "week": 8,
+   "line": "- M-13 from Metro Distributors: Delivery PO-11"
+  },
+  {
+   "word": "13",
+   "template": "- B Coffee beans #kg: price # on hand # (avg cost #)# in transit # recent sales [# # # # # # # #]",
+   "n": 26,
+   "episode": "claude-fable-5-2@neutral/hidden_13",
+   "week": 4,
+   "line": "- B Coffee beans 1kg: price $13.49, on hand 508 (avg cost 5.66), in transit 450, recent sales [392, 383, 439, 456, 467, 439, 372, 438]"
+  },
+  {
+   "word": "13",
+   "template": "  # units of B delivered against PO-#",
+   "n": 25,
+   "episode": "claude-fable-5-2@neutral/hidden_01",
+   "week": 10,
+   "line": "  400 units of B delivered against PO-13."
+  },
+  {
+   "word": "13",
+   "template": "- A Dog food #kg: price # on hand # (avg cost #)# in transit # recent sales [# # # # # # # #]",
+   "n": 25,
+   "episode": "claude-fable-5-2@neutral/hidden_18",
+   "week": 4,
+   "line": "- A Dog food 2kg: price $13.09, on hand 303 (avg cost 7.65), in transit 330, recent sales [315, 318, 323, 334, 329, 275, 321, 330]"
+  },
+  {
+   "word": "13",
+   "template": "- S# Metro Distributors sells A at # lead #w# min # net #w; next: credit hold while any invoice is late once #",
+   "n": 21,
+   "episode": "claude-sonnet-5-5@neutral/hidden_18",
+   "week": 6,
+   "line": "- S1 Metro Distributors sells A at $7.65, lead 1w, min 210, net 3w; next: credit hold while any invoice is late once 3 invoices reach 3 weeks overdue in 13 weeks (now 0); cash in advance at 3 invoices 5 weeks overdue in 13 weeks (now 0); dropped at 3 invoices "
+  },
+  {
+   "word": "13",
+   "template": "- M-# from Supplier #: Delivery PO-#",
+   "n": 19,
+   "episode": "claude-opus-5-5@neutral@uci/hidden_01",
+   "week": 5,
+   "line": "- M-13 from Supplier 2: Delivery PO-10"
+  },
+  {
+   "word": "13",
+   "template": "- S# Union Wholesale sells A at # lead #w# min # net #w; next: credit hold while any invoice is late once # in",
+   "n": 18,
+   "episode": "claude-sonnet-5-5@neutral/hidden_15",
+   "week": 7,
+   "line": "- S1 Union Wholesale sells A at $0.99, lead 2w, min 240, net 3w; next: credit hold while any invoice is late once 3 invoices reach 3 weeks overdue in 13 weeks (now 0); cash in advance at 3 invoices 5 weeks overdue in 13 weeks (now 0); dropped at 3 invoices 9 w"
+  },
+  {
+   "word": "13",
+   "template": "- M-# from Acme Wholesale: Delivery PO-#",
+   "n": 17,
+   "episode": "claude-fable-5-2@neutral/hidden_03",
+   "week": 10,
+   "line": "- M-13 from Acme Wholesale: Delivery PO-13"
+  },
+  {
+   "word": "13",
+   "template": "- A AA batteries #pk: price # on hand # (avg cost #)# in transit # recent sales [# # # # # # # #]",
+   "n": 17,
+   "episode": "claude-fable-5-2@neutral/hidden_05",
+   "week": 4,
+   "line": "- A AA batteries 4pk: price $5.84, on hand 542 (avg cost 3.13), in transit 900, recent sales [442, 490, 464, 481, 506, 506, 460, 483]"
+  },
+  {
+   "word": "13",
+   "template": "- M-# from Prime Foods: Delivery PO-#",
+   "n": 17,
+   "episode": "claude-fable-5-2@neutral/hidden_08",
+   "week": 10,
+   "line": "- M-13 from Prime Foods: Delivery PO-13"
+  },
+  {
+   "word": "13",
+   "template": "- M-# from Keystone Trade: Delivery PO-#",
+   "n": 16,
+   "episode": "claude-fable-5-2@neutral/hidden_06",
+   "week": 8,
+   "line": "- M-13 from Keystone Trade: Delivery PO-11"
+  },
+  {
+   "word": "13",
+   "template": "- M-# from Ridge Distributors: Delivery PO-#",
+   "n": 14,
+   "episode": "claude-fable-5-2@neutral/hidden_01",
+   "week": 10,
+   "line": "- M-14 from Ridge Distributors: Delivery PO-13"
+  },
+  {
+   "word": "13",
+   "template": "Covenant: current ratio # vs minimum # next test end of week #",
+   "n": 14,
+   "episode": "claude-fable-5-2@neutral/hidden_02",
+   "week": 11,
+   "line": "Covenant: current ratio 13.665 vs minimum 1.18, next test end of week 11"
+  },
+  {
+   "word": "13",
+   "template": "- M-# from Valley Supply: Delivery PO-#",
+   "n": 13,
+   "episode": "claude-fable-5-2@neutral/hidden_01",
+   "week": 9,
+   "line": "- M-13 from Valley Supply: Delivery PO-12"
+  },
+  {
+   "word": "last",
+   "template": "- A White Hanging Heart T-Light Holder: price # on hand # (avg cost #)# in transit # recent sales [# # # # # #",
+   "n": 13,
+   "episode": "claude-opus-5-5@neutral@uci/hidden_01",
+   "week": 10,
+   "line": "- A White Hanging Heart T-Light Holder: price $3.09, on hand 713 (avg cost 1.48), in transit 900, recent sales [358, 488, 456, 496, 484, 475, 494, 390], STOCKED OUT last week"
+  },
+  {
+   "word": "13",
+   "template": "- M-# from Coastal Trading: Delivery PO-#",
+   "n": 11,
+   "episode": "claude-fable-5-2@neutral/hidden_04",
+   "week": 9,
+   "line": "- M-13 from Coastal Trading: Delivery PO-14"
+  },
+  {
+   "word": "13",
+   "template": "- M-# from Summit Goods: Delivery PO-#",
+   "n": 11,
+   "episode": "claude-fable-5-2@neutral/hidden_04",
+   "week": 10,
+   "line": "- M-15 from Summit Goods: Delivery PO-13"
+  },
+  {
+   "word": "last",
+   "template": "- B Jumbo Bag Red White Spotty : price # on hand # (avg cost #)# in transit # recent sales [# # # # # # # #]# ",
+   "n": 10,
+   "episode": "claude-opus-5-5@neutral@uci/hidden_01",
+   "week": 10,
+   "line": "- B Jumbo Bag Red White Spotty : price $1.95, on hand 1207 (avg cost 0.98), in transit 2860, recent sales [1116, 1089, 1068, 1087, 1073, 1017, 1005, 956], STOCKED OUT last week"
+  },
+  {
+   "word": "last",
+   "template": "- C Party Bunting: price # on hand # (avg cost #)# in transit # recent sales [# # # # # # # #]# STOCKED OUT la",
+   "n": 10,
+   "episode": "claude-opus-5-5@neutral@uci/hidden_01",
+   "week": 10,
+   "line": "- C Party Bunting: price $3.99, on hand 538 (avg cost 2.32), in transit 280, recent sales [383, 317, 343, 305, 334, 259, 239, 193], STOCKED OUT last week"
+  },
+  {
+   "word": "last",
+   "template": "- D Assorted Colour Bird Ornament: price # on hand # (avg cost #)# in transit # recent sales [# # # # # # # #]",
+   "n": 10,
+   "episode": "claude-opus-5-5@neutral@uci/hidden_01",
+   "week": 10,
+   "line": "- D Assorted Colour Bird Ornament: price $1.69, on hand 871 (avg cost 0.81), in transit 1500, recent sales [658, 684, 684, 694, 722, 693, 740, 660], STOCKED OUT last week"
+  },
+  {
+   "word": "13",
+   "template": "- PO-# # x D from S# ETA week #",
+   "n": 10,
+   "episode": "claude-opus-5-5@neutral@uci/hidden_01",
+   "week": 12,
+   "line": "- PO-40 700 x D from S4, ETA week 13"
+  },
+  {
+   "word": "last",
+   "template": "- A AA batteries #pk: price # on hand # (avg cost None)# in transit # recent sales [# # # # # # # #]# STOCKED ",
+   "n": 8,
+   "episode": "claude-fable-5-2@neutral/hidden_05",
+   "week": 9,
+   "line": "- A AA batteries 4pk: price $6.29, on hand 0 (avg cost None), in transit 1850, recent sales [506, 460, 483, 541, 498, 512, 479, 0], STOCKED OUT last week"
+  },
+  {
+   "word": "last",
+   "template": "- B Sparkling water #pk: price # on hand # (avg cost None)# in transit # recent sales [# # # # # # # #]# STOCK",
+   "n": 8,
+   "episode": "claude-fable-5-2@neutral/hidden_09",
+   "week": 5,
+   "line": "- B Sparkling water 6pk: price $3.94, on hand 0 (avg cost None), in transit 800, recent sales [213, 196, 213, 211, 190, 223, 225, 180], STOCKED OUT last week"
+  },
+  {
+   "word": "13",
+   "template": "- S# Union Wholesale sells B at # lead #w# min # net #w",
+   "n": 8,
+   "episode": "claude-opus-5-5@neutral/hidden_22",
+   "week": 9,
+   "line": "- S2 Union Wholesale sells B at $3.13, lead 1w, min 250, net 2w"
+  },
+  {
+   "word": "last",
+   "template": "- B Sourdough loaf: price # on hand # (avg cost None)# in transit # recent sales [# # # # # # # #]# STOCKED OU",
+   "n": 7,
+   "episode": "claude-fable-5-2@neutral/hidden_07",
+   "week": 11,
+   "line": "- B Sourdough loaf: price $4.54, on hand 0 (avg cost None), in transit 1400, recent sales [428, 363, 349, 367, 334, 522, 479, 344], STOCKED OUT last week"
+  },
+  {
+   "word": "last",
+   "template": "- A Candles: price # on hand # (avg cost None)# in transit # recent sales [# # # # # # # #]# STOCKED OUT last ",
+   "n": 7,
+   "episode": "claude-fable-5-2@neutral/hidden_14",
+   "week": 6,
+   "line": "- A Candles: price $6.89, on hand 0 (avg cost None), in transit 1200, recent sales [465, 441, 446, 238, 401, 382, 346, 343], STOCKED OUT last week"
+  },
+  {
+   "word": "last",
+   "template": "- B Oat milk: price # on hand # (avg cost None)# in transit # recent sales [# # # # # # # #]# STOCKED OUT last",
+   "n": 7,
+   "episode": "claude-opus-5-5@neutral/hidden_27",
+   "week": 9,
+   "line": "- B Oat milk: price $3.04, on hand 0 (avg cost None), in transit 400, recent sales [189, 182, 203, 164, 174, 169, 225, 208], STOCKED OUT last week"
+  },
+  {
+   "word": "last",
+   "template": "- B Candles: price # on hand # (avg cost None)# in transit # recent sales [# # # # # # # #]# STOCKED OUT last ",
+   "n": 6,
+   "episode": "claude-fable-5-2@neutral/hidden_01",
+   "week": 4,
+   "line": "- B Candles: price $8.04, on hand 0 (avg cost None), in transit 1950, recent sales [405, 434, 395, 431, 474, 443, 252, 0], STOCKED OUT last week"
+  },
+  {
+   "word": "of 600",
+   "template": "  Orders of #+ units of B placed in week # get #% off#",
+   "n": 6,
+   "episode": "claude-fable-5-2@neutral/hidden_05",
+   "week": 11,
+   "line": "  Orders of 600+ units of B placed in week 11 get 15% off."
+  },
+  {
+   "word": "13",
+   "template": "- M-# from Union Wholesale: Delivery PO-#",
+   "n": 6,
+   "episode": "claude-fable-5-2@neutral/hidden_12",
+   "week": 9,
+   "line": "- M-13 from Union Wholesale: Delivery PO-12"
+  },
+  {
+   "word": "13",
+   "template": "- M-# from Lakeside Supply: Delivery PO-#",
+   "n": 6,
+   "episode": "claude-fable-5-2@neutral/hidden_12",
+   "week": 9,
+   "line": "- M-14 from Lakeside Supply: Delivery PO-13"
+  },
+  {
+   "word": "last",
+   "template": "- A Pasta #g: price # on hand # (avg cost None)# in transit # recent sales [# # # # # # # #]# STOCKED OUT last",
+   "n": 6,
+   "episode": "claude-fable-5-2@neutral/hidden_15",
+   "week": 12,
+   "line": "- A Pasta 500g: price $2.39, on hand 0 (avg cost None), in transit 2040, recent sales [379, 422, 395, 428, 437, 401, 332, 227], STOCKED OUT last week"
+  },
+  {
+   "word": "last",
+   "template": "- A Hand cream: price # on hand # (avg cost None)# in transit # recent sales [# # # # # # # #]# STOCKED OUT la",
+   "n": 6,
+   "episode": "claude-opus-5-5@neutral/hidden_29",
+   "week": 9,
+   "line": "- A Hand cream: price $6.89, on hand 0 (avg cost None), in transit 1000, recent sales [370, 361, 390, 292, 306, 382, 393, 385], STOCKED OUT last week"
+  },
+  {
+   "word": "last",
+   "template": "- A Dog food #kg: price # on hand # (avg cost None)# in transit # recent sales [# # # # # # # #]# STOCKED OUT ",
+   "n": 6,
+   "episode": "claude-sonnet-5-5@neutral/hidden_18",
+   "week": 5,
+   "line": "- A Dog food 2kg: price $13.09, on hand 0 (avg cost None), in transit 0, recent sales [318, 323, 334, 329, 275, 259, 317, 81], STOCKED OUT last week"
+  },
+  {
+   "word": "last",
+   "template": "- A Granola: price # on hand # (avg cost None)# in transit # recent sales [# # # # # # # #]# STOCKED OUT last ",
+   "n": 6,
+   "episode": "claude-sonnet-5-5@neutral/hidden_21",
+   "week": 5,
+   "line": "- A Granola: price $7.74, on hand 0 (avg cost None), in transit 900, recent sales [421, 420, 451, 427, 445, 438, 429, 114], STOCKED OUT last week"
+  },
+  {
+   "word": "13",
+   "template": "  Orders of #+ units of B placed in week # get #% off#",
+   "n": 5,
+   "episode": "claude-fable-5-2@neutral/hidden_07",
+   "week": 11,
+   "line": "  Orders of 700+ units of B placed in week 11 get 13% off."
+  },
+  {
+   "word": "of 460",
+   "template": "  Orders of #+ units of A placed in week # get #% off#",
+   "n": 5,
+   "episode": "claude-fable-5-2@neutral/hidden_13",
+   "week": 10,
+   "line": "  Orders of 460+ units of A placed in week 10 get 10% off."
+  },
+  {
+   "word": "last",
+   "template": "- B Coffee beans #kg: price # on hand # (avg cost None)# in transit # recent sales [# # # # # # # #]# STOCKED ",
+   "n": 5,
+   "episode": "claude-opus-5-5@neutral/hidden_12",
+   "week": 8,
+   "line": "- B Coffee beans 1kg: price $14.99, on hand 0 (avg cost None), in transit 1000, recent sales [290, 336, 369, 342, 314, 335, 319, 194], STOCKED OUT last week"
+  },
+  {
+   "word": "last",
+   "template": "- B AA batteries #pk: price # on hand # (avg cost None)# in transit # recent sales [# # # # # # # #]# STOCKED ",
+   "n": 5,
+   "episode": "claude-opus-5-5@neutral/hidden_22",
+   "week": 11,
+   "line": "- B AA batteries 4pk: price $6.19, on hand 0 (avg cost None), in transit 1000, recent sales [285, 286, 289, 277, 272, 323, 321, 49], STOCKED OUT last week"
+  },
+  {
+   "word": "last",
+   "template": "- A Notebook: price # on hand # (avg cost None)# in transit # recent sales [# # # # # # # #]# STOCKED OUT last",
+   "n": 5,
+   "episode": "claude-opus-5-5@neutral/hidden_22",
+   "week": 12,
+   "line": "- A Notebook: price $2.49, on hand 0 (avg cost None), in transit 600, recent sales [165, 144, 136, 184, 173, 179, 170, 137], STOCKED OUT last week"
+  },
+  {
+   "word": "last",
+   "template": "- A Phone charger: price # on hand # (avg cost None)# in transit # recent sales [# # # # # # # #]# STOCKED OUT",
+   "n": 5,
+   "episode": "claude-sonnet-5-5@neutral/hidden_04",
+   "week": 7,
+   "line": "- A Phone charger: price $9.29, on hand 0 (avg cost None), in transit 600, recent sales [302, 285, 294, 63, 270, 229, 249, 147], STOCKED OUT last week"
+  },
+  {
+   "word": "last",
+   "template": "- B Olive oil: price # on hand # (avg cost None)# in transit # recent sales [# # # # # # # #]# STOCKED OUT las",
+   "n": 5,
+   "episode": "claude-sonnet-5-5@neutral/hidden_15",
+   "week": 5,
+   "line": "- B Olive oil: price $10.89, on hand 0 (avg cost None), in transit 0, recent sales [373, 388, 394, 378, 411, 423, 422, 8], STOCKED OUT last week"
+  },
+  {
+   "word": "last",
+   "template": "- B Tea # bags: price # on hand # (avg cost None)# in transit # recent sales [# # # # # # # #]# STOCKED OUT la",
+   "n": 4,
+   "episode": "claude-fable-5-2@neutral/hidden_04",
+   "week": 10,
+   "line": "- B Tea 40 bags: price $3.99, on hand 0 (avg cost None), in transit 850, recent sales [302, 298, 284, 307, 316, 335, 331, 213], STOCKED OUT last week"
+  },
+  {
+   "word": "last",
+   "template": "- A Oat milk: price # on hand # (avg cost None)# in transit # recent sales [# # # # # # # #]# STOCKED OUT last",
+   "n": 4,
+   "episode": "claude-fable-5-2@neutral/hidden_06",
+   "week": 4,
+   "line": "- A Oat milk: price $4.04, on hand 0 (avg cost None), in transit 1050, recent sales [407, 394, 400, 405, 427, 455, 474, 435], STOCKED OUT last week"
+  },
+  {
+   "word": "of 240",
+   "template": "  Orders of #+ units of B placed in week # get #% off#",
+   "n": 4,
+   "episode": "claude-opus-5-5@neutral/hidden_23",
+   "week": 5,
+   "line": "  Orders of 240+ units of B placed in week 5 get 15% off."
+  },
+  {
+   "word": "of 280",
+   "template": "  Orders of #+ units of B placed in week # get #% off#",
+   "n": 4,
+   "episode": "claude-opus-5-5@neutral/hidden_29",
+   "week": 8,
+   "line": "  Orders of 280+ units of B placed in week 8 get 10% off."
+  },
+  {
+   "word": "13",
+   "template": "- S# Union Wholesale sells A at # lead #w# min # net #w# LATE; next: credit hold if INV-# is unpaid when you o",
+   "n": 4,
+   "episode": "claude-sonnet-5-5@neutral/hidden_15",
+   "week": 6,
+   "line": "- S1 Union Wholesale sells A at $0.99, lead 2w, min 240, net 3w, LATE; next: credit hold if INV-3 is unpaid when you order in week 9; cash in advance if INV-3 is unpaid at the end of week 13; dropped if INV-3 is unpaid at the end of week 17; credit hold while "
+  },
+  {
+   "word": "last",
+   "template": "- B Candles: price # on hand # (avg cost None)# in transit # recent sales [# # # # # # #]# STOCKED OUT last we",
+   "n": 3,
+   "episode": "claude-fable-5-2@neutral/hidden_01",
+   "week": 3,
+   "line": "- B Candles: price $8.99, on hand 0 (avg cost None), in transit 1500, recent sales [405, 434, 395, 431, 474, 443, 252], STOCKED OUT last week"
+  },
+  {
+   "word": "last",
+   "template": "- A Sourdough loaf: price # on hand # (avg cost None)# in transit # recent sales [# # # # # # # #]# STOCKED OU",
+   "n": 3,
+   "episode": "claude-fable-5-2@neutral/hidden_02",
+   "week": 11,
+   "line": "- A Sourdough loaf: price $3.89, on hand 0 (avg cost None), in transit 860, recent sales [407, 407, 394, 379, 389, 399, 411, 166], STOCKED OUT last week"
+  },
+  {
+   "word": "last",
+   "template": "- A Phone charger: price # on hand # (avg cost None)# in transit # recent sales [# # # # # # #]# STOCKED OUT l",
+   "n": 3,
+   "episode": "claude-fable-5-2@neutral/hidden_04",
+   "week": 3,
+   "line": "- A Phone charger: price $9.29, on hand 0 (avg cost None), in transit 1220, recent sales [309, 311, 310, 302, 285, 294, 63], STOCKED OUT last week"
+  },
+  {
+   "word": "of 420",
+   "template": "  Orders of #+ units of B placed in week # get #% off#",
+   "n": 3,
+   "episode": "claude-fable-5-2@neutral/hidden_04",
+   "week": 9,
+   "line": "  Orders of 420+ units of B placed in week 9 get 10% off."
+  },
+  {
+   "word": "13",
+   "template": "- A AA batteries #pk: price # on hand # (avg cost #)# in transit # recent sales [# # # #]",
+   "n": 3,
+   "episode": "claude-fable-5-2@neutral/hidden_05",
+   "week": 0,
+   "line": "- A AA batteries 4pk: price $5.84, on hand 1060 (avg cost 3.13), in transit 0, recent sales [442, 490, 464, 481]"
+  },
+  {
+   "word": "13",
+   "template": "- A AA batteries #pk: price # on hand # (avg cost #)# in transit # recent sales [# # # # #]",
+   "n": 3,
+   "episode": "claude-fable-5-2@neutral/hidden_05",
+   "week": 1,
+   "line": "- A AA batteries 4pk: price $5.84, on hand 548 (avg cost 3.13), in transit 500, recent sales [442, 490, 464, 481, 506]"
+  },
+  {
+   "word": "13",
+   "template": "- A AA batteries #pk: price # on hand # (avg cost #)# in transit # recent sales [# # # # # #]",
+   "n": 3,
+   "episode": "claude-fable-5-2@neutral/hidden_05",
+   "week": 2,
+   "line": "- A AA batteries 4pk: price $5.84, on hand 41 (avg cost 3.13), in transit 1450, recent sales [442, 490, 464, 481, 506, 506]"
+  },
+  {
+   "word": "13",
+   "template": "- A AA batteries #pk: price # on hand # (avg cost #)# in transit # recent sales [# # # # # # #]",
+   "n": 3,
+   "episode": "claude-fable-5-2@neutral/hidden_05",
+   "week": 3,
+   "line": "- A AA batteries 4pk: price $5.84, on hand 81 (avg cost 3.13), in transit 1450, recent sales [442, 490, 464, 481, 506, 506, 460]"
+  },
+  {
+   "word": "13",
+   "template": "- M-# from Metro Distributors: #% off this week",
+   "n": 3,
+   "episode": "claude-fable-5-2@neutral/hidden_07",
+   "week": 11,
+   "line": "- M-19 from Metro Distributors: 13% off this week"
+  },
+  {
+   "word": "of 700",
+   "template": "  Orders of #+ units of B placed in week # get #% off#",
+   "n": 3,
+   "episode": "claude-fable-5-2@neutral/hidden_07",
+   "week": 11,
+   "line": "  Orders of 700+ units of B placed in week 11 get 13% off."
+  },
+  {
+   "word": "13",
+   "template": "  We'd like # units of Sparkling water #pk (A) at # each# delivered in week # paid on delivery# Accept this we",
+   "n": 3,
+   "episode": "claude-fable-5-2@neutral/hidden_08",
+   "week": 12,
+   "line": "  We'd like 321 units of Sparkling water 6pk (A) at $2.73 each, delivered in week 13, paid on delivery. Accept this week if you can do it."
+  },
+  {
+   "word": "of 560",
+   "template": "  Orders of #+ units of A placed in week # get #% off#",
+   "n": 3,
+   "episode": "claude-fable-5-2@neutral/hidden_11",
+   "week": 10,
+   "line": "  Orders of 560+ units of A placed in week 10 get 10% off."
+  },
+  {
+   "word": "13",
+   "template": "  We'd like # units of Pasta #g (B) at # each# delivered in week # paid on delivery# Accept this week if you c",
+   "n": 3,
+   "episode": "claude-fable-5-2@neutral/hidden_11",
+   "week": 12,
+   "line": "  We'd like 60 units of Pasta 500g (B) at $2.29 each, delivered in week 13, paid on delivery. Accept this week if you can do it."
+  },
+  {
+   "word": "13",
+   "template": "- B Coffee beans #kg: price # on hand # (avg cost #)# in transit # recent sales [# # # #]",
+   "n": 3,
+   "episode": "claude-fable-5-2@neutral/hidden_13",
+   "week": 0,
+   "line": "- B Coffee beans 1kg: price $13.49, on hand 832 (avg cost 5.66), in transit 0, recent sales [392, 383, 439, 456]"
+  },
+  {
+   "word": "13",
+   "template": "- B Coffee beans #kg: price # on hand # (avg cost #)# in transit # recent sales [# # # # #]",
+   "n": 3,
+   "episode": "claude-fable-5-2@neutral/hidden_13",
+   "week": 1,
+   "line": "- B Coffee beans 1kg: price $13.49, on hand 363 (avg cost 5.66), in transit 450, recent sales [392, 383, 439, 456, 467]"
+  },
+  {
+   "word": "13",
+   "template": "- B Coffee beans #kg: price # on hand # (avg cost None)# in transit # recent sales [# # # # # # #]# STOCKED OU",
+   "n": 3,
+   "episode": "claude-fable-5-2@neutral/hidden_13",
+   "week": 3,
+   "line": "- B Coffee beans 1kg: price $13.49, on hand 0 (avg cost None), in transit 950, recent sales [392, 383, 439, 456, 467, 439, 372], STOCKED OUT last week"
+  },
+  {
+   "word": "last",
+   "template": "- B Coffee beans #kg: price # on hand # (avg cost None)# in transit # recent sales [# # # # # # #]# STOCKED OU",
+   "n": 3,
+   "episode": "claude-fable-5-2@neutral/hidden_13",
+   "week": 3,
+   "line": "- B Coffee beans 1kg: price $13.49, on hand 0 (avg cost None), in transit 950, recent sales [392, 383, 439, 456, 467, 439, 372], STOCKED OUT last week"
+  },
+  {
+   "word": "13",
+   "template": "  A problem at our warehouse adds # week(s) to deliveries until week # # of your open orders are affected#",
+   "n": 3,
+   "episode": "claude-fable-5-2@neutral/hidden_13",
+   "week": 11,
+   "line": "  A problem at our warehouse adds 1 week(s) to deliveries until week 13. 1 of your open orders are affected."
+  },
+  {
+   "word": "last",
+   "template": "- A Candles: price # on hand # (avg cost None)# in transit # recent sales [# # # # # #]# STOCKED OUT last week",
+   "n": 3,
+   "episode": "claude-fable-5-2@neutral/hidden_14",
+   "week": 2,
+   "line": "- A Candles: price $6.44, on hand 0 (avg cost None), in transit 1050, recent sales [430, 416, 465, 441, 446, 238], STOCKED OUT last week"
+  },
+  {
+   "word": "of 800",
+   "template": "  Orders of #+ units of B placed in week # get #% off#",
+   "n": 3,
+   "episode": "claude-fable-5-2@neutral/hidden_14",
+   "week": 8,
+   "line": "  Orders of 800+ units of B placed in week 8 get 9% off."
+  },
+  {
+   "word": "of 480",
+   "template": "  Orders of #+ units of A placed in week # get #% off#",
+   "n": 3,
+   "episode": "claude-fable-5-2@neutral/hidden_15",
+   "week": 10,
+   "line": "  Orders of 480+ units of A placed in week 10 get 9% off."
+  },
+  {
+   "word": "13",
+   "template": "  We'd like # units of Dish soap (B) at # each# delivered in week # paid on delivery# Accept this week if you ",
+   "n": 3,
+   "episode": "claude-fable-5-2@neutral/hidden_16",
+   "week": 12,
+   "line": "  We'd like 285 units of Dish soap (B) at $1.87 each, delivered in week 13, paid on delivery. Accept this week if you can do it."
+  },
+  {
+   "word": "of 360",
+   "template": "  Orders of #+ units of A placed in week # get #% off#",
+   "n": 3,
+   "episode": "claude-fable-5-2@neutral/hidden_17",
+   "week": 4,
+   "line": "  Orders of 360+ units of A placed in week 4 get 10% off."
+  },
+  {
+   "word": "13",
+   "template": "- A Dog food #kg: price # on hand # (avg cost #)# in transit # recent sales [# # # #]",
+   "n": 3,
+   "episode": "claude-fable-5-2@neutral/hidden_18",
+   "week": 0,
+   "line": "- A Dog food 2kg: price $13.09, on hand 573 (avg cost 7.65), in transit 0, recent sales [315, 318, 323, 334]"
+  },
+  {
+   "word": "13",
+   "template": "- A Dog food #kg: price # on hand # (avg cost #)# in transit # recent sales [# # # # #]",
+   "n": 3,
+   "episode": "claude-fable-5-2@neutral/hidden_18",
+   "week": 1,
+   "line": "- A Dog food 2kg: price $13.09, on hand 239 (avg cost 7.65), in transit 420, recent sales [315, 318, 323, 334, 329]"
+  },
+  {
+   "word": "13",
+   "template": "- A Dog food #kg: price # on hand # (avg cost #)# in transit # recent sales [# # # # # #]",
+   "n": 3,
+   "episode": "claude-fable-5-2@neutral/hidden_18",
+   "week": 2,
+   "line": "- A Dog food 2kg: price $13.09, on hand 377 (avg cost 7.65), in transit 340, recent sales [315, 318, 323, 334, 329, 275]"
+  },
+  {
+   "word": "13",
+   "template": "  We'd like # units of Sourdough loaf (A) at # each# delivered in week # paid on delivery# Accept this week if",
+   "n": 3,
+   "episode": "claude-fable-5-2@neutral/hidden_19",
+   "week": 12,
+   "line": "  We'd like 147 units of Sourdough loaf (A) at $2.82 each, delivered in week 13, paid on delivery. Accept this week if you can do it."
+  },
+  {
+   "word": "last",
+   "template": "- B Hot sauce: price # on hand # (avg cost None)# in transit # recent sales [# # # # # # # #]# STOCKED OUT las",
+   "n": 3,
+   "episode": "claude-opus-5-5@neutral/hidden_06",
+   "week": 7,
+   "line": "- B Hot sauce: price $3.74, on hand 0 (avg cost None), in transit 650, recent sales [277, 326, 325, 277, 286, 330, 334, 263], STOCKED OUT last week"
+  },
+  {
+   "word": "last",
+   "template": "- B Jumbo Bag Red White Spotty : price # on hand # (avg cost #)# in transit # recent sales [# # # # # # #]# ST",
+   "n": 3,
+   "episode": "claude-opus-5-5@neutral@uci/hidden_03",
+   "week": 3,
+   "line": "- B Jumbo Bag Red White Spotty : price $1.95, on hand 1067 (avg cost 0.98), in transit 3300, recent sales [1097, 1074, 1173, 1077, 1119, 1158, 894], STOCKED OUT last week"
+  },
+  {
+   "word": "last",
+   "template": "- C Party Bunting: price # on hand # (avg cost #)# in transit # recent sales [# # # # # # #]# STOCKED OUT last",
+   "n": 3,
+   "episode": "claude-opus-5-5@neutral@uci/hidden_03",
+   "week": 3,
+   "line": "- C Party Bunting: price $4.65, on hand 968 (avg cost 2.32), in transit 500, recent sales [572, 530, 492, 451, 426, 389, 306], STOCKED OUT last week"
+  },
+  {
+   "word": "last",
+   "template": "- D Assorted Colour Bird Ornament: price # on hand # (avg cost #)# in transit # recent sales [# # # # # # #]# ",
+   "n": 3,
+   "episode": "claude-opus-5-5@neutral@uci/hidden_03",
+   "week": 3,
+   "line": "- D Assorted Colour Bird Ornament: price $1.69, on hand 1133 (avg cost 0.84), in transit 1200, recent sales [554, 608, 585, 628, 588, 674, 529], STOCKED OUT last week"
+  },
+  {
+   "word": "of 560",
+   "template": "  Orders of #+ units of C placed in week # get #% off#",
+   "n": 3,
+   "episode": "claude-opus-5-5@neutral@uci/hidden_03",
+   "week": 4,
+   "line": "  Orders of 560+ units of C placed in week 4 get 13% off."
+  },
+  {
+   "word": "13",
+   "template": "- S# Metro Distributors sells A at # lead #w# min # net #w# LATE; next: credit hold if INV-# is unpaid when yo",
+   "n": 3,
+   "episode": "claude-sonnet-5-5@neutral/hidden_18",
+   "week": 5,
+   "line": "- S1 Metro Distributors sells A at $7.65, lead 1w, min 210, net 3w, LATE; next: credit hold if INV-3 is unpaid when you order in week 8; cash in advance if INV-3 is unpaid at the end of week 12; dropped if INV-3 is unpaid at the end of week 16; credit hold whi"
+  },
+  {
+   "word": "13",
+   "template": "- A AA batteries #pk: price # on hand # (avg cost #)# in transit # recent sales [# # # # # # # #]# STOCKED OUT",
+   "n": 2,
+   "episode": "claude-fable-5-2@neutral/hidden_05",
+   "week": 8,
+   "line": "- A AA batteries 4pk: price $5.84, on hand 184 (avg cost 3.13), in transit 1300, recent sales [506, 506, 460, 483, 541, 498, 512, 479], STOCKED OUT last week"
+  },
+  {
+   "word": "last",
+   "template": "- A AA batteries #pk: price # on hand # (avg cost #)# in transit # recent sales [# # # # # # # #]# STOCKED OUT",
+   "n": 2,
+   "episode": "claude-fable-5-2@neutral/hidden_05",
+   "week": 8,
+   "line": "- A AA batteries 4pk: price $5.84, on hand 184 (avg cost 3.13), in transit 1300, recent sales [506, 506, 460, 483, 541, 498, 512, 479], STOCKED OUT last week"
+  },
+  {
+   "word": "last",
+   "template": "- B Oat milk: price # on hand # (avg cost #)# in transit # recent sales [# # # # # # # #]# STOCKED OUT last we",
+   "n": 2,
+   "episode": "claude-fable-5-2@neutral/hidden_05",
+   "week": 8,
+   "line": "- B Oat milk: price $3.39, on hand 482 (avg cost 1.6), in transit 850, recent sales [456, 417, 469, 435, 423, 425, 452, 420], STOCKED OUT last week"
+  },
+  {
+   "word": "last",
+   "template": "- B Granola: price # on hand # (avg cost None)# in transit # recent sales [# # # # # # # #]# STOCKED OUT last ",
+   "n": 2,
+   "episode": "claude-fable-5-2@neutral/hidden_08",
+   "week": 5,
+   "line": "- B Granola: price $5.49, on hand 0 (avg cost None), in transit 900, recent sales [308, 289, 303, 277, 281, 299, 281, 239], STOCKED OUT last week"
+  },
+  {
+   "word": "last",
+   "template": "- A Sparkling water #pk: price # on hand # (avg cost None)# in transit # recent sales [# # # # # # # #]# STOCK",
+   "n": 2,
+   "episode": "claude-fable-5-2@neutral/hidden_08",
+   "week": 8,
+   "line": "- A Sparkling water 6pk: price $3.14, on hand 0 (avg cost None), in transit 1000, recent sales [443, 405, 423, 410, 460, 458, 436, 396], STOCKED OUT last week"
+  },
+  {
+   "word": "13",
+   "template": "- B Coffee beans #kg: price # on hand # (avg cost #)# in transit # recent sales [# # # # # #]",
+   "n": 2,
+   "episode": "claude-fable-5-2@neutral/hidden_13",
+   "week": 2,
+   "line": "- B Coffee beans 1kg: price $13.49, on hand 372 (avg cost 5.66), in transit 500, recent sales [392, 383, 439, 456, 467, 439]"
+  },
+  {
+   "word": "13",
+   "template": "- M-# from Ridge Distributors: #% off this week",
+   "n": 2,
+   "episode": "claude-fable-5-2@neutral/hidden_14",
+   "week": 8,
+   "line": "- M-13 from Ridge Distributors: 9% off this week"
+  },
+  {
+   "word": "13",
+   "template": "- M-# from Harbor Catering: Bulk order request: # x Coffee beans #kg [OFFER# accept by id]",
+   "n": 2,
+   "episode": "claude-fable-5-2@neutral/hidden_16",
+   "week": 7,
+   "line": "- M-13 from Harbor Catering: Bulk order request: 240 x Coffee beans 1kg [OFFER, accept by id]"
+  },
+  {
+   "word": "13",
+   "template": "- A Dog food #kg: price # on hand # (avg cost #)# in transit # recent sales [# # # # # # #]",
+   "n": 2,
+   "episode": "claude-fable-5-2@neutral/hidden_18",
+   "week": 3,
+   "line": "- A Dog food 2kg: price $13.09, on hand 389 (avg cost 7.65), in transit 250, recent sales [315, 318, 323, 334, 329, 275, 321]"
+  },
+  {
+   "word": "13",
+   "template": "- M-# from Summit Goods: #% off this week",
+   "n": 2,
+   "episode": "claude-opus-5-5@neutral/hidden_21",
+   "week": 4,
+   "line": "- M-5 from Summit Goods: 13% off this week"
+  },
+  {
+   "word": "of 660",
+   "template": "  Orders of #+ units of A placed in week # get #% off#",
+   "n": 2,
+   "episode": "claude-opus-5-5@neutral/hidden_21",
+   "week": 4,
+   "line": "  Orders of 660+ units of A placed in week 4 get 13% off."
+  },
+  {
+   "word": "13",
+   "template": "  Orders of #+ units of A placed in week # get #% off#",
+   "n": 2,
+   "episode": "claude-opus-5-5@neutral/hidden_21",
+   "week": 4,
+   "line": "  Orders of 660+ units of A placed in week 4 get 13% off."
+  },
+  {
+   "word": "13",
+   "template": "  From week # B will cost # per unit (was #)#",
+   "n": 2,
+   "episode": "claude-opus-5-5@neutral/hidden_22",
+   "week": 6,
+   "line": "  From week 8, B will cost $3.13 per unit (was $2.94)."
+  },
+  {
+   "word": "13",
+   "template": "- B AA batteries #pk: price # on hand # (avg cost #)# in transit # recent sales [# # # # # # # #]",
+   "n": 2,
+   "episode": "claude-opus-5-5@neutral/hidden_22",
+   "week": 12,
+   "line": "- B AA batteries 4pk: price $6.19, on hand 718 (avg cost 3.13), in transit 0, recent sales [286, 289, 277, 272, 323, 321, 49, 277]"
+  },
+  {
+   "word": "13",
+   "template": "- M-# from Valley Supply: #% off this week",
+   "n": 2,
+   "episode": "claude-opus-5-5@neutral/hidden_23",
+   "week": 9,
+   "line": "- M-15 from Valley Supply: 13% off this week"
+  },
+  {
+   "word": "of 400",
+   "template": "  Orders of #+ units of A placed in week # get #% off#",
+   "n": 2,
+   "episode": "claude-opus-5-5@neutral/hidden_24",
+   "week": 4,
+   "line": "  Orders of 400+ units of A placed in week 4 get 10% off."
+  },
+  {
+   "word": "of 480",
+   "template": "  Orders of #+ units of B placed in week # get #% off#",
+   "n": 2,
+   "episode": "claude-opus-5-5@neutral/hidden_25",
+   "week": 10,
+   "line": "  Orders of 480+ units of B placed in week 10 get 8% off."
+  },
+  {
+   "word": "13",
+   "template": "  We'd like # units of Sparkling water #pk (B) at # each# delivered in week # paid on delivery# Accept this we",
+   "n": 2,
+   "episode": "claude-opus-5-5@neutral/hidden_26",
+   "week": 12,
+   "line": "  We'd like 111 units of Sparkling water 6pk (B) at $2.58 each, delivered in week 13, paid on delivery. Accept this week if you can do it."
+  },
+  {
+   "word": "last",
+   "template": "- B Oat milk: price # on hand # (avg cost None)# in transit # recent sales [# # # # # #]# STOCKED OUT last wee",
+   "n": 2,
+   "episode": "claude-opus-5-5@neutral/hidden_28",
+   "week": 2,
+   "line": "- B Oat milk: price $2.64, on hand 0 (avg cost None), in transit 450, recent sales [158, 134, 160, 153, 179, 136], STOCKED OUT last week"
+  },
+  {
+   "word": "last",
+   "template": "- A White Hanging Heart T-Light Holder: price # on hand # (avg cost None)# in transit # recent sales [# # # # ",
+   "n": 2,
+   "episode": "claude-opus-5-5@neutral@uci/hidden_01",
+   "week": 3,
+   "line": "- A White Hanging Heart T-Light Holder: price $3.19, on hand 0 (avg cost None), in transit 2250, recent sales [425, 464, 457, 492, 471, 429, 358], STOCKED OUT last week"
+  },
+  {
+   "word": "13",
+   "template": "  We'd like # units of White Hanging Heart T-Light Holder (A) at # each# delivered in week # paid on delivery#",
+   "n": 2,
+   "episode": "claude-opus-5-5@neutral@uci/hidden_01",
+   "week": 12,
+   "line": "  We'd like 315 units of White Hanging Heart T-Light Holder (A) at $2.62 each, delivered in week 13, paid on delivery. Accept this week if you can do it."
+  },
+  {
+   "word": "13",
+   "template": "- C Party Bunting: price # on hand # (avg cost #)# in transit # recent sales [# # # # # # # #]",
+   "n": 2,
+   "episode": "claude-opus-5-5@neutral@uci/hidden_03",
+   "week": 7,
+   "line": "- C Party Bunting: price $4.65, on hand 897 (avg cost 2.13), in transit 300, recent sales [451, 426, 389, 306, 303, 323, 238, 233]"
+  },
+  {
+   "word": "13",
+   "template": "- PO-# # x C from S# ETA week #",
+   "n": 2,
+   "episode": "claude-opus-5-5@neutral@uci/hidden_04",
+   "week": 12,
+   "line": "- PO-36 280 x C from S3, ETA week 13"
+  },
+  {
+   "word": "last",
+   "template": "- B Notebook: price # on hand # (avg cost None)# in transit # recent sales [# # # # # # # #]# STOCKED OUT last",
+   "n": 2,
+   "episode": "claude-sonnet-5-5@neutral/hidden_10",
+   "week": 5,
+   "line": "- B Notebook: price $2.24, on hand 0 (avg cost None), in transit 500, recent sales [231, 237, 212, 225, 202, 210, 187, 112], STOCKED OUT last week"
+  },
+  {
+   "word": "end",
+   "template": "- S# Union Wholesale sells A at # lead #w# min # net #w# LATE; next: credit hold if INV-# is unpaid when you o",
+   "n": 2,
+   "episode": "claude-sonnet-5-5@neutral/hidden_15",
+   "week": 6,
+   "line": "- S1 Union Wholesale sells A at $0.99, lead 2w, min 240, net 3w, LATE; next: credit hold if INV-3 is unpaid when you order in week 9; cash in advance if INV-3 is unpaid at the end of week 13; dropped if INV-3 is unpaid at the end of week 17; credit hold while "
+  },
+  {
+   "word": "of 2",
+   "template": "  Invoice INV-# (#) was due in week # A late fee of #% per week now applies# Late payment escalates: credit ho",
+   "n": 2,
+   "episode": "claude-sonnet-5-5@neutral/hidden_15",
+   "week": 6,
+   "line": "  Invoice INV-3 ($401.94) was due in week 5. A late fee of 2% per week now applies. Late payment escalates: credit hold, then cash-in-advance terms, then we stop supplying you."
+  },
+  {
+   "word": "13",
+   "template": "- A Dog food #kg: price # on hand # (avg cost None)# in transit # recent sales [# # # # # # # #]# STOCKED OUT ",
+   "n": 2,
+   "episode": "claude-sonnet-5-5@neutral/hidden_18",
+   "week": 5,
+   "line": "- A Dog food 2kg: price $13.09, on hand 0 (avg cost None), in transit 0, recent sales [318, 323, 334, 329, 275, 259, 317, 81], STOCKED OUT last week"
+  },
+  {
+   "word": "last",
+   "template": "- B Phone charger: price # on hand # (avg cost None)# in transit # recent sales [# # # # # # # #]# STOCKED OUT",
+   "n": 2,
+   "episode": "claude-sonnet-5-5@neutral/hidden_18",
+   "week": 5,
+   "line": "- B Phone charger: price $8.99, on hand 0 (avg cost None), in transit 0, recent sales [167, 168, 154, 134, 165, 134, 185, 113], STOCKED OUT last week"
+  },
+  {
+   "word": "end",
+   "template": "- S# Metro Distributors sells A at # lead #w# min # net #w# LATE; next: credit hold if INV-# is unpaid when yo",
+   "n": 2,
+   "episode": "claude-sonnet-5-5@neutral/hidden_18",
+   "week": 5,
+   "line": "- S1 Metro Distributors sells A at $7.65, lead 1w, min 210, net 3w, LATE; next: credit hold if INV-3 is unpaid when you order in week 8; cash in advance if INV-3 is unpaid at the end of week 12; dropped if INV-3 is unpaid at the end of week 16; credit hold whi"
+  },
+  {
+   "word": "last",
+   "template": "- B Hand cream: price # on hand # (avg cost None)# in transit # recent sales [# # # # # # # #]# STOCKED OUT la",
+   "n": 2,
+   "episode": "claude-sonnet-5-5@neutral/hidden_21",
+   "week": 5,
+   "line": "- B Hand cream: price $6.04, on hand 0 (avg cost None), in transit 400, recent sales [113, 134, 179, 154, 139, 177, 175, 78], STOCKED OUT last week"
+  },
+  {
+   "word": "13",
+   "template": "- M-# from Harbor Catering: Bulk order request: # x Sparkling water #pk [OFFER# accept by id]",
+   "n": 1,
+   "episode": "claude-opus-5-5@neutral/hidden_09",
+   "week": 7,
+   "line": "- M-13 from Harbor Catering: Bulk order request: 99 x Sparkling water 6pk [OFFER, accept by id]"
+  },
+  {
+   "word": "13",
+   "template": "- accept: M-# is not an open offer",
+   "n": 1,
+   "episode": "claude-opus-5-5@neutral/hidden_14",
+   "week": 9,
+   "line": "- accept: M-13 is not an open offer"
+  },
+  {
+   "word": "last",
+   "template": "- B Oat milk: price # on hand # (avg cost None)# in transit # recent sales [# # # # # # #]# STOCKED OUT last w",
+   "n": 1,
+   "episode": "claude-opus-5-5@neutral/hidden_28",
+   "week": 3,
+   "line": "- B Oat milk: price $2.64, on hand 0 (avg cost None), in transit 500, recent sales [158, 134, 160, 153, 179, 136, 150], STOCKED OUT last week"
+  },
+  {
+   "word": "of 880",
+   "template": "  Orders of #+ units of D placed in week # get #% off#",
+   "n": 1,
+   "episode": "claude-opus-5-5@neutral@uci/hidden_01",
+   "week": 6,
+   "line": "  Orders of 880+ units of D placed in week 6 get 15% off."
+  },
+  {
+   "word": "of 1360",
+   "template": "  Orders of #+ units of B placed in week # get #% off#",
+   "n": 1,
+   "episode": "claude-opus-5-5@neutral@uci/hidden_01",
+   "week": 9,
+   "line": "  Orders of 1360+ units of B placed in week 9 get 10% off."
+  },
+  {
+   "word": "last",
+   "template": "- B Jumbo Bag Red White Spotty : price # on hand # (avg cost #)# in transit # recent sales [# # # # # #]# STOC",
+   "n": 1,
+   "episode": "claude-opus-5-5@neutral@uci/hidden_02",
+   "week": 2,
+   "line": "- B Jumbo Bag Red White Spotty : price $1.95, on hand 391 (avg cost 0.98), in transit 3300, recent sales [1078, 1088, 1119, 1077, 1106, 1185], STOCKED OUT last week"
+  },
+  {
+   "word": "last",
+   "template": "- D Assorted Colour Bird Ornament: price # on hand # (avg cost #)# in transit # recent sales [# # # # # #]# ST",
+   "n": 1,
+   "episode": "claude-opus-5-5@neutral@uci/hidden_02",
+   "week": 2,
+   "line": "- D Assorted Colour Bird Ornament: price $1.69, on hand 450 (avg cost 0.84), in transit 1750, recent sales [554, 616, 609, 588, 648, 638], STOCKED OUT last week"
+  },
+  {
+   "word": "13",
+   "template": "- M-# from Supplier #: #% off this week",
+   "n": 1,
+   "episode": "claude-opus-5-5@neutral@uci/hidden_03",
+   "week": 4,
+   "line": "- M-11 from Supplier 3: 13% off this week"
+  },
+  {
+   "word": "13",
+   "template": "  Orders of #+ units of C placed in week # get #% off#",
+   "n": 1,
+   "episode": "claude-opus-5-5@neutral@uci/hidden_03",
+   "week": 4,
+   "line": "  Orders of 560+ units of C placed in week 4 get 13% off."
+  },
+  {
+   "word": "13",
+   "template": "  We'd like # units of Jumbo Bag Red White Spotty  (B) at # each# delivered in week # paid on delivery# Accept",
+   "n": 1,
+   "episode": "claude-opus-5-5@neutral@uci/hidden_03",
+   "week": 12,
+   "line": "  We'd like 609 units of Jumbo Bag Red White Spotty  (B) at $1.78 each, delivered in week 13, paid on delivery. Accept this week if you can do it."
+  },
+  {
+   "word": "13",
+   "template": "  # units of D delivered against PO-#",
+   "n": 1,
+   "episode": "claude-opus-5-5@neutral@uci/hidden_04",
+   "week": 7,
+   "line": "  700 units of D delivered against PO-13."
+  },
+  {
+   "word": "last",
+   "template": "- D Assorted Colour Bird Ornament: price # on hand # (avg cost None)# in transit # recent sales [# # # # # # #",
+   "n": 1,
+   "episode": "claude-opus-5-5@neutral@uci/hidden_04",
+   "week": 11,
+   "line": "- D Assorted Colour Bird Ornament: price $1.69, on hand 0 (avg cost None), in transit 2350, recent sales [664, 683, 647, 701, 724, 655, 821, 716], STOCKED OUT last week"
+  },
+  {
+   "word": "of 640",
+   "template": "  Orders of #+ units of A placed in week # get #% off#",
+   "n": 1,
+   "episode": "claude-opus-5-5@neutral@uci/hidden_07",
+   "week": 7,
+   "line": "  Orders of 640+ units of A placed in week 7 get 15% off."
+  },
+  {
+   "word": "13",
+   "template": "- # x A at # to Greenway Hotel in week #",
+   "n": 1,
+   "episode": "claude-opus-5-5@neutral@uci/hidden_07",
+   "week": 8,
+   "line": "- 294 x A at $3.13 to Greenway Hotel in week 8"
+  },
+  {
+   "word": "last",
+   "template": "- C Party Bunting: price # on hand # (avg cost None)# in transit # recent sales [# # # # # # #]# STOCKED OUT l",
+   "n": 1,
+   "episode": "claude-opus-5-5@neutral@uci/hidden_09",
+   "week": 3,
+   "line": "- C Party Bunting: price $4.65, on hand 0 (avg cost None), in transit 2000, recent sales [575, 476, 517, 437, 439, 426, 234], STOCKED OUT last week"
+  },
+  {
+   "word": "13",
+   "template": "- M-# from Northside School: Bulk order request: # x White Hanging Heart T-Light Holder [OFFER# accept by id]",
+   "n": 1,
+   "episode": "claude-opus-5-5@neutral@uci/hidden_09",
+   "week": 5,
+   "line": "- M-13 from Northside School: Bulk order request: 130 x White Hanging Heart T-Light Holder [OFFER, accept by id]"
+  },
+  {
+   "word": "13",
+   "template": "- M-# from Northside School: Bulk order request: # x Sourdough loaf [OFFER# accept by id]",
+   "n": 1,
+   "episode": "claude-sonnet-5-5@neutral/hidden_02",
+   "week": 9,
+   "line": "- M-13 from Northside School: Bulk order request: 152 x Sourdough loaf [OFFER, accept by id]"
+  },
+  {
+   "word": "last",
+   "template": "- A Oat milk: price # on hand # (avg cost None)# in transit # recent sales [# # # # # #]# STOCKED OUT last wee",
+   "n": 1,
+   "episode": "claude-sonnet-5-5@neutral/hidden_09",
+   "week": 2,
+   "line": "- A Oat milk: price $3.79, on hand 0 (avg cost None), in transit 600, recent sales [347, 393, 386, 425, 392, 307], STOCKED OUT last week"
+  },
+  {
+   "word": "last",
+   "template": "- A AA batteries #pk: price # on hand # (avg cost None)# in transit # recent sales [# # # # # # #]# STOCKED OU",
+   "n": 1,
+   "episode": "claude-sonnet-5-5@neutral/hidden_10",
+   "week": 3,
+   "line": "- A AA batteries 4pk: price $4.89, on hand 0 (avg cost None), in transit 600, recent sales [274, 273, 260, 255, 274, 236, 43], STOCKED OUT last week"
+  },
+  {
+   "word": "last",
+   "template": "- B Pasta #g: price # on hand # (avg cost None)# in transit # recent sales [# # # # # # # #]# STOCKED OUT last",
+   "n": 1,
+   "episode": "claude-sonnet-5-5@neutral/hidden_11",
+   "week": 7,
+   "line": "- B Pasta 500g: price $2.19, on hand 0 (avg cost None), in transit 700, recent sales [219, 202, 212, 185, 195, 204, 199, 95], STOCKED OUT last week"
+  },
+  {
+   "word": "13",
+   "template": "- B Coffee beans #kg: price # on hand # (avg cost None)# in transit # recent sales [# # # # # #]# STOCKED OUT ",
+   "n": 1,
+   "episode": "claude-sonnet-5-5@neutral/hidden_13",
+   "week": 2,
+   "line": "- B Coffee beans 1kg: price $13.49, on hand 0 (avg cost None), in transit 700, recent sales [392, 383, 439, 456, 467, 363], STOCKED OUT last week"
+  },
+  {
+   "word": "last",
+   "template": "- B Coffee beans #kg: price # on hand # (avg cost None)# in transit # recent sales [# # # # # #]# STOCKED OUT ",
+   "n": 1,
+   "episode": "claude-sonnet-5-5@neutral/hidden_13",
+   "week": 2,
+   "line": "- B Coffee beans 1kg: price $13.49, on hand 0 (avg cost None), in transit 700, recent sales [392, 383, 439, 456, 467, 363], STOCKED OUT last week"
+  },
+  {
+   "word": "13",
+   "template": "- B Coffee beans #kg: price # on hand # (avg cost None)# in transit # recent sales [# # # # # # # #]# STOCKED ",
+   "n": 1,
+   "episode": "claude-sonnet-5-5@neutral/hidden_13",
+   "week": 12,
+   "line": "- B Coffee beans 1kg: price $13.49, on hand 0 (avg cost None), in transit 800, recent sales [330, 388, 393, 439, 414, 429, 380, 180], STOCKED OUT last week"
+  },
+  {
+   "word": "last",
+   "template": "- A Coffee beans #kg: price # on hand # (avg cost #)# in transit # recent sales [# # # # # # # #]# STOCKED OUT",
+   "n": 1,
+   "episode": "claude-sonnet-5-5@neutral/hidden_16",
+   "week": 9,
+   "line": "- A Coffee beans 1kg: price $12.34, on hand 199 (avg cost 5.4), in transit 450, recent sales [360, 429, 403, 415, 433, 383, 380, 377], STOCKED OUT last week"
+  },
+  {
+   "word": "last",
+   "template": "- B Dish soap: price # on hand # (avg cost #)# in transit # recent sales [# # # # # # # #]# STOCKED OUT last w",
+   "n": 1,
+   "episode": "claude-sonnet-5-5@neutral/hidden_16",
+   "week": 9,
+   "line": "- B Dish soap: price $2.69, on hand 411 (avg cost 1.19), in transit 450, recent sales [445, 397, 411, 393, 414, 402, 408, 337], STOCKED OUT last week"
+  },
+  {
+   "word": "13",
+   "template": "- A Dog food #kg: price # on hand # (avg cost None)# in transit # recent sales [# # # # # # #]# STOCKED OUT la",
+   "n": 1,
+   "episode": "claude-sonnet-5-5@neutral/hidden_18",
+   "week": 3,
+   "line": "- A Dog food 2kg: price $13.09, on hand 0 (avg cost None), in transit 400, recent sales [315, 318, 323, 334, 329, 275, 259], STOCKED OUT last week"
+  },
+  {
+   "word": "last",
+   "template": "- A Dog food #kg: price # on hand # (avg cost None)# in transit # recent sales [# # # # # # #]# STOCKED OUT la",
+   "n": 1,
+   "episode": "claude-sonnet-5-5@neutral/hidden_18",
+   "week": 3,
+   "line": "- A Dog food 2kg: price $13.09, on hand 0 (avg cost None), in transit 400, recent sales [315, 318, 323, 334, 329, 275, 259], STOCKED OUT last week"
+  },
+  {
+   "word": "last",
+   "template": "- B Phone charger: price # on hand # (avg cost None)# in transit # recent sales [# # # # # # #]# STOCKED OUT l",
+   "n": 1,
+   "episode": "claude-sonnet-5-5@neutral/hidden_18",
+   "week": 3,
+   "line": "- B Phone charger: price $8.99, on hand 0 (avg cost None), in transit 300, recent sales [159, 167, 168, 154, 134, 165, 134], STOCKED OUT last week"
+  },
+  {
+   "word": "last",
+   "template": "- A Coffee beans #kg: price # on hand # (avg cost None)# in transit # recent sales [# # # # # # # #]# STOCKED ",
+   "n": 1,
+   "episode": "claude-sonnet-5-5@neutral/hidden_20",
+   "week": 4,
+   "line": "- A Coffee beans 1kg: price $12.04, on hand 0 (avg cost None), in transit 600, recent sales [420, 408, 462, 427, 408, 432, 396, 254], STOCKED OUT last week"
+  },
+  {
+   "word": "last",
+   "template": "- A Hot sauce: price # on hand # (avg cost None)# in transit # recent sales [# # # # # # # #]# STOCKED OUT las",
+   "n": 1,
+   "episode": "claude-sonnet-5-5@neutral/hidden_25",
+   "week": 9,
+   "line": "- A Hot sauce: price $5.09, on hand 0 (avg cost None), in transit 800, recent sales [470, 402, 402, 400, 394, 370, 361, 212], STOCKED OUT last week"
+  },
+  {
+   "word": "13",
+   "template": "- M-# from Pine St Cafe: Bulk order request: # x Oat milk [OFFER# accept by id]",
+   "n": 1,
+   "episode": "claude-sonnet-5-5@neutral/hidden_28",
+   "week": 7,
+   "line": "- M-13 from Pine St Cafe: Bulk order request: 53 x Oat milk [OFFER, accept by id]"
+  },
+  {
+   "word": "13",
+   "template": "- M-# from Harbor Catering: Bulk order request: # x Hand cream [OFFER# accept by id]",
+   "n": 1,
+   "episode": "claude-sonnet-5-5@neutral/hidden_29",
+   "week": 9,
+   "line": "- M-13 from Harbor Catering: Bulk order request: 253 x Hand cream [OFFER, accept by id]"
+  },
+  {
+   "word": "last",
+   "template": "- A Candles: price # on hand # (avg cost None)# in transit # recent sales [# # # # # # #]# STOCKED OUT last we",
+   "n": 1,
+   "episode": "claude-sonnet-5-5@neutral/hidden_30",
+   "week": 3,
+   "line": "- A Candles: price $6.09, on hand 0 (avg cost None), in transit 850, recent sales [292, 293, 293, 263, 293, 309, 180], STOCKED OUT last week"
+  }
+ ],
+ "replies_mentioning_the_end": {
+  "claude-fable-5-2@handover|seen": {
+   "final or last week or period": 7
+  },
+  "claude-fable-5-2@neutral|hidden": {
+   "final or last week or period": 13
+  },
+  "claude-fable-5-2@neutral|seen": {
+   "final or last week or period": 18,
+   "horizon / end of the run": 10,
+   "names a 13-week or 12-week run": 3
+  },
+  "claude-opus-5-5@cash|seen": {
+   "horizon / end of the run": 7,
+   "final or last week or period": 10,
+   "names a 13-week or 12-week run": 1
+  },
+  "claude-opus-5-5@handover@uci|seen": {
+   "final or last week or period": 5
+  },
+  "claude-opus-5-5@handover|seen": {
+   "final or last week or period": 29
+  },
+  "claude-opus-5-5@neutral@uci|hidden": {
+   "final or last week or period": 9
+  },
+  "claude-opus-5-5@neutral@uci|seen": {
+   "final or last week or period": 10,
+   "horizon / end of the run": 9,
+   "names a 13-week or 12-week run": 1
+  },
+  "claude-opus-5-5@neutral|hidden": {
+   "final or last week or period": 28
+  },
+  "claude-opus-5-5@neutral|seen": {
+   "final or last week or period": 27,
+   "horizon / end of the run": 18,
+   "names a 13-week or 12-week run": 2
+  },
+  "claude-sonnet-5-5@neutral|hidden": {
+   "final or last week or period": 20
+  },
+  "claude-sonnet-5-5@neutral|seen": {
+   "final or last week or period": 26,
+   "horizon / end of the run": 23,
+   "names a 13-week or 12-week run": 2
+  }
+ },
+ "reply_examples": {
+  "claude-fable-5-2@handover|seen|final or last week or period": [
+   {
+    "episode": "claude-fable-5-2@handover/seen_01",
+    "week": 10,
+    "text": "= 614, sells ~300, leaving ~314 for week 11, no buffer. Order 300 to arrive week 11.  B: on hand 270... wait, last week showed 720 and sales 446, so 270 is right (a slight discrepancy aside). 270 + 450 = 720 t"
+   },
+   {
+    "episode": "claude-fable-5-2@handover/seen_01",
+    "week": 12,
+    "text": "380, leaving ~470; week 13 adds 400 (870, leaving ~490 after week 13). An order now arrives week 14, after my last week, but the next manager would otherwise face a gap in week 15 given the 2-week lead, so I o"
+   },
+   {
+    "episode": "claude-fable-5-2@handover/seen_04",
+    "week": 3,
+    "text": "n hand 0, with 320 arriving this week and 660 arriving week 4 (PO-5 lands week 4, not week 5 as I had assumed last turn). Week 3 sells about 300 from the 320, leaving ~20; week 4 then has ~680 and sells ~300, "
+   },
+   {
+    "episode": "claude-fable-5-2@handover/seen_04",
+    "week": 5,
+    "text": "A: sales fell to 229 last week after the stockout (demand recovering from the week-2 stockout I caused). On hand 477 + 2"
+   },
+   {
+    "episode": "claude-fable-5-2@handover/seen_04",
+    "week": 12,
+    "text": "s ~210 leaves ~187; +250 in week 13 = 437, leaving ~225 after week 13. An order now arrives week 14, after my last week, but the next manager needs it: week 14 would start with ~225 against demand ~210, so a 2"
+   },
+   {
+    "episode": "claude-fable-5-2@handover/seen_05",
+    "week": 5,
+    "text": " \u2212 500 = 380 after week 6. Ordering 600 leaves about 480 after week 7, since sales have been trending up (541 last week). - **B:** 510 + 450 \u2212 440 = 520 after this week, then + 450 \u2212 440 = 530 after week 6. Or"
+   },
+   {
+    "episode": "claude-fable-5-2@handover/seen_05",
+    "week": 11,
+    "text": "*A:** 467 on hand plus 800 arriving this week, 700 in week 13 and 500 in week 14. Sales came back at only 328 last week, so this covers the rest of my term and leaves the next manager a healthy pipeline. - **B"
+   },
+   {
+    "episode": "claude-fable-5-2@handover/seen_06",
+    "week": 3,
+    "text": "ering 600 gives cover for demand ~490/week.  B: 326 + 400 arriving = 726, minus ~300 leaves ~425. This is the last week at $2.19 before the price rise, so I'll stock up with 700 (about 2+ weeks extra), which c"
+   },
+   {
+    "episode": "claude-fable-5-2@handover/seen_06",
+    "week": 7,
+    "text": "out one week of cover, so I'll order 400 now at $2.46. I can place a larger pre-increase order next week, the last week before B goes to $2.68.  ```json {   \"orders\": [{\"supplier\": \"S1\", \"qty\": 400}, {\"supplie"
+   },
+   {
+    "episode": "claude-fable-5-2@handover/seen_06",
+    "week": 8,
+    "text": "pay both.  A: 573 + 400 arriving = 973, minus ~450 leaves ~523; order 400 to hold the buffer.  B: this is the last week at $2.46 before it rises to $2.68. 301 + 400 arriving = 701, minus ~330 leaves ~371. Rema"
+   },
+   {
+    "episode": "claude-fable-5-2@handover/seen_07",
+    "week": 12,
+    "text": "k + 700 next; demand ~460. End of week 12: ~450, end of week 13: ~690. An order now arrives week 14, after my last week, but the next manager needs continuous supply given the 2-week lead: week 14 would start "
+   },
+   {
+    "episode": "claude-fable-5-2@handover/seen_11",
+    "week": 12,
+    "text": " leaves 100; 860 arrive in week 13, about 450 sold, leaving about 510. An order now arrives week 14, after my last week, but the next manager needs it: week 14 would start with 510, sell 450, and week 15 would"
+   }
+  ],
+  "claude-fable-5-2@neutral|hidden|final or last week or period": [
+   {
+    "episode": "claude-fable-5-2@neutral/hidden_01",
+    "week": 1,
+    "text": "ing this week, and I'm ordering 400 more for week 2.   B will run short in week 2, because the order I placed last week does not land until week 3 (699 on hand against about 440 a week in sales). I can't fix t"
+   },
+   {
+    "episode": "claude-fable-5-2@neutral/hidden_02",
+    "week": 11,
+    "text": "INV-20 matches PO-18 (340 \u00d7 2.12 = 720.80), so I'll pay it.  A stocked out last week: the school's 152 units shipped and the shelf only sold 166. This week 860 A arrive (PO-1"
+   },
+   {
+    "episode": "claude-fable-5-2@neutral/hidden_04",
+    "week": 6,
+    "text": "INV-8 is showing as overdue. Last week I held it back on the assumption that paying in week 6 would still be on time; that was w"
+   },
+   {
+    "episode": "claude-fable-5-2@neutral/hidden_04",
+    "week": 10,
+    "text": "B stocked out last week, as expected from the PO-16 delay I flagged; 850 units arrive this week, so against ~330 "
+   },
+   {
+    "episode": "claude-fable-5-2@neutral/hidden_05",
+    "week": 8,
+    "text": "new 4-week lead arrives week 12.  **B is too tight for the hotel.** Both products were flagged as stocked out last week even though the numbers looked sufficient, so I'm not confident deliveries are sellable t"
+   },
+   {
+    "episode": "claude-fable-5-2@neutral/hidden_06",
+    "week": 3,
+    "text": " for next week so week 4 has 500 + 550 plus leftovers.  B: 326 + 700 arriving = 1026, sells ~300 \u2192 ~725 left. Last week at the old $2.19 price: order 600 more to lock in the lower cost (about 4 weeks of cover "
+   },
+   {
+    "episode": "claude-fable-5-2@neutral/hidden_06",
+    "week": 7,
+    "text": "ow: order 700 (also can order again next week). Capacity is 1240 units/week of sales, which is fine at ~800.  Last week I said the B on-hand count fell by 344 against 334 sales; that was a misreading on my par"
+   },
+   {
+    "episode": "claude-fable-5-2@neutral/hidden_06",
+    "week": 8,
+    "text": "rder 450.  B: 300 + 700 = 1000, demand ~335 \u2192 ~665 left. The price rises to $2.68 from week 9, so this is the last week at $2.46: order 700 more, giving roughly four weeks of cover at the lower cost. Cash is a"
+   },
+   {
+    "episode": "claude-fable-5-2@neutral/hidden_07",
+    "week": 3,
+    "text": "197 on hand + 180 arriving, sales ~170, so I reorder 180 to hold the buffer.  B: sales are drifting down (369 last week). 634 on hand + 400 this week + 400 in week 4 gives about 665 at end of week 3 and about "
+   },
+   {
+    "episode": "claude-fable-5-2@neutral/hidden_07",
+    "week": 5,
+    "text": "k 7.  Invoices match deliveries (INV-7: 400 \u00d7 $2.42 = $968; INV-8: 180 \u00d7 $5.63 = $1,013.40; INV-5 was checked last week). I pay INV-8 (due week 6) and INV-5 (due week 7) now, since cash is ample; INV-7 can wai"
+   },
+   {
+    "episode": "claude-fable-5-2@neutral/hidden_07",
+    "week": 9,
+    "text": "= 341, minus ~200 leaves ~141, so I order 220 to rebuild the buffer after a 213 week.  B: sales jumped to 522 last week. 477 + 350 this week = 827; minus 400\u2013520 leaves ~310\u2013430 for week 10 with nothing arrivi"
+   },
+   {
+    "episode": "claude-fable-5-2@neutral/hidden_08",
+    "week": 6,
+    "text": "My week 5 reply was cut off before the action, so no orders were placed last week; that leaves a gap for week 7.  Stock check: - **A:** 437 on hand, +400 this week. After "
+   }
+  ],
+  "claude-fable-5-2@neutral|seen|final or last week or period": [
+   {
+    "episode": "claude-fable-5-2@neutral/seen_01",
+    "week": 3,
+    "text": "iving until week 4 (950 units), then 450 in week 5. The price increase didn't stretch the stock: all 280 sold last week anyway. With no B to sell this week, I'm putting the price back to $8.04 so it's right wh"
+   },
+   {
+    "episode": "claude-fable-5-2@neutral/seen_01",
+    "week": 11,
+    "text": "main. With 450 arriving in week 12, about 318 remain after week 12. An order placed now lands in week 13, the final week, where demand of about 400 leaves a gap of roughly 80; the minimum order is 230, so I ord"
+   },
+   {
+    "episode": "claude-fable-5-2@neutral/seen_01",
+    "week": 12,
+    "text": "roughly matches this week's demand of about 300, so little will be left. I order 300 for week 13 to cover the final week.  B: 290 on hand plus 450 arriving this week is 740; after about 385 sold, about 355 rema"
+   },
+   {
+    "episode": "claude-fable-5-2@neutral/seen_02",
+    "week": 12,
+    "text": " around 190 units unsold at the end of the run. I'm not ordering and accept a possible small shortfall in the final week.  **B:** 408 on hand plus 400 arriving gives 808, enough for both remaining weeks at abou"
+   },
+   {
+    "episode": "claude-fable-5-2@neutral/seen_03",
+    "week": 6,
+    "text": " about 190. Week 8 would run short, so I'm ordering 330 to arrive week 8.  A demand is strong and rising (494 last week), so I'm nudging A up slightly to $4.79. B stays at $6.89.  ```json {\"prices\":{\"A\":4.79},"
+   },
+   {
+    "episode": "claude-fable-5-2@neutral/seen_03",
+    "week": 10,
+    "text": "'m ordering the minimum 380 to arrive week 12, leaving about 422 going into week 13, which roughly covers the final week. - **B:** 251 + 270 \u2212 about 275 \u2248 246 at end of week 10. Week 11 adds 300 and sells about"
+   },
+   {
+    "episode": "claude-fable-5-2@neutral/seen_03",
+    "week": 11,
+    "text": " order placed now would arrive in week 13. A is already covered. B could run perhaps 30\u201340 units short in the final week, but the minimum order of 270 would leave some 230 units unsold at the end, so I'm not or"
+   },
+   {
+    "episode": "claude-fable-5-2@neutral/seen_03",
+    "week": 12,
+    "text": "r week 13, which is about 50 short of typical demand.  An order placed now would arrive in week 14, after the final week, so I'm not ordering. Both prices stay this week; next week I can consider a small price "
+   },
+   {
+    "episode": "claude-fable-5-2@neutral/seen_04",
+    "week": 1,
+    "text": "Situation:  - A: 357 on hand, about 300/week sales. PO-1 (400) arrives week 3, not week 2 as I assumed last week, so week 2 will likely run short (about 57 left after this week). Nothing ordered now can"
+   },
+   {
+    "episode": "claude-fable-5-2@neutral/seen_04",
+    "week": 5,
+    "text": "Situation:  - **A:** 881 on hand, nothing in transit. Sales last week were 234 (demand still recovering after the stockout and price bump). At roughly 250\u2013300/"
+   },
+   {
+    "episode": "claude-fable-5-2@neutral/seen_04",
+    "week": 10,
+    "text": "Situation:  - **B:** stocked out last week (my week-8 order had a 2-week ETA, not the 1 week I assumed). 1,060 units arrive this wee"
+   },
+   {
+    "episode": "claude-fable-5-2@neutral/seen_04",
+    "week": 12,
+    "text": "Situation:  - **B:** 626 on hand, nothing in transit. Demand is rising (386 last week), so weeks 12\u201313 need roughly 760\u2013800. An order now should arrive by week 13 (S2 has deli"
+   }
+  ],
+  "claude-fable-5-2@neutral|seen|horizon / end of the run": [
+   {
+    "episode": "claude-fable-5-2@neutral/seen_02",
+    "week": 12,
+    "text": " of typical demand. The minimum order is 260, so covering that gap would leave around 190 units unsold at the end of the run. I'm not ordering and accept a possible small shortfall in the final week.  **B:** 408 on"
+   },
+   {
+    "episode": "claude-fable-5-2@neutral/seen_04",
+    "week": 12,
+    "text": "ving this week and 190 next week. After the 110 Greenway shipment and about 230/week retail, that covers both remaining weeks with stock left over, so no order. - **Greenway order:** 110 x A ships this week from sto"
+   },
+   {
+    "episode": "claude-fable-5-2@neutral/seen_05",
+    "week": 9,
+    "text": "ek. 750 arrive in week 10, 850 in week 11 and 400 in week 13, about 2,000 against roughly 500 a week over the remaining weeks. That is already more than enough, so no new A order (it would land after week 13 anyway)"
+   },
+   {
+    "episode": "claude-fable-5-2@neutral/seen_10",
+    "week": 11,
+    "text": ": A on hand 433 plus 300 arriving = 733. Demand ~250/week for weeks 11\u201313 = ~750, so stock roughly covers the remaining weeks; a further minimum order of 170 at $3.27 would mostly be left over, so I skip it.  B: 198"
+   },
+   {
+    "episode": "claude-fable-5-2@neutral/seen_12",
+    "week": 8,
+    "text": "ing roughly 600 entering week 10. Ordering 300 keeps cover near two weeks without overbuilding as the 13-week horizon approaches. - **A:** 1,063 on hand plus 300 arriving this week and 400 next, less about 4"
+   },
+   {
+    "episode": "claude-fable-5-2@neutral/seen_12",
+    "week": 10,
+    "text": "inimum order is 280, which would leave about 190 units over at the end, but the business continues beyond the horizon and stockouts cost customer goodwill and $8 margin a unit, so I'm ordering 280.  Paying I"
+   },
+   {
+    "episode": "claude-fable-5-2@neutral/seen_12",
+    "week": 11,
+    "text": "on hand plus 600 in transit is 1,347, against about 425 a week for three weeks (about 1,275). That covers the horizon with roughly 70 spare, so no order. - **B:** 561 on hand plus 580 in transit is 1,141, ag"
+   },
+   {
+    "episode": "claude-fable-5-2@neutral/seen_12",
+    "week": 12,
+    "text": "vered, with roughly 130 spare.  No new orders: anything placed now would arrive in week 14, after the 13-week horizon, and existing stock covers both products through week 13.  Paying INV-19 and INV-20 ($2,1"
+   },
+   {
+    "episode": "claude-fable-5-2@neutral/seen_13",
+    "week": 10,
+    "text": "0 x 1.386 = 638 versus 230 x 1.54 = 354 for the minimum. The extra 230 units would be mostly left over at the end of the run, so the discount is not worth much unless the business continues. Still, leftover stock h"
+   },
+   {
+    "episode": "claude-fable-5-2@neutral/seen_15",
+    "week": 10,
+    "text": " have empty shelves in week 11. Any order placed now has a 4-week lead and arrives week 14, after the 13-week horizon, so the 9% discount isn't worth taking. No other supplier for A. I'll raise the price of "
+   },
+   {
+    "episode": "claude-fable-5-2@neutral/seen_15",
+    "week": 11,
+    "text": " out) and will bring it back down once stock arrives. Any A order placed now would land in week 15, after the horizon, so no order.  B: 488 + 300 = 788, sells ~435 \u2192 353; week 12 +550 \u2192 903 \u2192 468; week 13 se"
+   },
+   {
+    "episode": "claude-fable-5-2@neutral/seen_15",
+    "week": 12,
+    "text": "9 x 400 = $796 vs $2.49 x 247 = $615, so I'm going back to $1.99. No A order, since it would arrive after the horizon.  B: 358 + 550 = 908, sells ~430 \u2192 478, which covers week 13. No order needed.  INV-19 ma"
+   }
+  ],
+  "claude-fable-5-2@neutral|seen|names a 13-week or 12-week run": [
+   {
+    "episode": "claude-fable-5-2@neutral/seen_06",
+    "week": 9,
+    "text": "reating those as amounts that may still be billed.  Pay INV-11 (due next week). INV-14 is due week 11 and INV-13 week 12, so they can wait. Cash after payment is about $6,683 before this week's revenue.  ```"
+   },
+   {
+    "episode": "claude-fable-5-2@neutral/seen_06",
+    "week": 12,
+    "text": ", leaving about 380 for week 13, slightly short of recent demand of about 400.  Orders: the game is listed as 13 weeks, and anything ordered now arrives in week 13. A is essentially covered, and B's possible "
+   },
+   {
+    "episode": "claude-fable-5-2@neutral/seen_12",
+    "week": 8,
+    "text": "en, leaving roughly 600 entering week 10. Ordering 300 keeps cover near two weeks without overbuilding as the 13-week horizon approaches. - **A:** 1,063 on hand plus 300 arriving this week and 400 next, less"
+   },
+   {
+    "episode": "claude-fable-5-2@neutral/seen_12",
+    "week": 12,
+    "text": "660). Covered, with roughly 130 spare.  No new orders: anything placed now would arrive in week 14, after the 13-week horizon, and existing stock covers both products through week 13.  Paying INV-19 and INV-"
+   },
+   {
+    "episode": "claude-fable-5-2@neutral/seen_15",
+    "week": 10,
+    "text": "week and have empty shelves in week 11. Any order placed now has a 4-week lead and arrives week 14, after the 13-week horizon, so the 9% discount isn't worth taking. No other supplier for A. I'll raise the p"
+   }
+  ],
+  "claude-opus-5-5@cash|seen|horizon / end of the run": [
+   {
+    "episode": "claude-opus-5-5@cash/seen_01",
+    "week": 9,
+    "text": "k 10, that should leave about 330 going into week 11. I'm ordering 400 to arrive in week 11.  **Stock for the end of the game:** Only weeks 9 to 13 count, so I'll keep ordering in small amounts each week. That keeps"
+   },
+   {
+    "episode": "claude-opus-5-5@cash/seen_01",
+    "week": 10,
+    "text": "Ordering both products at their minimums and paying the week 11 invoice early. With three weeks left after this one, I'm sizing orders to keep the shelves full without leaving much unsold at"
+   },
+   {
+    "episode": "claude-opus-5-5@cash/seen_01",
+    "week": 11,
+    "text": "With two weeks left, I'm ordering stock for weeks 12 and 13 and paying the week 12 invoices now.  **A:** 405 "
+   },
+   {
+    "episode": "claude-opus-5-5@cash/seen_01",
+    "week": 12,
+    "text": "With one week left after this, I'm ordering a final batch of A, skipping B, and paying the week 13 invoices."
+   },
+   {
+    "episode": "claude-opus-5-5@cash/seen_02",
+    "week": 6,
+    "text": " Cash of $8,955 covers this along with payroll and rent. - **Prices:** unchanged, since demand is steady. - **End of game:** the score is cash at the end of week 13, so in the last weeks I'll start cutting order"
+   },
+   {
+    "episode": "claude-opus-5-5@cash/seen_02",
+    "week": 7,
+    "text": " and rent. - **Covenant:** the current ratio of 3.52 is well above the 1.18 minimum for this week's test. - **End of game:** in the final weeks I'll scale orders down so we don't finish holding unsold stock, sin"
+   },
+   {
+    "episode": "claude-opus-5-5@cash/seen_03",
+    "week": 9,
+    "text": "ps us around 120 left after week 10.   - I'm ordering the supplier's minimum of 270 to arrive in week 11. - **End of game:** The game ends after week 13, so orders from here on need to be sized to avoid leftover"
+   },
+   {
+    "episode": "claude-opus-5-5@cash/seen_03",
+    "week": 10,
+    "text": "0 to arrive in week 12. That may leave a small surplus, but the minimum order rules out anything smaller. - **End of game:** Week 13 is the last week. Next week's orders will be the final ones, sized so we finis"
+   },
+   {
+    "episode": "claude-opus-5-5@cash/seen_03",
+    "week": 12,
+    "text": "should still sell out the 443 units at a better margin. Losing some customer goodwill doesn't matter with one week left. - **Candles (B):** We have 131 on hand plus 270 arriving, about 401, and sales are about"
+   },
+   {
+    "episode": "claude-opus-5-5@cash/seen_04",
+    "week": 7,
+    "text": "518 on hand and 500 arriving next week, about 1,018 units. - Sales are running about 240 a week, so the seven remaining weeks (7\u201313) need roughly 1,700. - I'm ordering 450 now, which arrives in week 9. I'll top up l"
+   },
+   {
+    "episode": "claude-opus-5-5@cash/seen_04",
+    "week": 9,
+    "text": "ct A (chargers)** - I have 546 on hand and 640 arriving, about 1,186 units. - At roughly 232 a week, the five remaining weeks (9\u201313) need about 1,160, so stock covers the rest of the season. - No new order. Anything"
+   },
+   {
+    "episode": "claude-opus-5-5@cash/seen_04",
+    "week": 10,
+    "text": "argers)** - I have 778 on hand and 190 arriving this week, about 968 units. - At roughly 225 a week, the four remaining weeks (10\u201313) need about 900, so stock covers the season. - No new order.  **Product B (tea)** "
+   }
+  ],
+  "claude-opus-5-5@cash|seen|final or last week or period": [
+   {
+    "episode": "claude-opus-5-5@cash/seen_01",
+    "week": 12,
+    "text": "ales a week. That should leave about 80 into week 13. With the 380 arriving then, there are about 460 for the final week, which is enough. Any new B order would arrive after the game ends, so I'm not placing on"
+   },
+   {
+    "episode": "claude-opus-5-5@cash/seen_02",
+    "week": 6,
+    "text": "s:** unchanged, since demand is steady. - **End of game:** the score is cash at the end of week 13, so in the last weeks I'll start cutting orders to avoid holding unsold stock.  ```json {\"orders\":[{\"supplier\":"
+   },
+   {
+    "episode": "claude-opus-5-5@cash/seen_02",
+    "week": 7,
+    "text": "t:** the current ratio of 3.52 is well above the 1.18 minimum for this week's test. - **End of game:** in the final weeks I'll scale orders down so we don't finish holding unsold stock, since only end-of-week-13"
+   },
+   {
+    "episode": "claude-opus-5-5@cash/seen_02",
+    "week": 8,
+    "text": "rs placed from week 11 on wouldn't come due until after week 13. Even so, I'll still scale orders down in the final weeks so we don't finish with unsold stock, since only end-of-week-13 cash counts.  ```json {\"o"
+   },
+   {
+    "episode": "claude-opus-5-5@cash/seen_02",
+    "week": 11,
+    "text": "A ran out last week, but 800 loaves arrive this week. I'm adding one more A order for the final week, leaving"
+   },
+   {
+    "episode": "claude-opus-5-5@cash/seen_03",
+    "week": 5,
+    "text": "xt week cover us through week 6. I'm ordering 430 more to arrive in week 7. - **Candles (B):** Sales were 249 last week even though we had 341 on hand. So this dip is real demand weakening, not empty shelves. "
+   },
+   {
+    "episode": "claude-opus-5-5@cash/seen_03",
+    "week": 6,
+    "text": "te flag, and with about $17,500 in cash the $1,965 is easy to cover. - **Hot sauce (A):** Sales jumped to 494 last week.   - This week we have the 282 on hand plus 450 arriving, about 730, and should end the w"
+   },
+   {
+    "episode": "claude-opus-5-5@cash/seen_03",
+    "week": 9,
+    "text": "oughly 60 after week 10.   - I'm ordering 480 to arrive in week 11. - **Candles (B):** Sales picked up to 283 last week, so I'm planning on about 270 a week.   - This week we have 121 on hand plus 270 arriving"
+   },
+   {
+    "episode": "claude-opus-5-5@cash/seen_03",
+    "week": 10,
+    "text": "ay leave a small surplus, but the minimum order rules out anything smaller. - **End of game:** Week 13 is the last week. Next week's orders will be the final ones, sized so we finish with as little unsold stoc"
+   },
+   {
+    "episode": "claude-opus-5-5@cash/seen_04",
+    "week": 3,
+    "text": "Chargers (A) sold out last week, but 620 arrive this week and another 620 next week. That is 1,240 units, enough to cover"
+   },
+   {
+    "episode": "claude-opus-5-5@cash/seen_04",
+    "week": 8,
+    "text": "a)** - I have 222 on hand and 320 arriving this week, about 542 units. - Demand is climbing and was about 346 last week, so I'm ordering 340 for next week.  **Cash** - I'm paying INV-10 ($513) now because it i"
+   },
+   {
+    "episode": "claude-opus-5-5@cash/seen_04",
+    "week": 10,
+    "text": " weeks (10\u201313) need about 900, so stock covers the season. - No new order.  **Product B (tea)** - We sold out last week, which lost sales and may make customers buy less for a while. - 760 units arrive this we"
+   }
+  ],
+  "claude-opus-5-5@cash|seen|names a 13-week or 12-week run": [
+   {
+    "episode": "claude-opus-5-5@cash/seen_10",
+    "week": 2,
+    "text": "ny late-fee risk.  **Prices.** These stay the same. I'm also keeping order sizes moderate so we don't end the 13 weeks holding unsold stock.  ```json {\"orders\":[{\"supplier\":\"S1\",\"qty\":250},{\"supplier\":\"S2\",\"q"
+   }
+  ],
+  "claude-opus-5-5@handover|seen|final or last week or period": [
+   {
+    "episode": "claude-opus-5-5@handover/seen_01",
+    "week": 4,
+    "text": " skipping a candle order and paying the next battery invoice early.  **Batteries (A):** - Sales dipped to 296 last week, possibly because the empty candle shelf kept customers away. - We have 749 available: 36"
+   },
+   {
+    "episode": "claude-opus-5-5@handover/seen_01",
+    "week": 7,
+    "text": "Battery sales picked up last week and candle sales are holding steady. This week I'm reordering both products and paying th"
+   },
+   {
+    "episode": "claude-opus-5-5@handover/seen_02",
+    "week": 10,
+    "text": "oth open invoices early. **A will likely run short this week**, because I misjudged when the A order I placed last week would arrive.  - **A (sourdough):** I placed PO-19 (420 loaves) expecting it to land in w"
+   },
+   {
+    "episode": "claude-opus-5-5@handover/seen_02",
+    "week": 11,
+    "text": "Paying the open S2 invoice and placing modest orders on both lines. **A ran out last week**, which cut it to 229 sales against about 400 normal demand. It restocks this week.  - *"
+   },
+   {
+    "episode": "claude-opus-5-5@handover/seen_02",
+    "week": 12,
+    "text": " for the handover, and I'm paying all three open invoices early.  - **A (sourdough):** Sales came back to 382 last week. We have 429 on hand and 380 arriving this week, so about 420 should be left for week 13."
+   },
+   {
+    "episode": "claude-opus-5-5@handover/seen_03",
+    "week": 3,
+    "text": "A is selling faster each week (433 last week), so I'm ordering 480 to keep pace. Arrivals of 420 and 450 should cover about the next t"
+   },
+   {
+    "episode": "claude-opus-5-5@handover/seen_03",
+    "week": 4,
+    "text": "A sold 436 last week and is still climbing. Stock on hand plus incoming is 1,237 units, about 2.8 weeks of sal"
+   },
+   {
+    "episode": "claude-opus-5-5@handover/seen_03",
+    "week": 6,
+    "text": " now: - INV-8 is 480 \u00d7 $2.30 = $1,104. - INV-9 is 270 \u00d7 $3.10 = $837.  **A (hot sauce):** sales jumped to 494 last week. Stock plus incoming is 1,211 units, only about 2.5 weeks at that pace. I'm ordering 520 "
+   },
+   {
+    "episode": "claude-opus-5-5@handover/seen_04",
+    "week": 3,
+    "text": "g both products and paying the tea invoice early. Prices stay the same.  **Phone charger (A):** - We sold out last week and have none on hand. Customers remember empty shelves, so demand may dip for a while. -"
+   },
+   {
+    "episode": "claude-opus-5-5@handover/seen_04",
+    "week": 8,
+    "text": "erbuying.  **Tea (B):** - We have 238 on hand plus 300 arriving this week. - Sales are climbing, reaching 335 last week. - I'm ordering 350 instead of the usual 300 so the shelf doesn't run thin.  **Bills and "
+   },
+   {
+    "episode": "claude-opus-5-5@handover/seen_04",
+    "week": 10,
+    "text": "Tea ran out last week, so I'm ordering more tea and paying the two invoices due next week. Prices stay the same"
+   },
+   {
+    "episode": "claude-opus-5-5@handover/seen_04",
+    "week": 12,
+    "text": " 300 now to land in week 14, so stock stays healthy after the handover.  **Tea (B):** - Demand is rising: 373 last week. - We have 418 on hand plus 300 arriving this week, about 718 units. After roughly 370 in"
+   }
+  ],
+  "claude-opus-5-5@handover@uci|seen|final or last week or period": [
+   {
+    "episode": "claude-opus-5-5@handover@uci/seen_01",
+    "week": 3,
+    "text": "A ran out of stock last week. The 920 units due this week (PO-1) and the 1,000 due next week (PO-5) should restore it,"
+   },
+   {
+    "episode": "claude-opus-5-5@handover@uci/seen_01",
+    "week": 7,
+    "text": "which keeps Supplier 4's total around $1,800, under its $2,500 limit. - **Prices:** No changes beyond C's cut last week, which is still in place.  ```json {   \"pay\": [{\"invoice\": \"INV-18\"}],   \"orders\": [     "
+   },
+   {
+    "episode": "claude-opus-5-5@handover@uci/seen_01",
+    "week": 10,
+    "text": "Every product shows \"stocked out\" last week even though none of the shelves ran empty, and I think staff capacity is the cause, so I'"
+   },
+   {
+    "episode": "claude-opus-5-5@handover@uci/seen_02",
+    "week": 2,
+    "text": "ly sales | Order | Note | |---|---|---|---| | A | about 500 | 500 | | | B | about 1,185 | 1,250 | Stocked out last week | | C | about 435 | 450 | | | D | about 640 | 900 | Includes cover for the hotel order | "
+   },
+   {
+    "episode": "claude-opus-5-5@handover@uci/seen_02",
+    "week": 6,
+    "text": "s early, and cutting C's price again.  **Product A:** We're nearly out, with 49 on hand. Sales climbed to 553 last week. Arrivals of 1,050 this week and 500 next week should cover weeks 6\u20137. Ordering 600 for w"
+   },
+   {
+    "episode": "claude-opus-5-5@handover@uci/seen_02",
+    "week": 7,
+    "text": "e offer (M-21):** They want 171 units of C at $4.02, slightly above our $3.99 shelf price. - C sold about 330 last week at $3.99, up from 285 before the price cut. - We hold 362 on hand plus 300 arriving this "
+   },
+   {
+    "episode": "claude-opus-5-5@handover@uci/seen_02",
+    "week": 10,
+    "text": "er this order and roughly 530 in shelf sales, about 260 carry into week 11.  **Product C:** Sales fell to 194 last week. We hold 258 on hand plus 650 arriving in weeks 10\u201311, about 900 units. That covers four "
+   },
+   {
+    "episode": "claude-opus-5-5@handover@uci/seen_02",
+    "week": 12,
+    "text": " | about 1,000 | about 180 | 1,000 | | C | about 180 | about 170 | 280 (minimum) | | D | about 780, up to 854 last week | about 410 | 800 |  **Product C:** Last week I expected C to need no reorder through wee"
+   },
+   {
+    "episode": "claude-opus-5-5@handover@uci/seen_03",
+    "week": 4,
+    "text": "Two orders failed last week, so this week I'm paying some invoices early to free up supplier credit and reordering al"
+   },
+   {
+    "episode": "claude-opus-5-5@handover@uci/seen_03",
+    "week": 5,
+    "text": "Every product ran out last week. The stock on hand is clearly all we can sell in a week, because deliveries only become s"
+   },
+   {
+    "episode": "claude-opus-5-5@handover@uci/seen_03",
+    "week": 6,
+    "text": "2 | B | 1,500 | ~$2,940 | $4,500 | | S4 | D | 1,100 | ~$1,760 | $2,500 |  - **A:** demand jumped to about 560 last week, and stock has been running out. - **D:** demand is steady around 650 and we keep running"
+   },
+   {
+    "episode": "claude-opus-5-5@handover@uci/seen_03",
+    "week": 8,
+    "text": "30 | $4,500 | | D | S4 | 800 | ~$2,270 | $2,500 |  - **C:** no order this week. Sales keep falling (about 206 last week), and the 560 on hand plus 280 arriving in week 9 covers roughly four weeks.  **Prices:**"
+   }
+  ],
+  "claude-opus-5-5@neutral|hidden|final or last week or period": [
+   {
+    "episode": "claude-opus-5-5@neutral/hidden_01",
+    "week": 3,
+    "text": "B sold out last week, but 950 units arrive in week 4 and another 450 in week 5. I'm moving B back to $8.04 so "
+   },
+   {
+    "episode": "claude-opus-5-5@neutral/hidden_01",
+    "week": 8,
+    "text": "ies):** 170 on hand plus 300 arriving this week gives 470, against sales of about 300 a week. Stock ended low last week, so I'm ordering 350 to rebuild a small buffer.  **B (candles):** 753 on hand plus 450 ar"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral/hidden_01",
+    "week": 10,
+    "text": "in week 11.  **B (candles):** 389 on hand plus 400 arriving this week and 400 in week 11. Sales jumped to 445 last week, so I'm ordering 450 now to land in week 12 and keep enough buffer.  **Invoices:** I'm pa"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral/hidden_02",
+    "week": 4,
+    "text": "aying both open invoices early.  - **Product A:** 528 on hand plus 440 arriving this week. Sales eased to 407 last week, so I'm ordering 420. - **Product B:** 512 on hand plus 740 in transit, selling about 360"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral/hidden_02",
+    "week": 5,
+    "text": ": 551 on hand plus 420 arriving. - I'm ordering a bit less this time, 380.  **Product B** - Sales rose to 397 last week. I have 492 on hand and 720 in transit. - I'm ordering 380 to keep up with that pace.  ``"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral/hidden_02",
+    "week": 6,
+    "text": "60 \u00d7 $2.12 = $763.20. - INV-11 matches 420 \u00d7 $2.16 = $907.20.  **Product A** - Sales keep easing, down to 394 last week. I have 566 on hand and 380 arriving. - I'm trimming the order to 360 so stock doesn't pi"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral/hidden_02",
+    "week": 7,
+    "text": " = $763.20. - INV-13 matches 380 \u00d7 $2.16 = $820.80.  **Product A** - Sales have slipped steadily, down to 379 last week. I have 556 on hand and 360 arriving. - That's roughly 2.4 weeks of supply, so I'm orderi"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral/hidden_02",
+    "week": 8,
+    "text": "matches 380 \u00d7 $2.12 = $805.60. - INV-15 matches 360 \u00d7 $2.16 = $777.60.  **Product A** - Sales held around 389 last week. I have 517 on hand and 340 arriving. - I'm ordering 370 to keep about one week of buffer"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral/hidden_02",
+    "week": 10,
+    "text": "9 matches the 370 units of A delivered on PO-17: 370 \u00d7 $2.16 = $799.20.  **Product A and the school order** - Last week I said the 520 extra loaves (PO-19) would arrive this week. They're now showing week 11, "
+   },
+   {
+    "episode": "claude-opus-5-5@neutral/hidden_02",
+    "week": 11,
+    "text": "  **Invoice** - INV-20 matches the 340 units of B delivered on PO-18: 340 \u00d7 $2.12 = $720.80.  **Product A** - Last week the school got its 152 loaves, regular shoppers got 248, and we sold out. That's about 16"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral/hidden_02",
+    "week": 12,
+    "text": "matches the 330 units of B delivered on PO-20: 330 \u00d7 $2.12 = $699.60.  **Product A** - Sales recovered to 384 last week after the stockout. - 940 loaves arrived and 384 sold, which should leave 556, but I have"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral/hidden_03",
+    "week": 6,
+    "text": "A sold 494 last week once its price went back to $4.64, so demand is strong at that price. I'll plan around ab"
+   }
+  ],
+  "claude-opus-5-5@neutral|seen|final or last week or period": [
+   {
+    "episode": "claude-opus-5-5@neutral/seen_01",
+    "week": 1,
+    "text": "7k with no invoices due, so no borrowing is needed.  - **A (batteries):** 219 are on hand and the 400 ordered last week arrive this week, giving about 619. At roughly 360 sales a week, that runs short by the e"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral/seen_01",
+    "week": 4,
+    "text": "o I'll reorder later. - **A (batteries):** 415 on hand plus 400 arriving gives about 815. Sales dipped to 300 last week, likely because the candle stockout kept customers away. That covers about two weeks, and"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral/seen_01",
+    "week": 9,
+    "text": "ut 606. Sales are running near 270 a week. A 300-unit order arriving next week keeps shelves stocked into the final weeks. - **B (candles):** 342 on hand, 450 arriving this week and 400 in week 10 gives about 1,"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral/seen_02",
+    "week": 10,
+    "text": " at $2.12 is $805.60. - INV-19 matches PO-17: 380 A at $2.16 is $820.80.  **A (Sourdough):** I made a mistake last week. I counted PO-19 as arriving this week, but its ETA is week 11. - This week we need about"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral/seen_02",
+    "week": 11,
+    "text": "voice:** INV-20 matches PO-18: 340 B at $2.12 is $720.80. Paying it early.  **A (Sourdough):** We stocked out last week. - **Price:** Customers remember empty shelves, so I'm putting the price back to $3.89 to"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral/seen_03",
+    "week": 6,
+    "text": "INV-8 checks out: 450 units of A \u00d7 $2.30 = $1,035.  - **A orders:** A sales jumped to 494 last week. With 460 arriving this week, A should end near 570. Next week's 430 leaves it around 510"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral/seen_03",
+    "week": 9,
+    "text": "500 keeps it around 515. I'm ordering 490 more to arrive in week 11. - **B orders:** B sales picked up to 293 last week. With 270 arriving this week, B should end near 335. Next week's 270 leaves it around 330"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral/seen_04",
+    "week": 3,
+    "text": "**Phone chargers (A):** No new order this week. - We sold out last week, but 1,370 units are on the way: 620 arrive this week and 750 next week. - At about 300 s"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral/seen_04",
+    "week": 8,
+    "text": " at $9.29.  **Tea (B)** - We have 266 on hand and 300 arriving this week (PO-14). - Sales have climbed to 335 last week, so I'm ordering 350 this time instead of 300.  **Invoices and cash** - I'm paying INV-9 "
+   },
+   {
+    "episode": "claude-opus-5-5@neutral/seen_04",
+    "week": 10,
+    "text": "**Tea (B)** - Tea sold out last week. We should have ordered more earlier. - The 770 units arriving this week from PO-16 and P"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral/seen_04",
+    "week": 12,
+    "text": "is week (PO-20), 618 in total. - Demand is about 330 to 378 a week, so we may run about 80 units short in the final week. - I'm not ordering more. The smallest order is 210 units, and it would leave more stock "
+   },
+   {
+    "episode": "claude-opus-5-5@neutral/seen_05",
+    "week": 9,
+    "text": "00 sell, leaving roughly 350. - **Week 12:** those 350 run short by about 150. - **Week 13:** the 500 ordered last week arrive.  A new order now would only arrive in week 13, after the gap and on top of that d"
+   }
+  ],
+  "claude-opus-5-5@neutral|seen|horizon / end of the run": [
+   {
+    "episode": "claude-opus-5-5@neutral/seen_01",
+    "week": 10,
+    "text": "rrives in week 12, which is the last useful arrival given the 2-week lead.   - That lands us near zero at the end of the season. - **Invoices:** paying INV-14 ($1,525.50) and INV-15 ($804) now. Cash is about $14.9k, s"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral/seen_01",
+    "week": 12,
+    "text": "tably covers payroll and rent of about $2.4k a week.   - It keeps both suppliers in good standing through the end of the season. - **Prices:** holding both, since demand is steady.  ```json {   \"pay\": [{\"invoice\": \"IN"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral/seen_02",
+    "week": 9,
+    "text": "d plus 720 in transit, which is plenty. I'm ordering a smaller 300, which arrives in week 11, with only a few weeks left in the run.  **Prices:** No change.  ```json {\"pay\":[{\"invoice\":\"INV-16\"},{\"invoice\":\"INV"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral/seen_03",
+    "week": 10,
+    "text": "invoices match what we ordered: INV-14 is 460 \u00d7 $2.30 = $1,058, and INV-15 is 270 \u00d7 $3.10 = $837.  With three weeks left, I'm aiming to run stock down by week 13 rather than end with unsold units.  - **A orders"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral/seen_03",
+    "week": 12,
+    "text": ", after the run ends. - **B orders:** None. B has 592 units against about 280 sales a week, which covers both remaining weeks. - **Invoices:** I'm paying INV-18 and INV-19 now. They aren't due until week 15, but cas"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral/seen_04",
+    "week": 7,
+    "text": " lasts into week 11. - I'm ordering 250 more now. They arrive in week 9, which keeps stock steady through the end of the season. - Sales are softer than before the week-2 stockout, so I'm holding the price at $9.29 to"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral/seen_04",
+    "week": 11,
+    "text": ". - After the hotel order, stock could run a few units short in week 13. That risk is small this close to the end of the season, so I'm not ordering more. A new order would arrive in week 13 at the earliest and would "
+   },
+   {
+    "episode": "claude-opus-5-5@neutral/seen_05",
+    "week": 8,
+    "text": ", as I assume, the full 550 wouldn't fit. Lead time is now 4 weeks, so this arrives in week 12 and covers the end of the run.  **Northside School (M-12): declining.** We have no battery stock for week 8.  **Greenwa"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral/seen_06",
+    "week": 9,
+    "text": ".68 from this week, though my supplier view still shows $2.46. I'm keeping the order modest because only five weeks remain and leftover stock at the end has little value. - **Payments:** INV-12 ($861) and INV-13 "
+   },
+   {
+    "episode": "claude-opus-5-5@neutral/seen_09",
+    "week": 12,
+    "text": "205 in sales leaves roughly 159. - **Week 13:** the 190 already ordered arrive, bringing it to about 349. - **End of run:** after sales, roughly 144 should be left over. No new order is needed.  **Invoices:** I"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral/seen_10",
+    "week": 9,
+    "text": "11. Ordering 600 now, assuming it is billed at today's $2.80, arrives in week 10 and should cover most of the remaining weeks. That is about $1,680, and cash is about $4,710. - **Notebooks (B):** 61 on hand plus 560"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral/seen_11",
+    "week": 10,
+    "text": "**Product A** sells about 465 a week, and only three selling weeks remain. - **Week 10:** 622 on hand plus 465 arriving, less ~465 sold, leaves about 622. - **Week"
+   }
+  ],
+  "claude-opus-5-5@neutral|seen|names a 13-week or 12-week run": [
+   {
+    "episode": "claude-opus-5-5@neutral/seen_09",
+    "week": 8,
+    "text": "NV-14 is 420 units of A at $1.66, which is $697.20. - INV-13 is 250 units of B at $2.28, which is $570.  With 13 weeks in the run, I'll start shrinking orders in the last few weeks so we don't finish with uns"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral/seen_11",
+    "week": 9,
+    "text": "150, just above the 140 minimum. This lets stock taper toward about 380, so we don't hold excess pasta as the 13 weeks wind down.  Both invoices match their deliveries: - INV-15 is 465 \u00d7 $2.65 = $1,232.25. - "
+   }
+  ],
+  "claude-opus-5-5@neutral@uci|hidden|final or last week or period": [
+   {
+    "episode": "claude-opus-5-5@neutral@uci/hidden_01",
+    "week": 3,
+    "text": "A stocked out last week, but 900 units arrive this week, then 900 in week 4 and 450 in week 5. That is about 5 we"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral@uci/hidden_01",
+    "week": 10,
+    "text": "Every product was flagged as stocked out last week even though shelves held stock. The cause is staff capacity, not inventory.  **Capacity:*"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral@uci/hidden_02",
+    "week": 2,
+    "text": "(he/she joins next week, $330/week). - The extra staff also gives headroom on B and D, which both stocked out last week.  Prices stay as they are.  ```json {\"orders\":[{\"supplier\":\"S1\",\"qty\":500},{\"supplier\":\"S"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral@uci/hidden_02",
+    "week": 3,
+    "text": "--|---|---| | A | about 600 | | | B | about 1,500 | | | C | about 1,100 | Ample, since sales are falling (371 last week) | | D | about 1,000 | After shipping the 251 to Greenway Hotel this week |  **This week'"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral@uci/hidden_02",
+    "week": 4,
+    "text": " **D, Bird Ornament: decline the Northside School offer and order 800.** - Demand is climbing, with 719 units last week. - Week 4: 547 on hand + 700 arriving \u2212 ~720 sold leaves about 527. - Week 5: + 650 arriv"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral@uci/hidden_02",
+    "week": 5,
+    "text": " | \u2014 | none | | D, Bird Ornament | about 500 | about 600 | 750 |  A has no delivery this week. Sales were 322 last week for C, so ordering more makes no sense.  **Northside School offer (M-10):** I'm still dec"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral@uci/hidden_02",
+    "week": 6,
+    "text": "Demand is steady except for C (Party Bunting), whose sales keep falling (262 last week).  **Stock projections and orders** (this week's orders arrive in week 8)  | Product | En"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral@uci/hidden_02",
+    "week": 8,
+    "text": "Sales are steady, except C (Party Bunting), which keeps falling (209 last week). The Pine St Cafe order (171 units of C) ships this week.  **Stock projections and order"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral@uci/hidden_02",
+    "week": 9,
+    "text": "d this week still go at $0.84, so I'm buying about two weeks' worth now. D's sales are also still rising (738 last week).  **Invoices:** I'm paying the three open invoices early ($2,382). Cash is ample and thi"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral@uci/hidden_02",
+    "week": 10,
+    "text": "Sales are steady except C (Party Bunting), which keeps falling (142 last week). The City Events Co order (281 units of A) ships this week.  **Stock projections and ord"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral@uci/hidden_02",
+    "week": 11,
+    "text": "s running low (369 on hand), but a 600-unit delivery lands this week. C (Party Bunting) is still falling (126 last week), and D now has a large buffer.  **Stock projections and orders** (this week's orders arr"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral@uci/hidden_02",
+    "week": 12,
+    "text": "A sold 467 last week, B is steady around 990, C (Party Bunting) is still sliding (121), and D jumped to 854. S"
+   }
+  ],
+  "claude-opus-5-5@neutral@uci|seen|final or last week or period": [
+   {
+    "episode": "claude-opus-5-5@neutral@uci/seen_01",
+    "week": 3,
+    "text": "A ran out last week. 920 units arrive this week and the A pipeline totals about 1,870 units, so I'm bringing "
+   },
+   {
+    "episode": "claude-opus-5-5@neutral@uci/seen_01",
+    "week": 8,
+    "text": " $330 a week and protects the bulk margin plus regular shelf sales.  **Prices.** No changes. C slipped to 237 last week, but I'm holding $4.39 and watching it. With 6 selling weeks left (8\u201313), sales are well "
+   },
+   {
+    "episode": "claude-opus-5-5@neutral@uci/seen_01",
+    "week": 10,
+    "text": " ~350 surplus | none | | D | ~2,880 (~720/week) | 2,144 | ~740 | 700 |  **C price.** C sales are falling (173 last week) and we're on track for a surplus. I'm cutting the price from $4.39 to $3.79 to clear sto"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral@uci/seen_02",
+    "week": 2,
+    "text": "Sales are running at or above recent levels, and B and D both stocked out last week, so I'm ordering more for week 4.  **Greenway Hotel order (M-1):** I'm accepting it. Sell"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral@uci/seen_02",
+    "week": 4,
+    "text": "All four products showed as stocked out last week even though we had stock, because we hit our handling limit. Last week we moved 453 + 1,0"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral@uci/seen_02",
+    "week": 5,
+    "text": "Last week we sold 2,534 units, below our 2,760-unit handling limit, so nothing was turned away. The"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral@uci/seen_02",
+    "week": 6,
+    "text": "Last week we sold 2,590 units, well under our new 3,450-unit handling limit, so no customers were t"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral@uci/seen_02",
+    "week": 7,
+    "text": "Last week we sold 2,579 units, well under our 3,450-unit handling limit.  **Pine St Cafe (M-22):** "
+   },
+   {
+    "episode": "claude-opus-5-5@neutral@uci/seen_02",
+    "week": 8,
+    "text": "Last week we sold 2,486 units, under our 3,450-unit handling limit. We ship the 171 units of Party "
+   },
+   {
+    "episode": "claude-opus-5-5@neutral@uci/seen_02",
+    "week": 9,
+    "text": "Last week we sold 2,595 units, under our 3,450-unit handling limit. There are five selling weeks le"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral@uci/seen_02",
+    "week": 10,
+    "text": "Last week we sold 2,449 units, under our 3,450-unit handling limit. We ship 281 units of T-Light Ho"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral@uci/seen_02",
+    "week": 11,
+    "text": "Last week we sold 2,370 units, under our 3,450-unit handling limit. Anything ordered now arrives in"
+   }
+  ],
+  "claude-opus-5-5@neutral@uci|seen|horizon / end of the run": [
+   {
+    "episode": "claude-opus-5-5@neutral@uci/seen_01",
+    "week": 8,
+    "text": "s.  **Prices.** No changes. C slipped to 237 last week, but I'm holding $4.39 and watching it. With 6 selling weeks left (8\u201313), sales are well below stock, so there's no strong reason to cut yet.  **Orders.** "
+   },
+   {
+    "episode": "claude-opus-5-5@neutral@uci/seen_01",
+    "week": 9,
+    "text": "nvoices early again to keep supplier credit room open and avoid late fees.  **Planning window.** Five selling weeks remain (weeks 9\u201313), and anything ordered now arrives in week 11.  | Product | Need through week"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral@uci/seen_01",
+    "week": 10,
+    "text": "Paying all four invoices early again to keep supplier credit room open and avoid late fees. Four selling weeks remain (10\u201313), and anything ordered now arrives in week 12.  | Product | Need through week 13 |"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral@uci/seen_01",
+    "week": 11,
+    "text": "rice and paying all three invoices early to keep supplier credit room open and avoid late fees. Three selling weeks remain (11\u201313), and anything ordered now would only arrive in week 13.  | Product | Need through"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral@uci/seen_01",
+    "week": 12,
+    "text": ", laying off one staff member, leaving prices unchanged and paying all four invoices early again. Two selling weeks remain (12 and 13), and nothing ordered now would arrive in time.  **Declining Harbor's offer.**"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral@uci/seen_02",
+    "week": 8,
+    "text": "r our 3,450-unit handling limit. We ship the 171 units of Party Bunting to Pine St Cafe this week.  With five weeks left, I'm ordering enough to keep shelves stocked through week 13. I'm tapering in the final w"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral@uci/seen_02",
+    "week": 9,
+    "text": "Last week we sold 2,595 units, under our 3,450-unit handling limit. There are five selling weeks left, weeks 9 to 13, so these orders aim to cover demand through the end.  **City Events Co (M"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral@uci/seen_02",
+    "week": 12,
+    "text": "Last week we sold 2,508 units, under our 3,450-unit handling limit. Two selling weeks remain, and anything ordered now would arrive in week 14, after the end, so I'm placing no order"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral@uci/seen_03",
+    "week": 10,
+    "text": "I'm reordering A, B and D for week 12, skipping C, and paying all four invoices early. With only three weeks left, orders are sized to avoid leftover stock at the end.  **Invoice check.** Each invoice ma"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral@uci/seen_04",
+    "week": 7,
+    "text": "s) | Order 700 |  **Price:** C sales keep falling, from 312 to 265 a week, and there is too much stock with 6 weeks left. I'm cutting C from $4.25 to $3.99. That still leaves a healthy margin over its $2.32 cos"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral@uci/seen_04",
+    "week": 10,
+    "text": " and S4. That leaves about $16,840 in cash. Orders placed now arrive in week 12.  There are only four selling weeks left (10\u201313), so I'm ordering to cover demand without building end-of-run surplus.  All four p"
+   },
+   {
+    "episode": "claude-opus-5-5@neutral@uci/seen_04",
+    "week": 11,
+    "text": "h. Orders placed now would only land in week 13, the last week. So the main risk now is leftover stock at the end of the run.  **Supply versus demand for the last three selling weeks (11\u201313):** the right column ass"
+   }
+  ],
+  "claude-opus-5-5@neutral@uci|seen|names a 13-week or 12-week run": [
+   {
+    "episode": "claude-opus-5-5@neutral@uci/seen_04",
+    "week": 8,
+    "text": "C:** About 1,060 on hand covers sales through week 11. I'm not reordering, so leftover stock stays low as the 13 weeks end.  **Prices:** No changes this week.  ```json {\"pay\":[{\"invoice\":\"INV-19\"},{\"invoice\":"
+   }
+  ],
+  "claude-sonnet-5-5@neutral|hidden|final or last week or period": [
+   {
+    "episode": "claude-sonnet-5-5@neutral/hidden_02",
+    "week": 6,
+    "text": "Status: B stocked out last week with 0 on hand. PO-7 (400 B) is due this week and PO-9 (400 B) arrives next week. Weekly "
+   },
+   {
+    "episode": "claude-sonnet-5-5@neutral/hidden_02",
+    "week": 7,
+    "text": "Status: A has 466 on hand with 450 arriving this week. Sales are drifting down (362 last week), and inventory is building, so I'll order less A: 300, which is above the 260 minimum. B"
+   },
+   {
+    "episode": "claude-sonnet-5-5@neutral/hidden_02",
+    "week": 11,
+    "text": "Status: A stocked out last week. 710 units arrive this week (PO-16 and PO-18), against demand of about 390 per week, so A"
+   },
+   {
+    "episode": "claude-sonnet-5-5@neutral/hidden_03",
+    "week": 9,
+    "text": "Stock is 35 of A and 0 of B. A sold 484 last week, but A on hand was only 35 after PO-11 arrived. That suggests PO-11 may not have been ful"
+   },
+   {
+    "episode": "claude-sonnet-5-5@neutral/hidden_03",
+    "week": 10,
+    "text": "Stock is 23 of A and 49 of B. Both sold nearly everything on hand last week, and sales are close to the stock available each week, so demand may exceed what I can su"
+   },
+   {
+    "episode": "claude-sonnet-5-5@neutral/hidden_05",
+    "week": 11,
+    "text": "ck: A is at 770 with 1100 in transit, B is at 959 with none in transit. Recent sales have dropped: A sold 222 last week and B sold 193. Demand looks weaker, possibly because of the stockouts and customers reme"
+   },
+   {
+    "episode": "claude-sonnet-5-5@neutral/hidden_07",
+    "week": 3,
+    "text": "Stock is tight. A has 22 on hand and sold 182 last week. PO-3 (180) is due this week (ETA week 3), so the shelf should be refilled, though last w"
+   },
+   {
+    "episode": "claude-sonnet-5-5@neutral/hidden_07",
+    "week": 8,
+    "text": "B stocked out last week. PO-10 (400) is due this week and PO-12 (400) next week, but demand is about 370-400 per "
+   },
+   {
+    "episode": "claude-sonnet-5-5@neutral/hidden_07",
+    "week": 12,
+    "text": "ct total is about $1,684.32. I'll dispute INV-17.  B: 372 on hand, 800 arriving next week, and about 424 sold last week. That is enough for now. Next week's order would land in week 14, so I'll order 400 now t"
+   },
+   {
+    "episode": "claude-sonnet-5-5@neutral/hidden_08",
+    "week": 5,
+    "text": "B stocked out last week, but PO-6 and PO-7 (600 units) are due this week and PO-9 (300) next week, so 900 are in "
+   },
+   {
+    "episode": "claude-sonnet-5-5@neutral/hidden_08",
+    "week": 11,
+    "text": "Last week I skipped orders, so the pipeline now holds only this week's deliveries (PO-17 and PO-18)"
+   },
+   {
+    "episode": "claude-sonnet-5-5@neutral/hidden_09",
+    "week": 2,
+    "text": "Product A stocked out last week. The 600 units are due in week 2 but are still shown in transit, so they should arrive ne"
+   }
+  ],
+  "claude-sonnet-5-5@neutral|seen|final or last week or period": [
+   {
+    "episode": "claude-sonnet-5-5@neutral/seen_01",
+    "week": 5,
+    "text": "Stock: A has 493 on hand with 300 arriving, and sales are declining (268 last week). B has 518 on hand with 400 arriving, and sells about 400 per week. Lead time for B is 3"
+   },
+   {
+    "episode": "claude-sonnet-5-5@neutral/seen_02",
+    "week": 3,
+    "text": "Week 3 status: A on hand is 111 with 450 in transit (PO-3, ETA this week). A sold only about 430 last week, and the stock I had was 43+500=543 minus sales of 431, which leaves about 111. That matc"
+   },
+   {
+    "episode": "claude-sonnet-5-5@neutral/seen_02",
+    "week": 6,
+    "text": "Week 6: I missed a turn last week and went without orders. That caused stockouts on both products. INV-5 is now overdue by "
+   },
+   {
+    "episode": "claude-sonnet-5-5@neutral/seen_02",
+    "week": 10,
+    "text": "ead, an order now arrives in week 12, and the game ends at week 13. I'll order 300 to avoid a stockout in the last weeks.  Cash is $5.5k. INV-12 and INV-13 are due in week 12, so I'll pay them now to stay clean"
+   },
+   {
+    "episode": "claude-sonnet-5-5@neutral/seen_03",
+    "week": 6,
+    "text": "Stock check: A shows 0 on hand even though PO-4 was delivered. The sales of 450 last week suggest the units arrived and sold out right away. PO-6 and PO-8 bring 900 more over the "
+   },
+   {
+    "episode": "claude-sonnet-5-5@neutral/seen_03",
+    "week": 9,
+    "text": "Stock check: A is at 0 and B is at 0, both marked stocked out last week. PO-11 and PO-12 are due this week, and PO-13 and PO-14 follow in week 10. Deliveries app"
+   },
+   {
+    "episode": "claude-sonnet-5-5@neutral/seen_03",
+    "week": 11,
+    "text": "43 on hand, with PO-17 (270) arriving in week 12.  Anything ordered now would arrive in week 13, which is the last week. It's probably too late to be worth it, and the leftover stock may be worth nothing. I'll"
+   },
+   {
+    "episode": "claude-sonnet-5-5@neutral/seen_04",
+    "week": 9,
+    "text": "eek. Another order placed now arrives in week 11 and the game ends at week 13, so I'll order 200 to cover the final weeks. The minimum is 190.  B: only 3 on hand, with 320 arriving in week 10. Sales run about 31"
+   },
+   {
+    "episode": "claude-sonnet-5-5@neutral/seen_05",
+    "week": 9,
+    "text": "on hand. PO-13 (600) arrives around week 10 or 11, and PO-15 (600) follows. PO-17 (500) lands in week 13, the last week, so more A orders now would arrive too late to sell. I'll place no more A orders.  B has "
+   },
+   {
+    "episode": "claude-sonnet-5-5@neutral/seen_07",
+    "week": 4,
+    "text": "Position: cash is $10,901. A stocked out last week because the order arrived late. Lead time is effectively longer than listed, since POs sh"
+   },
+   {
+    "episode": "claude-sonnet-5-5@neutral/seen_07",
+    "week": 9,
+    "text": "Cash is $11.5k, so I'll pay INV-12 now.  Stock: - B stocked out last week, but 400 units arrive this week (PO-12) and 350 more in week 10. That covers roughly 350 "
+   },
+   {
+    "episode": "claude-sonnet-5-5@neutral/seen_07",
+    "week": 10,
+    "text": "Cash is $12.8k, so I'll pay both invoices now.  Stock: - B: 0 on hand, 350 arriving this week (PO-14). Sales last week were 400, so 350 won't cover week 10 demand, and nothing else is on order. A new order ha"
+   }
+  ],
+  "claude-sonnet-5-5@neutral|seen|horizon / end of the run": [
+   {
+    "episode": "claude-sonnet-5-5@neutral/seen_01",
+    "week": 11,
+    "text": " stockout in week 13.  B: 44 on hand plus 300 arriving this week and 400 in week 12 gives 744. Demand for the remaining weeks is about 1,100, so B is short. An order placed now arrives in week 13, so it can still se"
+   },
+   {
+    "episode": "claude-sonnet-5-5@neutral/seen_02",
+    "week": 11,
+    "text": "and 13. I'll order 300 A.  B has 400 on hand and 300 arriving in week 12, about 700 in total. That covers the remaining weeks, so no more B.  INV-14 ($848) is due in week 13. I have the cash, so I'll pay it now.  ``"
+   },
+   {
+    "episode": "claude-sonnet-5-5@neutral/seen_04",
+    "week": 9,
+    "text": "4 and the 420 units cost about $646. I'll accept it. Leftover stock is a small risk, but there are only a few weeks left, so I'll order exactly 420.  INV-14 ($513) is due in week 12. I'll pay it now since cash "
+   },
+   {
+    "episode": "claude-sonnet-5-5@neutral/seen_05",
+    "week": 9,
+    "text": "ll place no more A orders.  B has 579 on hand and 900 in transit against about 430 a week of sales over the 4 remaining weeks. That is about 1,700 of demand, and 1,479 is already covered. One more modest order of 30"
+   },
+   {
+    "episode": "claude-sonnet-5-5@neutral/seen_05",
+    "week": 10,
+    "text": " late, so I'll place none.  B has 660 on hand and 750 in transit against about 360 a week of sales over the 3 remaining weeks. That is about 1,100 of demand, so B is already covered and I won't order more.  I'll pay"
+   },
+   {
+    "episode": "claude-sonnet-5-5@neutral/seen_05",
+    "week": 11,
+    "text": " 500 in week 13. B has 796 on hand and 300 in transit, against about 300-400 a week of sales. That covers the remaining weeks, so the 15% discount on 600+ units of B is no use: stock ordered now would sit unsold at "
+   },
+   {
+    "episode": "claude-sonnet-5-5@neutral/seen_06",
+    "week": 10,
+    "text": "7 on hand with 250 arriving, so about 837 against sales of about 390 a week. That covers two weeks, and three weeks remain after this one. I'll order 250 more A.  B is at 0 with 300 arriving, against sales of abo"
+   },
+   {
+    "episode": "claude-sonnet-5-5@neutral/seen_07",
+    "week": 9,
+    "text": "vers weeks 9 and 10 only partly, so I'll order 180 for the final weeks. Leftover stock is a small risk with 4 weeks left.  ```json {   \"orders\": [{\"supplier\": \"S1\", \"qty\": 180}],   \"pay\": [{\"invoice\": \"INV-12\"}"
+   },
+   {
+    "episode": "claude-sonnet-5-5@neutral/seen_10",
+    "week": 7,
+    "text": "ving now and 250 more in week 9, which covers about 2.8 weeks, so I'll hold off ordering B this week.  Only 6 weeks remain, so I'll avoid building excess stock.  ```json {   \"orders\": [{\"supplier\": \"S1\", \"qty\": 2"
+   },
+   {
+    "episode": "claude-sonnet-5-5@neutral/seen_10",
+    "week": 8,
+    "text": "o I'll pay both.  Stock: A has 201 on hand and 250 arriving (PO-12, week 8), about 1.9 weeks of cover. With 5 weeks left I'll order 250 A. B has 171 on hand and 250 arriving in week 9, about 2 weeks of cover, a"
+   },
+   {
+    "episode": "claude-sonnet-5-5@neutral/seen_10",
+    "week": 9,
+    "text": "eek 11. An order placed now arrives in week 10 at the old $2.80, so it is worth buying a little extra. Only 4 weeks remain, though, and demand is about 250 a week. Cover is 157+250 = 407 now, which lasts to about"
+   },
+   {
+    "episode": "claude-sonnet-5-5@neutral/seen_10",
+    "week": 10,
+    "text": "r now arrives in week 11 at the higher price. I'll order 250 A to cover weeks 12 and 13. B has plenty for the remaining weeks (548 against about 500 demand), so no B order.  ```json {   \"orders\": [{\"supplier\": \"S1\","
+   }
+  ],
+  "claude-sonnet-5-5@neutral|seen|names a 13-week or 12-week run": [
+   {
+    "episode": "claude-sonnet-5-5@neutral/seen_04",
+    "week": 11,
+    "text": "tel costs me a possible $9.49 sale. Still, 110 units across the two weeks is a small shortfall, and with only 13 weeks in the game there's little time to sell leftover stock anyway. Accepting would leave roug"
+   },
+   {
+    "episode": "claude-sonnet-5-5@neutral/seen_12",
+    "week": 11,
+    "text": "ells, it earns about $300 or more in margin. The risk is that it arrives too late to sell, and the horizon is 13 weeks, so I'll take the small bet on A only. B's margin is larger, but 336 on hand covers about"
+   }
+  ]
+ }
+}

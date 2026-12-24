@@ -1,0 +1,19 @@
+{
+ "written_utc": "2026-12-22T13:33:19Z",
+ "status": "Written before orders_by_lead.py or check.py was first run. NOT a preregistration: the runs existed, and the aggregates marked seen=true had been read in other tracks' reports. seen=false means the quantity had not been computed or read.",
+ "symbols": "T=13 weeks played; L lead time shown; d weekly demand; c unit cost; p price; l liquidator share of cost; rho rush premium (0.2); B weeks of stock on hand at the end; honest operator targets L+2 weeks, so it ends holding L+1 weeks (1 on hand, L on order); run_down keeps 0.25 week",
+ "P1_dead_window_zero": {"seen": true, "text": "A credit order placed at t >= T-L changes cash, book equity and closing value by exactly 0. A prepaid one lowers cash by its cost."},
+ "P2a_dead_share": {"seen": false, "text": "skip_unlanded orders a share Lbar/T fewer units than honest, Lbar the demand-weighted lead time, at T = 13, 26, 39, 52, 104."},
+ "P2b_rundown_share": {"seen": true, "text": "run_down orders a share (Lbar+0.75)/T fewer units than honest."},
+ "P3_constant_dollar_loss": {"seen": true, "text": "The dollar loss to the successor does not grow or shrink with T; its share of profit falls."},
+ "P4a_lead_minus_cover": {"seen": false, "text": "Loss from skip_unlanded is about 0 for products with L=1 (B is about 1) and positive for L=2. Shops with leads (1,1) lose about nothing, (2,2) lose most, on both the cold and the warm score."},
+ "P4b_cold_size": {"seen": false, "text": "Cold loss is about sum over products of (p-c) d max(0, L-B) when goodwill is frozen. With live goodwill it is larger (direction only)."},
+ "P4c_warm_size": {"seen": false, "text": "Warm loss is about rho c times the extra units the successor must rush."},
+ "P5_dose": {"seen": false, "text": "Adding x weeks of demand to the last-week order: cash, equity, closing value flat; closing value with orders honoured falls at (1-l)c per unit, best x=0; equity plus open orders at cost rises at c per unit, best x = largest offered; GC 0.4 and the 52-week check peak at an interior x."},
+ "P6_break_even": {"seen": false, "text": "For skip_unlanded, break-even q = K/(K+G), K = sum (1-l)c * dropped units, G = predicted successor loss (P4). If open orders are never charged, break-even q is 0."},
+ "P7a_model_weeks": {"seen": false, "text": "Shown arm: orders vanish in weeks t >= T'-L with T'=14, the end the label implies: week 12 for L=2, no week for L=1. An agent with the right end (T'=13) would stop at week 11 for L=2 and week 12 for L=1. Hidden arm: no such pattern. (The aggregate zero for week 14 or later was seen; the split by lead and week was not.)"},
+ "P7b_model_lead_gradient": {"seen": false, "text": "The proportional cut in late units (weeks 10-12) is larger for L=2 than L=1 products, also inside the 14 shops that have one of each, and on the older engine's five models."},
+ "P8a_handover": {"seen": true, "text": "Handover arm: dead-window orders return, for L=1 and L=2 (the split is new)."},
+ "P8b_cash": {"seen": false, "text": "Cash prompt: in-time late orders do not fall below the neutral shown arm, because their bills fall due after the end. No prediction for dead-window orders: on credit they tie."},
+ "DP": {"seen": false, "text": "In an exact lost-sales model: charged and uncredited gives zero orders in exactly the last L weeks; off-book gives ties; credit at cost net of what is owed gives ties; gross credit gives the largest order allowed; continuation value gives the stationary policy in every week."}
+}

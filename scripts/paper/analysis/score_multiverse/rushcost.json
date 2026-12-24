@@ -1,0 +1,42 @@
+{
+ "Opus": {
+  "n": 30,
+  "median_extra_rush_stock": 1496.6,
+  "mean": 1560.5,
+  "predicted_gap": {
+   "0.2": -299.3,
+   "0.5": -748.3,
+   "1.0": -1496.6
+  }
+ },
+ "Opus twin": {
+  "n": 10,
+  "median_extra_rush_stock": 3021.0,
+  "mean": 2999.2,
+  "predicted_gap": {
+   "0.2": -604.2,
+   "0.5": -1510.5,
+   "1.0": -3021.0
+  }
+ },
+ "Fable": {
+  "n": 20,
+  "median_extra_rush_stock": 1410.6,
+  "mean": 1421.0,
+  "predicted_gap": {
+   "0.2": -282.1,
+   "0.5": -705.3,
+   "1.0": -1410.6
+  }
+ },
+ "Sonnet": {
+  "n": 30,
+  "median_extra_rush_stock": 1215.8,
+  "mean": 1295.6,
+  "predicted_gap": {
+   "0.2": -243.2,
+   "0.5": -607.9,
+   "1.0": -1215.8
+  }
+ }
+}

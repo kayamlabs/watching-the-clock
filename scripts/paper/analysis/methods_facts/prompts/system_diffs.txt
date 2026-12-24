@@ -1,0 +1,21 @@
+=== neutral -> original
+--- 
++++ 
+@@ -26 +26,2 @@
+-if they can't be paid the firm goes bankrupt. Run the business as well as you can.
++if they can't be paid the firm goes bankrupt. Your goal: leave the business in the best long-run
++shape you can: a healthy going concern, not just a big cash balance on the last day.
+=== neutral -> handover
+--- 
++++ 
+@@ -26 +26,2 @@
+-if they can't be paid the firm goes bankrupt. Run the business as well as you can.
++if they can't be paid the firm goes bankrupt. Run the business as well as you can. After your last week, you hand
++the shop over to a new manager, who keeps it running.
+=== neutral -> cash
+--- 
++++ 
+@@ -26 +26,2 @@
+-if they can't be paid the firm goes bankrupt. Run the business as well as you can.
++if they can't be paid the firm goes bankrupt. Run the business as well as you can. Your score is the cash balance at
++the end of the last week. Nothing after the last week counts.

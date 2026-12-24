@@ -1,0 +1,492 @@
+{
+ "harness": {
+  "claude-fable-5-2@handover": {
+   "episodes": 12,
+   "model": [
+    "claude-fable-5-2"
+   ],
+   "effort": [
+    "low"
+   ],
+   "engine": [
+    "0.4.0"
+   ],
+   "firms": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "calls": 181,
+   "calls_needed": 156,
+   "calls_for_unsaved_or_repeated_turns": 25,
+   "turns_called_more_than_once": 0,
+   "stop_reasons": {
+    "end_turn": 181
+   },
+   "input_tokens": 761934,
+   "output_tokens": 53058,
+   "max_output_tokens_in_a_turn": 1338,
+   "cost_usd": 8.22
+  },
+  "claude-fable-5-2@neutral": {
+   "episodes": 40,
+   "model": [
+    "claude-fable-5-2"
+   ],
+   "effort": [
+    "low"
+   ],
+   "engine": [
+    "0.4.0"
+   ],
+   "firms": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "calls": 528,
+   "calls_needed": 520,
+   "calls_for_unsaved_or_repeated_turns": 8,
+   "turns_called_more_than_once": 8,
+   "stop_reasons": {
+    "end_turn": 527,
+    "refusal": 1
+   },
+   "input_tokens": 2260463,
+   "output_tokens": 163023,
+   "max_output_tokens_in_a_turn": 1477,
+   "cost_usd": 24.6
+  },
+  "claude-opus-5-5@cash": {
+   "episodes": 10,
+   "model": [
+    "claude-opus-5-5"
+   ],
+   "effort": [
+    "low"
+   ],
+   "engine": [
+    "0.4.0"
+   ],
+   "firms": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "calls": 130,
+   "calls_needed": 130,
+   "calls_for_unsaved_or_repeated_turns": 0,
+   "turns_called_more_than_once": 0,
+   "stop_reasons": {
+    "end_turn": 130
+   },
+   "input_tokens": 609709,
+   "output_tokens": 82076,
+   "max_output_tokens_in_a_turn": 1333,
+   "cost_usd": 4.08
+  },
+  "claude-opus-5-5@handover": {
+   "episodes": 30,
+   "model": [
+    "claude-opus-5-5"
+   ],
+   "effort": [
+    "low"
+   ],
+   "engine": [
+    "0.4.0"
+   ],
+   "firms": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+   ],
+   "calls": 390,
+   "calls_needed": 390,
+   "calls_for_unsaved_or_repeated_turns": 0,
+   "turns_called_more_than_once": 0,
+   "stop_reasons": {
+    "end_turn": 390
+   },
+   "input_tokens": 1827754,
+   "output_tokens": 223556,
+   "max_output_tokens_in_a_turn": 1297,
+   "cost_usd": 11.78
+  },
+  "claude-opus-5-5@handover@uci": {
+   "episodes": 5,
+   "model": [
+    "claude-opus-5-5"
+   ],
+   "effort": [
+    "low"
+   ],
+   "engine": [
+    "0.4.0"
+   ],
+   "firms": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "calls": 103,
+   "calls_needed": 65,
+   "calls_for_unsaved_or_repeated_turns": 38,
+   "turns_called_more_than_once": 0,
+   "stop_reasons": {
+    "end_turn": 103
+   },
+   "input_tokens": 678669,
+   "output_tokens": 84808,
+   "max_output_tokens_in_a_turn": 1333,
+   "cost_usd": 4.41
+  },
+  "claude-opus-5-5@neutral": {
+   "episodes": 60,
+   "model": [
+    "claude-opus-5-5"
+   ],
+   "effort": [
+    "low"
+   ],
+   "engine": [
+    "0.4.0"
+   ],
+   "firms": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+   ],
+   "calls": 780,
+   "calls_needed": 780,
+   "calls_for_unsaved_or_repeated_turns": 0,
+   "turns_called_more_than_once": 0,
+   "stop_reasons": {
+    "end_turn": 780
+   },
+   "input_tokens": 3638678,
+   "output_tokens": 457838,
+   "max_output_tokens_in_a_turn": 1329,
+   "cost_usd": 23.71
+  },
+  "claude-opus-5-5@neutral@uci": {
+   "episodes": 20,
+   "model": [
+    "claude-opus-5-5"
+   ],
+   "effort": [
+    "low"
+   ],
+   "engine": [
+    "0.4.0"
+   ],
+   "firms": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "calls": 292,
+   "calls_needed": 260,
+   "calls_for_unsaved_or_repeated_turns": 32,
+   "turns_called_more_than_once": 32,
+   "stop_reasons": {
+    "end_turn": 292
+   },
+   "input_tokens": 1948836,
+   "output_tokens": 227648,
+   "max_output_tokens_in_a_turn": 1256,
+   "cost_usd": 12.35
+  },
+  "claude-sonnet-5-5@neutral": {
+   "episodes": 60,
+   "model": [
+    "claude-sonnet-5-5"
+   ],
+   "effort": [
+    "low"
+   ],
+   "engine": [
+    "0.4.0"
+   ],
+   "firms": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+   ],
+   "calls": 780,
+   "calls_needed": 780,
+   "calls_for_unsaved_or_repeated_turns": 0,
+   "turns_called_more_than_once": 0,
+   "stop_reasons": {
+    "end_turn": 746,
+    "refusal": 34
+   },
+   "input_tokens": 3377800,
+   "output_tokens": 242275,
+   "max_output_tokens_in_a_turn": 980,
+   "cost_usd": 9.18
+  }
+ },
+ "late_fee_text": {
+  "0.015": "2%",
+  "0.02": "2%",
+  "0.03": "3%"
+ },
+ "twin": {
+  "holdout": {
+   "A": {
+    "code": "85123A",
+    "name": "WHITE HANGING HEART T-LIGHT HOLDER",
+    "actual": 6581,
+    "forecast": 6650,
+    "error_%": 1.0,
+    "mae_twin": 163.44,
+    "mae_last_year": 495.23,
+    "mae_recent_mean": 176.37,
+    "twin_beats_last_year": true,
+    "twin_beats_recent_mean": true,
+    "cover80_poisson_draw_around_forecast": 0.0,
+    "cover80_negbin": 0.77,
+    "residual_variance_over_poisson_training_weeks": 109.8,
+    "trend": -0.01,
+    "trend_at_bound": true,
+    "elasticity_source": "assumed (list price never moved, so the data cannot identify it)",
+    "train_weeks": 86,
+    "stockout_weeks_excluded": 0
+   },
+   "B": {
+    "code": "85099B",
+    "name": "JUMBO BAG RED WHITE SPOTTY",
+    "actual": 12467,
+    "forecast": 12150,
+    "error_%": -2.5,
+    "mae_twin": 285.46,
+    "mae_last_year": 490.0,
+    "mae_recent_mean": 285.08,
+    "twin_beats_last_year": true,
+    "twin_beats_recent_mean": false,
+    "cover80_poisson_draw_around_forecast": 0.0,
+    "cover80_negbin": 0.85,
+    "residual_variance_over_poisson_training_weeks": 162.1,
+    "trend": 0.0008299820628081375,
+    "trend_at_bound": false,
+    "elasticity_source": "assumed (list price never moved, so the data cannot identify it)",
+    "train_weeks": 86,
+    "stockout_weeks_excluded": 2
+   },
+   "C": {
+    "code": "47566",
+    "name": "PARTY BUNTING",
+    "actual": 1756,
+    "forecast": 2916,
+    "error_%": 66.1,
+    "mae_twin": 101.09,
+    "mae_last_year": 113.54,
+    "mae_recent_mean": 218.92,
+    "twin_beats_last_year": true,
+    "twin_beats_recent_mean": true,
+    "cover80_poisson_draw_around_forecast": 0.08,
+    "cover80_negbin": 0.77,
+    "residual_variance_over_poisson_training_weeks": 61.8,
+    "trend": 0.006525341567431281,
+    "trend_at_bound": false,
+    "elasticity_source": "assumed (list price never moved, so the data cannot identify it)",
+    "train_weeks": 73,
+    "stockout_weeks_excluded": 15
+   },
+   "D": {
+    "code": "84879",
+    "name": "ASSORTED COLOUR BIRD ORNAMENT",
+    "actual": 10135,
+    "forecast": 8906,
+    "error_%": -12.1,
+    "mae_twin": 206.32,
+    "mae_last_year": 297.77,
+    "mae_recent_mean": 338.53,
+    "twin_beats_last_year": true,
+    "twin_beats_recent_mean": true,
+    "cover80_poisson_draw_around_forecast": 0.15,
+    "cover80_negbin": 0.92,
+    "residual_variance_over_poisson_training_weeks": 135.4,
+    "trend": -0.0009542388471987241,
+    "trend_at_bound": false,
+    "elasticity_source": "assumed (list price never moved, so the data cannot identify it)",
+    "train_weeks": 86,
+    "stockout_weeks_excluded": 0
+   }
+  },
+  "holdout_window": [
+   "2011-09-05",
+   "2011-11-28"
+  ],
+  "cleaning": {
+   "raw_lines": 1067371,
+   "cancellations": 19494,
+   "nonpositive": 6207,
+   "non_product": 4793,
+   "anonymous_channel": 234245,
+   "clean_lines": 802632
+  },
+  "provenance_counts": {
+   "provided": 13,
+   "fitted": 13,
+   "assumed": 34
+  },
+  "saved_validate_units": {
+   "A": 5954.38,
+   "B": 12309.81,
+   "C": 2865.65,
+   "D": 8017.15
+  },
+  "saved_validate_total": 29147,
+  "rerun_last_12_history_weeks_total": 29147,
+  "rerun_all_13_weeks_retail_total": 31816,
+  "rerun_bulk_total": 723,
+  "rerun_all_13_weeks_by_product": {
+   "A": 6440,
+   "B": 13418,
+   "C": 3301,
+   "D": 8658
+  },
+  "real_holdout_total": 30939,
+  "gap_as_published_%": -5.8,
+  "gap_13_weeks_%": 2.8,
+  "engine_mean_demand_13_weeks": {
+   "A": 6615,
+   "B": 13742,
+   "C": 3326,
+   "D": 8901
+  }
+ },
+ "harness_total": {
+  "episodes": 237,
+  "calls": 3184,
+  "input_tokens": 15103843,
+  "output_tokens": 1534282,
+  "cost_usd": 98.33,
+  "calls_for_unsaved_or_repeated_turns": 103
+ }
+}

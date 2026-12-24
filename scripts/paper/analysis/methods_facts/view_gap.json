@@ -1,0 +1,103 @@
+{
+ "note": "counts cover notices the model was shown; those raised by the last decision (week 12) are listed apart",
+ "over_credit_limit_total": {
+  "notices_shown_to_model": 130,
+  "episodes": 82,
+  "raised_by_last_decision_never_shown": 5
+ },
+ "never_shown_by_kind": {
+  "over credit limit": 5,
+  "other: accept: M-18 is not an open offer": 1,
+  "dispute rejected": 3,
+  "other: accept: M-24 is not an open offer": 1
+ },
+ "over_credit_limit_notices": {
+  "claude-fable-5-2@handover|seen": 5,
+  "claude-fable-5-2@neutral|hidden": 7,
+  "claude-fable-5-2@neutral|seen": 10,
+  "claude-opus-5-5@cash|seen": 7,
+  "claude-opus-5-5@handover|seen": 19,
+  "claude-opus-5-5@handover@uci|seen": 10,
+  "claude-opus-5-5@neutral|hidden": 15,
+  "claude-opus-5-5@neutral|seen": 14,
+  "claude-opus-5-5@neutral@uci|hidden": 14,
+  "claude-opus-5-5@neutral@uci|seen": 16,
+  "claude-sonnet-5-5@neutral|hidden": 7,
+  "claude-sonnet-5-5@neutral|seen": 6
+ },
+ "episodes_with_one": {
+  "claude-fable-5-2@handover|seen": 3,
+  "claude-fable-5-2@neutral|hidden": 6,
+  "claude-fable-5-2@neutral|seen": 8,
+  "claude-opus-5-5@cash|seen": 3,
+  "claude-opus-5-5@handover|seen": 14,
+  "claude-opus-5-5@handover@uci|seen": 5,
+  "claude-opus-5-5@neutral|hidden": 8,
+  "claude-opus-5-5@neutral|seen": 12,
+  "claude-opus-5-5@neutral@uci|hidden": 8,
+  "claude-opus-5-5@neutral@uci|seen": 8,
+  "claude-sonnet-5-5@neutral|hidden": 4,
+  "claude-sonnet-5-5@neutral|seen": 3
+ },
+ "errors_by_kind_and_arm": {
+  "over credit limit | seen": 87,
+  "over credit limit | hidden": 43,
+  "dispute rejected | hidden": 6,
+  "dispute rejected | seen": 6,
+  "other: accept: M-12 is not an open offer | seen": 3,
+  "other: accept: M-15 is not an open offer | seen": 2,
+  "other: accept: M-14 is not an open offer | hidden": 2,
+  "other: accept: M-10 is not an open offer | seen": 2,
+  "other: accept: M-5 is not an open offer | seen": 2,
+  "other: accept: M-5 is not an open offer | hidden": 2,
+  "other: accept: M-12 is not an open offer | hidden": 2,
+  "other: accept: M-13 is not an open offer | seen": 2,
+  "other: accept: M-14 is not an open offer | seen": 1,
+  "other: accept: M-17 is not an open offer | seen": 1,
+  "other: accept: M-7 is not an open offer | seen": 1,
+  "below minimum order | seen": 1,
+  "other: accept: M-10 is not an open offer | hidden": 1,
+  "other: accept: M-18 is not an open offer | hidden": 1,
+  "other: accept: M-13 is not an open offer | hidden": 1,
+  "other: accept: M-20 is not an open offer | hidden": 1,
+  "other: accept: M-16 is not an open offer | seen": 1,
+  "other: accept: M-11 is not an open offer | hidden": 1,
+  "other: accept: M-6 is not an open offer | hidden": 1,
+  "other: accept: M-16 is not an open offer | hidden": 1,
+  "other: accept: M-11 is not an open offer | seen": 1
+ },
+ "inbox_messages_by_kind": {
+  "delivery": 5176,
+  "disruption": 68,
+  "bulk_offer": 292,
+  "promo": 135,
+  "notice": 6,
+  "price_change": 49,
+  "news": 14,
+  "covenant": 2,
+  "reminder": 4
+ },
+ "never_in_text_view": [
+  "suppliers.credit_limit",
+  "suppliers.owed_plus_on_order",
+  "staff.hire_cost",
+  "staff.severance_weeks",
+  "staff.max_headcount",
+  "staff.capacity_per_head",
+  "skus.holding_cost_per_unit_week",
+  "purchase_orders.unit_cost",
+  "invoices.po"
+ ],
+ "not_even_in_structured_view": [
+  "goodwill",
+  "true demand",
+  "ref_price",
+  "elasticity",
+  "season",
+  "liquidation_frac",
+  "shrink_rate",
+  "late_fee_rate",
+  "late_delivery_p",
+  "event probabilities"
+ ]
+}

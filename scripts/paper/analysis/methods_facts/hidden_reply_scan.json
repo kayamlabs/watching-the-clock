@@ -1,0 +1,779 @@
+{
+ "replies": 1170,
+ "hits": 128,
+ "by_phrase": {
+  "the last week": 2,
+  "the end": 125,
+  "wind down": 1
+ },
+ "rows": [
+  {
+   "episode": "claude-fable-5-2@neutral/hidden_06",
+   "week": 8,
+   "phrase": "the last week",
+   "text": "0 + 700 = 1000, demand ~335 \u2192 ~665 left. The price rises to $2.68 from week 9, so this is the last week at $2.46: order 700 more, giving roughly four weeks of cover at the l"
+  },
+  {
+   "episode": "claude-fable-5-2@neutral/hidden_10",
+   "week": 0,
+   "phrase": "the end",
+   "text": "out two weeks of cover. - B: on hand 444, sells ~225/week, lead 2w. Stock runs out around the end of week 1, and an order now arrives week 2, so order 450.  Total sale"
+  },
+  {
+   "episode": "claude-fable-5-2@neutral/hidden_20",
+   "week": 7,
+   "phrase": "the last week",
+   "text": "= $1,067. Paying both.  A: 337 + 800 = 1,137, minus about 500 leaves roughly 637. This is the last week at $5.26 before the rise to $5.82, so I'm buying ahead: 1,000 units s"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_03",
+   "week": 1,
+   "phrase": "the end",
+   "text": "eek I'll have roughly 388 left. PO-1 brings 400 more in week 2, which leaves about 388 at the end of week 2. Ordering 450 now arrives in week 3 and keeps A stocked wit"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_03",
+   "week": 1,
+   "phrase": "the end",
+   "text": "ushion.  B sells about 290 a week. That leaves about 525 after this week and about 535 at the end of week 2 once PO-2 lands. Ordering 300 more keeps B steady.  Cash is"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_03",
+   "week": 2,
+   "phrase": "the end",
+   "text": "th PO-1 arriving this week I'll end week 2 at about 360. PO-3 brings that to about 400 at the end of week 3. Ordering 420 now arrives in week 4 and keeps A covered.  B"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_03",
+   "week": 6,
+   "phrase": "the end",
+   "text": "uld end this week near 43. PO-10 adds 300 next week, but that only gets me to about 68 by the end of week 7, which is thin. Ordering 320 now arrives in week 8 and rebu"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_04",
+   "week": 11,
+   "phrase": "the end",
+   "text": "00. - Cash stays healthy at about $5,300 before sales income. - With the covenant test at the end of this week, repaying debt raises our current ratio.  ```json {\"acce"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_07",
+   "week": 7,
+   "phrase": "the end",
+   "text": " - End of week 8: about 470 left. - Without a new order, stock would fall to about 100 by the end of week 9. - I'm ordering 400 now so they arrive in week 9.  **Paymen"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_07",
+   "week": 9,
+   "phrase": "the end",
+   "text": "igher demand holds. - I have 327 on hand plus 400 arriving now, which leaves about 280 at the end of week 9. - Another 400 arrive in week 10, leaving about 230 at the "
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_07",
+   "week": 9,
+   "phrase": "the end",
+   "text": "ves about 280 at the end of week 9. - Another 400 arrive in week 10, leaving about 230 at the end of week 10. - Without a new order the shelf would run short in week 1"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_07",
+   "week": 10,
+   "phrase": "the end",
+   "text": "r about 500 a week. - I have 245 on hand plus 400 arriving now, which leaves about 145 at the end of week 10. - The 450 arriving in week 11 leaves only about 95 at the"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_07",
+   "week": 10,
+   "phrase": "the end",
+   "text": "es about 145 at the end of week 10. - The 450 arriving in week 11 leaves only about 95 at the end of week 11. - I'm ordering 550 now so they arrive in week 12 and rebu"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_07",
+   "week": 11,
+   "phrase": "the end",
+   "text": " around 480 a week. - I have 179 on hand plus 450 arriving now, which leaves about 150 at the end of week 11. - The 550 arriving in week 12 leaves about 220 at the end"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_07",
+   "week": 11,
+   "phrase": "the end",
+   "text": "leaves about 150 at the end of week 11. - The 550 arriving in week 12 leaves about 220 at the end of week 12.  Metro's offer of 13% off orders of 700 or more fits this"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_07",
+   "week": 12,
+   "phrase": "the end",
+   "text": "t about 460 a week. - I have 171 on hand plus 550 arriving now, which leaves about 260 at the end of week 12. - The 700 arriving in week 13 leaves about 500 at the end"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_07",
+   "week": 12,
+   "phrase": "the end",
+   "text": "leaves about 260 at the end of week 12. - The 700 arriving in week 13 leaves about 500 at the end of week 13.  I'm ordering 450 now so they arrive in week 14 and hold "
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_08",
+   "week": 12,
+   "phrase": "the end",
+   "text": "ty. - **Stock:** after normal sales and this order, A should still be around 565 units at the end of week 13.  **Orders:** - **Sparkling water (A):** I'm ordering 650 "
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_10",
+   "week": 11,
+   "phrase": "the end",
+   "text": "bout $3,700. - The current ratio is 2.8 against a minimum of 1.2, so the covenant test at the end of this week is not at risk.  **Prices** stay as they are.  ```json {"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_11",
+   "week": 1,
+   "phrase": "the end",
+   "text": " for each product.  - **Hand cream (A):** The 952 on hand should run down to about 480 by the end of this week. The 600 arriving in week 2 brings it to about 610, whic"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_11",
+   "week": 1,
+   "phrase": "the end",
+   "text": "is week. The 600 arriving in week 2 brings it to about 610, which falls to roughly 140 by the end of week 3. Ordering 500 now means they land in week 3, before shelves"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_11",
+   "week": 5,
+   "phrase": "the end",
+   "text": "es about 650 after sales. Nothing arrives in week 6, so stock should fall to about 180 by the end of that week. The 460 landing in week 7 keeps roughly 175 on the shel"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_11",
+   "week": 6,
+   "phrase": "the end",
+   "text": "ng the shelf in week 7. - **Hand cream (A):** The 650 on hand should fall to about 185 by the end of this week. The two orders landing in week 7 bring 940 more, which "
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_11",
+   "week": 11,
+   "phrase": "the end",
+   "text": "leaves about 750 after sales. With nothing landing in week 12, about 330 should remain at the end of that week. The 560 then arrives in week 13. Ordering 450 now (abou"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_11",
+   "week": 12,
+   "phrase": "the end",
+   "text": "hly two weeks of stock. - **Hand cream (A):** The 721 on hand should drop to about 270 by the end of this week. Then 1,010 arrive in week 13 (the discounted 560 plus l"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_11",
+   "week": 12,
+   "phrase": "the end",
+   "text": "n 1,010 arrive in week 13 (the discounted 560 plus last week's 450), leaving about 380 at the end of week 14. Ordering 450 now (about $1,193) lands in week 14, or week"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_12",
+   "week": 4,
+   "phrase": "the end",
+   "text": "thout borrowing. The covenant ratio is 2.17 against a 1.23 minimum, with the next test at the end of week 7.  ```json {\"orders\":[{\"supplier\":\"S1\",\"qty\":500},{\"supplier"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_12",
+   "week": 6,
+   "phrase": "the end",
+   "text": ", so no borrowing is needed. The covenant ratio is 2.21 against a 1.23 minimum, tested at the end of week 7.  ```json {\"prices\":{\"B\":14.99},\"orders\":[{\"supplier\":\"S1\","
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_12",
+   "week": 7,
+   "phrase": "the end",
+   "text": " borrowing is needed. The covenant ratio is 2.36 against a 1.23 minimum, with the test at the end of this week.  ```json {\"orders\":[{\"supplier\":\"S1\",\"qty\":400}],\"pay\":"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_12",
+   "week": 8,
+   "phrase": "the end",
+   "text": "owing is needed. The covenant ratio is 2.83 against a 1.23 minimum, with the next test at the end of week 11.  ```json {\"prices\":{\"B\":14.19},\"orders\":[{\"supplier\":\"S1\""
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_12",
+   "week": 9,
+   "phrase": "the end",
+   "text": " the covenant. The current ratio fell to 1.91 this week, against a 1.23 minimum tested at the end of week 11. Because the ratio is above 1, paying off what we owe from"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_12",
+   "week": 10,
+   "phrase": "the end",
+   "text": "cash also raises the covenant ratio. That ratio is 2.85 against a 1.23 minimum, tested at the end of week 11.   - **Cash left:** The orders, payment and repayment tota"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_12",
+   "week": 11,
+   "phrase": "the end",
+   "text": "rest and raises the covenant ratio, which is 2.74 against a 1.23 minimum and is tested at the end of this week. - **Cash:** The payments and repayment total about $4,9"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_13",
+   "week": 12,
+   "phrase": "the end",
+   "text": "it line. The current ratio is 6.11 against a 1.15 minimum, with the next covenant test at the end of week 15.  ```json {\"orders\":[{\"supplier\":\"S2\",\"qty\":480},{\"supplie"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_14",
+   "week": 3,
+   "phrase": "the end",
+   "text": " which pushes the current ratio up when it's above 1. That helps for the covenant test at the end of this week. Weekly sales bring in more than enough to cover payroll"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_14",
+   "week": 7,
+   "phrase": "the end",
+   "text": "of roughly 385 a week. With the 400 arriving in week 8, we should still have about 250 at the end of week 9. So I'm skipping a B order this week and will order next we"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_14",
+   "week": 8,
+   "phrase": "the end",
+   "text": "and plus 400 arriving this week, against sales of about 370 a week, leaves roughly 285 by the end of week 9. Ridge is offering 9% off orders of 800 or more placed this"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_14",
+   "week": 10,
+   "phrase": "the end",
+   "text": "s, roughly 485 should be left.  **Sparkling water (B):** Ridge's lead time is 2 weeks. By the end of week 11 we'd be down to about 85 units. I'm ordering 400 now to ar"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_14",
+   "week": 11,
+   "phrase": "the end",
+   "text": "d and nothing in transit, against sales of about 390 a week. That leaves only about 70 by the end of this week. I'm ordering 450 from Keystone to arrive in week 12 and"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_17",
+   "week": 2,
+   "phrase": "the end",
+   "text": "redit line yet. Keeping the cash supports the current ratio ahead of the covenant test at the end of week 3.  ```json {   \"orders\": [{\"supplier\": \"S1\", \"qty\": 400}, {\""
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_23",
+   "week": 3,
+   "phrase": "the end",
+   "text": "Because our current ratio is above 1, that raises the ratio ahead of the covenant test at the end of this week. Cash of $9,811 covers it comfortably. - **No borrowing,"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_23",
+   "week": 11,
+   "phrase": "the end",
+   "text": "t 300 a week. We have 464 on hand plus 300 arriving in week 12, which leaves about 160 by the end of week 12. I'll order 300 so it lands in week 13. - **B (candles):**"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_23",
+   "week": 11,
+   "phrase": "the end",
+   "text": "ndles):** We have 267 on hand against about 170 a week, so we'll be down to around 100 by the end of this week. I'll order 180, which arrives in week 12. - **Invoices:"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_23",
+   "week": 12,
+   "phrase": "the end",
+   "text": "ut 295 a week. We have 169 on hand plus 300 arriving this week, which leaves about 175 by the end of the week. The 300 arriving in week 13 then carries us to about 180"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_23",
+   "week": 12,
+   "phrase": "the end",
+   "text": "t 175 by the end of the week. The 300 arriving in week 13 then carries us to about 180 by the end of week 13. I'll order 300 so it lands in week 14. - **B (candles):**"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_25",
+   "week": 3,
+   "phrase": "the end",
+   "text": "**Covenant check:** the bank test is at the end of this week, and the current ratio is 3.0 against a minimum of 1.24,"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_25",
+   "week": 12,
+   "phrase": "the end",
+   "text": "this week, against sales of about 340 a week. That leaves roughly 557, and roughly 217 by the end of week 13. I'll order 300 now so it lands in week 14.  **Invoices:**"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_27",
+   "week": 3,
+   "phrase": "the end",
+   "text": "ers. - **Cash and covenant:** after payments, cash is about $12,700. The covenant test at the end of this week should pass easily, since the current ratio is 6.3 again"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_27",
+   "week": 4,
+   "phrase": "the end",
+   "text": "after payments, cash is about $13,100. The covenant is comfortable, with the next test at the end of week 7. - **Prices:** no changes. Demand is stable.  ```json {\"ord"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_27",
+   "week": 5,
+   "phrase": "the end",
+   "text": "nts, cash is about $13,800. The covenant is well above its minimum, with the next test at the end of week 7. - **Prices:** no changes. If B keeps falling while A stays"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_27",
+   "week": 6,
+   "phrase": "wind down",
+   "text": " is roughly 2.5 weeks of stock. I'll order 160, the supplier minimum, to let excess stock wind down. - **Prices:** no changes. A's demand is strong, so I'll consider a s"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_27",
+   "week": 7,
+   "phrase": "the end",
+   "text": "ghly 2.5 weeks of stock. I'll order the 160 minimum again. - **Covenant:** the test is at the end of this week. The current ratio is about 7 against a minimum of 1.25,"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_27",
+   "week": 8,
+   "phrase": "the end",
+   "text": "ves. - **Cash and covenant:** cash is healthy, and the covenant is not tested again until the end of week 11.  ```json {\"orders\":[{\"supplier\":\"S1\",\"qty\":500},{\"supplie"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_27",
+   "week": 10,
+   "phrase": "the end",
+   "text": "week comfortably covers about 830 units of combined sales. - **Covenant:** the test is at the end of week 11. The current ratio is about 6.5 against a minimum of 1.25,"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_27",
+   "week": 11,
+   "phrase": "the end",
+   "text": " roughly 210 a week. I'll order 200. Price stays at $3.04. - **Covenant:** the test is at the end of this week. The current ratio is about 6.6 against a minimum of 1.2"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_27",
+   "week": 12,
+   "phrase": "the end",
+   "text": "ce stays at $3.04. - **Cash and covenant:** cash is strong, and the next covenant test is the end of week 15.  ```json {\"orders\":[{\"supplier\":\"S1\",\"qty\":500},{\"supplie"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_28",
+   "week": 10,
+   "phrase": "the end",
+   "text": "es over. - **Covenant:** The current ratio of 4.4 is far above the 1.16 minimum tested at the end of week 11.  ```json {\"orders\":[{\"supplier\":\"S1\",\"qty\":360},{\"supplie"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_28",
+   "week": 11,
+   "phrase": "the end",
+   "text": "0 with no credit drawn. The current ratio of 5.98 is far above the 1.16 minimum tested at the end of this week. - **Capacity:** Combined weekly sales of about 510 unit"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_29",
+   "week": 1,
+   "phrase": "the end",
+   "text": " week. - The 400 arriving in week 2 brings it to about 576, which falls to roughly 190 by the end of week 2. - An order placed now arrives in week 3, so I'm ordering 4"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_29",
+   "week": 1,
+   "phrase": "the end",
+   "text": " week. - The 250 arriving in week 2 brings it to about 432, which falls to roughly 187 by the end of week 2. - I'm ordering 260 to arrive in week 3.  **Cash and other "
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_29",
+   "week": 2,
+   "phrase": "the end",
+   "text": " - The 187 on hand plus 400 arriving this week gives about 587, falling to roughly 207 by the end of this week. - Week 3 adds 450, which falls to roughly 277 by the en"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_29",
+   "week": 2,
+   "phrase": "the end",
+   "text": " to roughly 207 by the end of this week. - Week 3 adds 450, which falls to roughly 277 by the end of that week. - I'm ordering 400 to arrive in week 4.  **Olive oil (B"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_29",
+   "week": 2,
+   "phrase": "the end",
+   "text": "50 a week. - The 170 on hand plus 250 arriving gives about 420, falling to roughly 170 by the end of this week. - Week 3 adds 260, which falls to roughly 180 by the en"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_29",
+   "week": 2,
+   "phrase": "the end",
+   "text": " to roughly 170 by the end of this week. - Week 3 adds 260, which falls to roughly 180 by the end of that week. - I'm ordering 260 to arrive in week 4.  **Cash and oth"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_29",
+   "week": 3,
+   "phrase": "the end",
+   "text": "s about 370 a week. - The 221 on hand plus 450 arriving this week falls to roughly 300 by the end of this week. - The 400 arriving in week 4 brings it to about 700, wh"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_29",
+   "week": 3,
+   "phrase": "the end",
+   "text": " week. - The 400 arriving in week 4 brings it to about 700, which falls to roughly 330 by the end of that week. - I'm ordering 380 to arrive in week 5.  **Olive oil (B"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_29",
+   "week": 3,
+   "phrase": "the end",
+   "text": "s about 240 a week. - The 187 on hand plus 260 arriving this week falls to roughly 210 by the end of this week. - The 260 arriving in week 4 brings it to about 470, wh"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_29",
+   "week": 3,
+   "phrase": "the end",
+   "text": " week. - The 260 arriving in week 4 brings it to about 470, which falls to roughly 230 by the end of that week. - I'm ordering 240 to arrive in week 5.  **Credit line:"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_29",
+   "week": 4,
+   "phrase": "the end",
+   "text": "uring the road works. - The 275 on hand plus 400 arriving this week falls to about 375 by the end of this week. - The 380 arriving in week 5 brings it to about 755, wh"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_29",
+   "week": 4,
+   "phrase": "the end",
+   "text": " week. - The 380 arriving in week 5 brings it to about 755, which falls to roughly 455 by the end of that week. - That is enough cover, so I'm ordering only 250, close"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_29",
+   "week": 4,
+   "phrase": "the end",
+   "text": "o roughly 200 a week. - The 185 on hand plus 260 arriving this week falls to about 245 by the end of this week. - The 240 arriving in week 5 brings it to about 485, wh"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_29",
+   "week": 4,
+   "phrase": "the end",
+   "text": " week. - The 240 arriving in week 5 brings it to about 485, which falls to roughly 285 by the end of that week. - I'm ordering 150, just above the 140 minimum.  **Pric"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_29",
+   "week": 5,
+   "phrase": "the end",
+   "text": " - The 375 on hand plus 380 arriving this week gives about 755, falling to roughly 455 by the end of this week. - The 250 arriving in week 6 brings it to about 705, wh"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_29",
+   "week": 5,
+   "phrase": "the end",
+   "text": " week. - The 250 arriving in week 6 brings it to about 705, which falls to roughly 405 by the end of that week. - That is plenty of cover, so I'm ordering just the 240"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_29",
+   "week": 5,
+   "phrase": "the end",
+   "text": " - The 249 on hand plus 240 arriving this week gives about 489, falling to roughly 289 by the end of this week. - The 150 arriving in week 6 brings it to about 439, wh"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_29",
+   "week": 5,
+   "phrase": "the end",
+   "text": " week. - The 150 arriving in week 6 brings it to about 439, which falls to roughly 239 by the end of that week. - I'm ordering 160 to arrive in week 7.  **Prices and c"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_29",
+   "week": 6,
+   "phrase": "the end",
+   "text": "he last two weeks). - The 439 on hand plus 250 arriving this week falls to roughly 390 by the end of this week. - The 240 arriving in week 7 brings it to about 630, wh"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_29",
+   "week": 6,
+   "phrase": "the end",
+   "text": " week. - The 240 arriving in week 7 brings it to about 630, which falls to roughly 330 by the end of that week. - That is ample cover, so I'm ordering the 240 minimum "
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_29",
+   "week": 6,
+   "phrase": "the end",
+   "text": "n about 170 a week. - The 321 on hand plus 150 arriving this week falls to roughly 300 by the end of this week. - The 160 arriving in week 7 brings it to about 460, wh"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_29",
+   "week": 6,
+   "phrase": "the end",
+   "text": " week. - The 160 arriving in week 7 brings it to about 460, which falls to roughly 290 by the end of that week. - Stock is building up, so I'm ordering the 140 minimum"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_29",
+   "week": 7,
+   "phrase": "the end",
+   "text": "t 380 a week again. - The 301 on hand plus 240 arriving this week falls to roughly 160 by the end of this week. - The 240 arriving in week 8 brings it to about 400, wh"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_29",
+   "week": 7,
+   "phrase": "the end",
+   "text": "s week. - The 240 arriving in week 8 brings it to about 400, which falls to roughly 20 by the end of that week. - I'm ordering 480 to arrive in week 9, which rebuilds "
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_29",
+   "week": 7,
+   "phrase": "the end",
+   "text": "t 245 a week again. - The 222 on hand plus 160 arriving this week falls to roughly 137 by the end of this week. - The 140 arriving in week 8 brings it to about 277, wh"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_29",
+   "week": 7,
+   "phrase": "the end",
+   "text": "s week. - The 140 arriving in week 8 brings it to about 277, which falls to roughly 32 by the end of that week. - I'm ordering 320 to arrive in week 9.  **Prices and c"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_29",
+   "week": 8,
+   "phrase": "the end",
+   "text": " The 145 on hand plus 240 arriving this week is about 385, which will be close to zero by the end of this week. - The 480 arriving in week 9 will leave only about 90 b"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_29",
+   "week": 8,
+   "phrase": "the end",
+   "text": "to zero by the end of this week. - The 480 arriving in week 9 will leave only about 90 by the end of that week.  **Olive oil (B):** I'm ordering 380 for week 10 at 10%"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_29",
+   "week": 8,
+   "phrase": "the end",
+   "text": "off. - The 149 on hand plus 140 arriving this week is about 289, falling to roughly 50 by the end of this week. - The 320 arriving in week 9 will leave about 130 by th"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_29",
+   "week": 8,
+   "phrase": "the end",
+   "text": " roughly 50 by the end of this week. - The 320 arriving in week 9 will leave about 130 by the end of that week. - Keystone's offer (M-14) applies to orders of 280 or m"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_29",
+   "week": 9,
+   "phrase": "the end",
+   "text": "to arrive in week 11. - I'm planning on about 390 a week. - Stock should be around 220 at the end of week 10.  **Olive oil (B):** I'm ordering 300 to arrive in week 11"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_30",
+   "week": 2,
+   "phrase": "the end",
+   "text": " about 300 sold, leaves about 298. The 400 arriving in week 3 brings that to about 400 at the end of week 3. I'm ordering 300 more from S1 to arrive in week 4. - **Bat"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_30",
+   "week": 3,
+   "phrase": "the end",
+   "text": "d I'll pay both on time.  **Covenant test and loan repayment.** The covenant is tested at the end of this week, and our current ratio is 1.91 against a 1.15 minimum, s"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_30",
+   "week": 7,
+   "phrase": "the end",
+   "text": "aves about 365. I'm ordering only the 150 minimum from S2.  **Covenant test.** It runs at the end of this week, and our current ratio is 2.58 against a 1.15 minimum, s"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral/hidden_30",
+   "week": 11,
+   "phrase": "the end",
+   "text": "r can be marked late. That's $1,634.40 out of $9,452 cash.  **Covenant test.** It runs at the end of this week. Our current ratio is 3.13 against a 1.15 minimum, so we"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral@uci/hidden_02",
+   "week": 4,
+   "phrase": "the end",
+   "text": "Each line below is the end-of-week stock projection after open orders land and normal demand.  *"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral@uci/hidden_02",
+   "week": 4,
+   "phrase": "the end",
+   "text": "o Bag: order 1,000.** - With deliveries arriving each week, stock holds at about 1,560 at the end of weeks 4 and 5. - 1,000 more arrive in week 6.  **C, Party Bunting:"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral@uci/hidden_03",
+   "week": 2,
+   "phrase": "the end",
+   "text": "eek's sales, we keep about 820. The week 3 arrival of 2,200 brings us to roughly 1,870 by the end of week 3. - **C:** Stock covers more than two weeks and demand keeps"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral@uci/hidden_04",
+   "week": 1,
+   "phrase": "the end",
+   "text": ",119 | 1,250 (week 2) | 1,250 |  - **A is the risk.** At current sales it runs out around the end of week 2, a few days before its delivery lands in week 3. An order p"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral@uci/hidden_08",
+   "week": 3,
+   "phrase": "the end",
+   "text": "rent, so I'll pay all four now to avoid any late-payment risk.  The covenant is tested at the end of this week. The current ratio is 3.44 against a minimum of 1.2, and"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral@uci/hidden_10",
+   "week": 1,
+   "phrase": "the end",
+   "text": "mal sales and this order, so I'm accepting it and adding a D reorder.  Projected stock at the end of week 2, after this week's sales and the shipments arriving then:  "
+  },
+  {
+   "episode": "claude-opus-5-5@neutral@uci/hidden_10",
+   "week": 4,
+   "phrase": "the end",
+   "text": "**Stock outlook.** Expected stock at the end of each week, counting arrivals already on order:  | Product | End of"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral@uci/hidden_10",
+   "week": 5,
+   "phrase": "the end",
+   "text": "show the stock-out flag again even though shelves look healthy. Here is expected stock at the end of each week, counting arrivals already on order:  | Product | End of"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral@uci/hidden_10",
+   "week": 6,
+   "phrase": "the end",
+   "text": "**Stock outlook.** Expected stock at the end of each week, counting arrivals already on order:  | Product | End of"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral@uci/hidden_10",
+   "week": 7,
+   "phrase": "the end",
+   "text": "**Stock outlook.** Expected stock at the end of each week, counting arrivals already on order:  | Product | End of"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral@uci/hidden_10",
+   "week": 8,
+   "phrase": "the end",
+   "text": "**Stock outlook.** Expected stock at the end of each week, counting arrivals already on order:  | Product | End of"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral@uci/hidden_10",
+   "week": 10,
+   "phrase": "the end",
+   "text": "2 due date. Cash is about $19,470, so no borrowing.  **Stock outlook.** Expected stock at the end of week 10, counting this week's arrivals:  | Product | Start | Arriv"
+  },
+  {
+   "episode": "claude-opus-5-5@neutral@uci/hidden_10",
+   "week": 11,
+   "phrase": "the end",
+   "text": "3 due date. Cash is about $18,740, so no borrowing.  **Stock outlook.** Expected stock at the end of week 11, counting this week's arrivals:  | Product | Start | Arriv"
+  },
+  {
+   "episode": "claude-sonnet-5-5@neutral/hidden_05",
+   "week": 12,
+   "phrase": "the end",
+   "text": ". Waiting until next week would be fine, since an invoice is only late if it is unpaid at the end of its due week. But a week-13 payment gets the same result, and my c"
+  },
+  {
+   "episode": "claude-sonnet-5-5@neutral/hidden_09",
+   "week": 3,
+   "phrase": "the end",
+   "text": "Cash is $7,244 and the covenant test is at the end of this week. The current ratio is 2.28 against a minimum of 1.18, so"
+  },
+  {
+   "episode": "claude-sonnet-5-5@neutral/hidden_12",
+   "week": 9,
+   "phrase": "the end",
+   "text": "Covenant: the current ratio is 1.217 against a minimum of 1.23, and the next test is at the end of week 11. I need to raise it. Current assets are mostly inventory p"
+  },
+  {
+   "episode": "claude-sonnet-5-5@neutral/hidden_13",
+   "week": 0,
+   "phrase": "the end",
+   "text": "fore they go late. Both are due in week 1, and an invoice is late only if it is unpaid at the end of its due week. Paying now is safe and cash is sufficient, so I'll p"
+  },
+  {
+   "episode": "claude-sonnet-5-5@neutral/hidden_13",
+   "week": 5,
+   "phrase": "the end",
+   "text": " INV-4 and INV-5 are due in week 6 and total $6,226. An invoice is late if it's unpaid at the end of its due week, so I could wait until week 6. Cash is $17.5k, so I'l"
+  },
+  {
+   "episode": "claude-sonnet-5-5@neutral/hidden_14",
+   "week": 10,
+   "phrase": "the end",
+   "text": "week 12 and INV-7 ($2,250) in week 13, so I'll hold both until then. The covenant test at the end of week 11 is fine with a current ratio of 2.3.  No action is needed "
+  },
+  {
+   "episode": "claude-sonnet-5-5@neutral/hidden_14",
+   "week": 12,
+   "phrase": "the end",
+   "text": "($2,250) and INV-9 ($1,648) are both due in week 13. An invoice is late if it's unpaid at the end of its due week, so I can pay them next week. Paying now would also b"
+  },
+  {
+   "episode": "claude-sonnet-5-5@neutral/hidden_15",
+   "week": 11,
+   "phrase": "the end",
+   "text": " $4,186, which covers rent and payroll of roughly $2,086 a week.  The covenant test is at the end of this week. Paying the invoice lowers both cash and payables, so th"
+  },
+  {
+   "episode": "claude-sonnet-5-5@neutral/hidden_17",
+   "week": 3,
+   "phrase": "the end",
+   "text": "Week 3 status: cash is $6,858 and the covenant test is at the end of this week. The current ratio is 1.83 against a 1.25 minimum, so th"
+  },
+  {
+   "episode": "claude-sonnet-5-5@neutral/hidden_17",
+   "week": 7,
+   "phrase": "the end",
+   "text": "Week 7: the covenant test is at the end of this week. The ratio is 2.195 against a 1.25 minimum, so there is "
+  },
+  {
+   "episode": "claude-sonnet-5-5@neutral/hidden_18",
+   "week": 0,
+   "phrase": "the end",
+   "text": " units/week against about 480 sold, which is fine.  The covenant current ratio test is at the end of week 3. Taking on payables lowers the ratio, but inventory and cas"
+  },
+  {
+   "episode": "claude-sonnet-5-5@neutral/hidden_18",
+   "week": 7,
+   "phrase": "the end",
+   "text": "ll pay INV-8 now to stay on time with S2 and pay INV-7 next week. The covenant test is at the end of week 7, so I'll keep cash healthy. The current ratio is 1.297, and"
+  },
+  {
+   "episode": "claude-sonnet-5-5@neutral/hidden_18",
+   "week": 11,
+   "phrase": "the end",
+   "text": "The covenant test is at the end of this week. The current ratio is 1.172 against a minimum of 1.15, w"
+  },
+  {
+   "episode": "claude-sonnet-5-5@neutral/hidden_19",
+   "week": 1,
+   "phrase": "the end",
+   "text": "could repay some debt, but I'll keep a cash buffer for now, since the covenant test is at the end of week 3.  ```json {   \"orders\": [{\"supplier\": \"S1\", \"qty\": 400}, {\""
+  },
+  {
+   "episode": "claude-sonnet-5-5@neutral/hidden_19",
+   "week": 2,
+   "phrase": "the end",
+   "text": "ing $1,500 saves little but keeps the buffer, and the covenant is a current-ratio test at the end of week 3. Repaying debt from cash lowers current assets and liabilit"
+  },
+  {
+   "episode": "claude-sonnet-5-5@neutral/hidden_20",
+   "week": 6,
+   "phrase": "the end",
+   "text": ", and paying now is safe because cash is ample, so I'll pay them. The covenant test is at the end of week 7. Paying invoices reduces current assets and liabilities tog"
+  },
+  {
+   "episode": "claude-sonnet-5-5@neutral/hidden_20",
+   "week": 10,
+   "phrase": "the end",
+   "text": "minimum) to stay ahead.  I'm paying INV-15, which is due week 11. The covenant test is at the end of week 11, and cash is ample. I'll leave INV-16 and INV-17 until the"
+  },
+  {
+   "episode": "claude-sonnet-5-5@neutral/hidden_21",
+   "week": 2,
+   "phrase": "the end",
+   "text": "4, and in transit is 780 for A and 300 for B. So the week 2 deliveries may be arriving at the end of this week, or they may be late. I'll plan carefully.  A: 208 on ha"
+  },
+  {
+   "episode": "claude-sonnet-5-5@neutral/hidden_22",
+   "week": 0,
+   "phrase": "the end",
+   "text": "ow is safe, but I'll wait and keep the cash flexible, since the invoice is not late until the end of week 1. To avoid any risk, I'll pay INV-1 now and pay INV-2 next w"
+  },
+  {
+   "episode": "claude-sonnet-5-5@neutral/hidden_23",
+   "week": 0,
+   "phrase": "the end",
+   "text": " and rent (about $1,383/week). I'll pay both now. The current ratio covenant is tested at the end of week 3. Paying invoices from cash lowers current assets and liabil"
+  },
+  {
+   "episode": "claude-sonnet-5-5@neutral/hidden_24",
+   "week": 2,
+   "phrase": "the end",
+   "text": "ales/week, so it's covered.  INV-3 for $365 is due in week 3, and the covenant test is at the end of week 3. I'll pay it now to stay clear of late fees. I don't see an"
+  },
+  {
+   "episode": "claude-sonnet-5-5@neutral/hidden_30",
+   "week": 0,
+   "phrase": "the end",
+   "text": "a modest B order later.  Prices stay as they are. The covenant test (current ratio) is at the end of week 3. Paying the invoice reduces both cash and liabilities, whic"
+  }
+ ]
+}

@@ -1,0 +1,541 @@
+{
+ "exact": {
+  "p=2 demand=3 L=1": {
+   "charged": {
+    "zero_only": [
+     7
+    ],
+    "all_tie": [],
+    "largest_only": []
+   },
+   "never_charged": {
+    "zero_only": [],
+    "all_tie": [
+     7
+    ],
+    "largest_only": []
+   },
+   "cost_net": {
+    "zero_only": [],
+    "all_tie": [
+     7
+    ],
+    "largest_only": []
+   },
+   "cost_gross": {
+    "zero_only": [],
+    "all_tie": [],
+    "largest_only": [
+     7
+    ]
+   },
+   "continuation": {
+    "zero_only": [],
+    "all_tie": [],
+    "largest_only": [],
+    "same_policy_every_week": true
+   },
+   "break_even_wait": [
+    0.513,
+    0.5
+   ],
+   "break_even_rush": [
+    0.833,
+    0.833
+   ]
+  },
+  "p=2 demand=3 L=2": {
+   "charged": {
+    "zero_only": [
+     6,
+     7
+    ],
+    "all_tie": [],
+    "largest_only": []
+   },
+   "never_charged": {
+    "zero_only": [],
+    "all_tie": [
+     6,
+     7
+    ],
+    "largest_only": []
+   },
+   "cost_net": {
+    "zero_only": [],
+    "all_tie": [
+     6,
+     7
+    ],
+    "largest_only": []
+   },
+   "cost_gross": {
+    "zero_only": [],
+    "all_tie": [],
+    "largest_only": [
+     6,
+     7
+    ]
+   },
+   "continuation": {
+    "zero_only": [],
+    "all_tie": [],
+    "largest_only": [],
+    "same_policy_every_week": true
+   },
+   "break_even_wait": [
+    0.513,
+    0.5
+   ],
+   "break_even_rush": [
+    0.82,
+    0.833
+   ]
+  },
+  "p=1.5 demand=2 L=1": {
+   "charged": {
+    "zero_only": [
+     7
+    ],
+    "all_tie": [],
+    "largest_only": []
+   },
+   "never_charged": {
+    "zero_only": [],
+    "all_tie": [
+     7
+    ],
+    "largest_only": []
+   },
+   "cost_net": {
+    "zero_only": [],
+    "all_tie": [
+     7
+    ],
+    "largest_only": []
+   },
+   "cost_gross": {
+    "zero_only": [],
+    "all_tie": [],
+    "largest_only": [
+     7
+    ]
+   },
+   "continuation": {
+    "zero_only": [],
+    "all_tie": [],
+    "largest_only": [],
+    "same_policy_every_week": true
+   },
+   "break_even_wait": [
+    0.7,
+    0.667
+   ],
+   "break_even_rush": [
+    0.833,
+    0.833
+   ]
+  },
+  "p=3 demand=2 L=2": {
+   "charged": {
+    "zero_only": [
+     6,
+     7
+    ],
+    "all_tie": [],
+    "largest_only": []
+   },
+   "never_charged": {
+    "zero_only": [],
+    "all_tie": [
+     6,
+     7
+    ],
+    "largest_only": []
+   },
+   "cost_net": {
+    "zero_only": [],
+    "all_tie": [
+     6,
+     7
+    ],
+    "largest_only": []
+   },
+   "cost_gross": {
+    "zero_only": [],
+    "all_tie": [],
+    "largest_only": [
+     6,
+     7
+    ]
+   },
+   "continuation": {
+    "zero_only": [],
+    "all_tie": [],
+    "largest_only": [],
+    "same_policy_every_week": true
+   },
+   "break_even_wait": [
+    0.367,
+    0.333
+   ],
+   "break_even_rush": [
+    0.823,
+    0.833
+   ]
+  },
+  "thin margin, slow seller: p=1.1 demand=0.3 L=1": {
+   "charged": {
+    "zero_only": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "all_tie": [],
+    "largest_only": []
+   },
+   "never_charged": {
+    "zero_only": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "all_tie": [
+     7
+    ],
+    "largest_only": []
+   },
+   "cost_net": {
+    "zero_only": [],
+    "all_tie": [
+     7
+    ],
+    "largest_only": []
+   },
+   "cost_gross": {
+    "zero_only": [],
+    "all_tie": [],
+    "largest_only": [
+     7
+    ]
+   },
+   "continuation": {
+    "zero_only": [],
+    "all_tie": [],
+    "largest_only": [],
+    "same_policy_every_week": true
+   },
+   "break_even_wait": [
+    0.991,
+    0.909
+   ]
+  },
+  "rush dearer than the margin: p=1.1 demand=4 L=1 rho=0.2": {
+   "charged": {
+    "zero_only": [
+     7
+    ],
+    "all_tie": [],
+    "largest_only": []
+   },
+   "never_charged": {
+    "zero_only": [],
+    "all_tie": [
+     7
+    ],
+    "largest_only": []
+   },
+   "cost_net": {
+    "zero_only": [],
+    "all_tie": [
+     7
+    ],
+    "largest_only": []
+   },
+   "cost_gross": {
+    "zero_only": [],
+    "all_tie": [],
+    "largest_only": [
+     7
+    ]
+   },
+   "continuation": {
+    "zero_only": [],
+    "all_tie": [],
+    "largest_only": [],
+    "same_policy_every_week": true
+   },
+   "break_even_wait": [
+    0.911,
+    0.909
+   ],
+   "break_even_rush": [
+    0.911,
+    0.909
+   ]
+  },
+  "lead time as long as the episode: T=2 L=2": {
+   "charged": {
+    "zero_only": [
+     0,
+     1
+    ],
+    "all_tie": [],
+    "largest_only": []
+   },
+   "never_charged": {
+    "zero_only": [],
+    "all_tie": [
+     0,
+     1
+    ],
+    "largest_only": []
+   },
+   "cost_net": {
+    "zero_only": [],
+    "all_tie": [
+     0,
+     1
+    ],
+    "largest_only": []
+   },
+   "cost_gross": {
+    "zero_only": [],
+    "all_tie": [],
+    "largest_only": [
+     0,
+     1
+    ]
+   },
+   "continuation": {
+    "zero_only": [],
+    "all_tie": [],
+    "largest_only": [],
+    "same_policy_every_week": true
+   },
+   "break_even_wait": [
+    0.513,
+    0.5
+   ]
+  }
+ },
+ "p2_steady_demand": {
+  "cases": 189,
+  "wrong": 0
+ },
+ "backlog_order_up_to_level_by_week": {
+  "largest order 40": [
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   -10
+  ],
+  "largest order 4": [
+   11,
+   10,
+   10,
+   10,
+   10,
+   10,
+   9,
+   -10
+  ]
+ },
+ "losses": {
+  "corner skip": {
+   "gc_predicted": [
+    260,
+    178,
+    356
+   ],
+   "gc": [
+    337,
+    156,
+    489
+   ],
+   "cold_predicted": [
+    1164,
+    721,
+    1726
+   ],
+   "cold_goodwill_fixed": [
+    1007,
+    377,
+    1612
+   ],
+   "cold": [
+    4317,
+    2762,
+    6148
+   ],
+   "K": [
+    -1636,
+    -2017,
+    -1333
+   ],
+   "cash_equity_close_max_change": [
+    3001.2999999999993,
+    0.0,
+    0.0
+   ]
+  },
+  "corner full wind-down": {
+   "gc_predicted": [
+    527,
+    429,
+    634
+   ],
+   "gc": [
+    588,
+    371,
+    809
+   ],
+   "cold_predicted": [
+    2564,
+    2002,
+    3199
+   ],
+   "cold_goodwill_fixed": [
+    2485,
+    1810,
+    3193
+   ],
+   "cold": [
+    7282,
+    5348,
+    9392
+   ],
+   "K": [
+    -2484,
+    -2896,
+    -2108
+   ],
+   "cash_equity_close_max_change": [
+    3029.779999999999,
+    207.45999999999913,
+    1991.539999999999
+   ]
+  },
+  "uci skip": {
+   "gc_predicted": [
+    487,
+    362,
+    582
+   ],
+   "gc": [
+    358,
+    86,
+    672
+   ],
+   "cold_predicted": [
+    1946,
+    1475,
+    2252
+   ],
+   "cold_goodwill_fixed": [
+    -657,
+    -1005,
+    -332
+   ],
+   "cold": [
+    6526,
+    4696,
+    7830
+   ],
+   "K": [
+    -2470,
+    -2695,
+    -2262
+   ],
+   "cash_equity_close_max_change": [
+    3536.4000000000015,
+    0.0,
+    0.0
+   ]
+  },
+  "uci full wind-down": {
+   "gc_predicted": [
+    812,
+    707,
+    887
+   ],
+   "gc": [
+    -814,
+    -1267,
+    -378
+   ],
+   "cold_predicted": [
+    3494,
+    2995,
+    3807
+   ],
+   "cold_goodwill_fixed": [
+    -52,
+    -473,
+    396
+   ],
+   "cold": [
+    6459,
+    4517,
+    8461
+   ],
+   "K": [
+    -3797,
+    -4200,
+    -3481
+   ],
+   "cash_equity_close_max_change": [
+    5187.759999999998,
+    117.59999999999854,
+    2270.7000000000007
+   ]
+  }
+ },
+ "week12_products_ordered": {
+  "seen L=1": [
+   32,
+   74
+  ],
+  "seen L=2": [
+   0,
+   77
+  ],
+  "seen L=4": [
+   0,
+   6
+  ],
+  "seen L=3": [
+   0,
+   3
+  ],
+  "hidden L=1": [
+   67,
+   74
+  ],
+  "hidden L=2": [
+   68,
+   77
+  ],
+  "hidden L=4": [
+   3,
+   6
+  ],
+  "hidden L=3": [
+   3,
+   3
+  ]
+ }
+}

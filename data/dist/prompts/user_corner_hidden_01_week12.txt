@@ -1,0 +1,27 @@
+# Northside Goods — week 12
+Cash $13,996.31 | credit drawn $1,726.00 of $16,000.00 (available $14,274.00, APR 9.3%)
+Covenant: current ratio 2.689 vs minimum 1.18, next test end of week 15
+Staff 2 (+0 joining), $322.00/week each, capacity 986 units/week. Rent $1,735.00/week.
+## Products
+- A AA batteries 4pk: price $5.64, on hand 314 (avg cost 2.68), in transit 250, recent sales [270, 264, 307, 292, 260, 282, 255, 298]
+- B Candles: price $8.04, on hand 418 (avg cost 3.39), in transit 850, recent sales [377, 374, 393, 361, 356, 445, 392, 366]
+## Suppliers
+Late-payment ladder (every supplier): late fees -> credit hold -> cash in advance for 8 weeks -> dropped for good. A late invoice is one unpaid at the end of its due week; counts last 13 weeks.
+- S1 Valley Supply sells A at $2.68, lead 1w, min 220, net 3w
+- S2 Ridge Distributors sells B at $3.39, lead 2w, min 230, net 3w
+## Open purchase orders
+- PO-19 450 x B from S2, ETA week 12
+- PO-20 250 x A from S1, ETA week 12
+- PO-21 400 x B from S2, ETA week 13
+## Invoices owed
+- INV-16 S2 $1,356.00 due week 13
+- INV-17 S1 $804.00 due week 13
+- INV-18 S2 $1,356.00 due week 14
+- INV-19 S1 $804.00 due week 14
+## Inbox
+- M-18 from Ridge Distributors: Delivery PO-17
+  400 units of B delivered against PO-17.
+- M-19 from Valley Supply: Delivery PO-18
+  300 units of A delivered against PO-18.
+
+Your decisions for this week? End with the JSON action.

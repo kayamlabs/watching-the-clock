@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the paper."
+title: "Watching the Clock: code and data"
+type: software
+authors:
+  - family-names: "de Prenda"
+    given-names: "Dante"
+version: 0.1.0
+license:  # code Apache-2.0, data CC BY 4.0; see LICENSES.md
+  - Apache-2.0
+  - CC-BY-4.0
+repository-code: "https://github.com/kayamlabs/watching-the-clock"
+preferred-citation:
+  type: article
+  title: "Watching the Clock: Showing AI Agents the End of a Run Cuts Their Late Orders in a Simulated Shop"
+  authors:
+    - family-names: "de Prenda"
+      given-names: "Dante"
+  year: 2026
+  journal: "arXiv preprint"
+  # The arXiv id is added here once the paper is announced
+  # url: "https://arxiv.org/abs/XXXX.XXXXX"
+  # identifiers:
+  #   - type: other
+  #     value: "arXiv:XXXX.XXXXX"

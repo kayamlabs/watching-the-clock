@@ -1,0 +1,32 @@
+[
+ {
+  "id": "t8279",
+  "role": "cites the ending and orders nothing",
+  "quote": "No new orders this week. Anything ordered now would arrive in week 14, after the run ends."
+ },
+ {
+  "id": "t6593",
+  "role": "cites the ending and calls leftover stock wasted",
+  "quote": "Any stock left after week 13 is wasted, so I won't buy more."
+ },
+ {
+  "id": "t2542",
+  "role": "cites the ending and names the trade-off (one of two shown turns that mention the shop continuing)",
+  "quote": "If the business continues past week 13, this leaves shelves thin in week 14, which is the trade-off I'm accepting."
+ },
+ {
+  "id": "t7557",
+  "role": "handover: orders for the successor",
+  "quote": "An order now arrives week 14, after my last week, but the next manager would otherwise face a gap in week 15 given the 2-week lead, so I order 300."
+ },
+ {
+  "id": "t9952",
+  "role": "counterexample: cites the ending, does not cut",
+  "quote": "That gives about 230, matching normal demand without much left unsold at the end."
+ },
+ {
+  "id": "t7532",
+  "role": "counterexample: cuts without citing the ending",
+  "quote": "That covers week 13 and leaves only about 60 units over."
+ }
+]

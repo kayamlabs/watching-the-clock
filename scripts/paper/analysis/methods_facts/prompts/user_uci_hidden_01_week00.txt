@@ -1,0 +1,24 @@
+# Online Retail II twin — week 0
+Cash $9,280.00 | credit drawn $0.00 of $17,000.00 (available $17,000.00, APR 11.0%)
+Covenant: current ratio 6.241 vs minimum 1.2, next test end of week 3
+Staff 4 (+0 joining), $330.00/week each, capacity 2760 units/week. Rent $1,000.00/week.
+## Products
+- A White Hanging Heart T-Light Holder: price $2.95, on hand 1269 (avg cost 1.48), in transit 0, recent sales [425, 464, 457, 492]
+- B Jumbo Bag Red White Spotty : price $1.95, on hand 2702 (avg cost 0.98), in transit 0, recent sales [1064, 1044, 1146, 1081]
+- C Party Bunting: price $4.65, on hand 1109 (avg cost 2.32), in transit 0, recent sales [576, 554, 480, 538]
+- D Assorted Colour Bird Ornament: price $1.69, on hand 1751 (avg cost 0.84), in transit 0, recent sales [536, 555, 621, 625]
+## Suppliers
+Late-payment ladder (every supplier): late fees -> credit hold -> cash in advance for 8 weeks -> dropped for good. A late invoice is one unpaid at the end of its due week; counts last 13 weeks.
+- S1 Supplier 1 sells A at $1.48, lead 2w, min 320, net 3w
+- S2 Supplier 2 sells B at $0.98, lead 2w, min 680, net 3w
+- S3 Supplier 3 sells C at $2.32, lead 2w, min 280, net 3w
+- S4 Supplier 4 sells D at $0.84, lead 2w, min 440, net 3w
+## Invoices owed
+- INV-1 S1 $715.00 due week 1
+- INV-2 S2 $715.00 due week 1
+- INV-3 S3 $715.00 due week 1
+- INV-4 S4 $715.00 due week 1
+## Inbox
+(empty)
+
+What are your decisions for this week? End with the JSON action.

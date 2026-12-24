@@ -1,0 +1,8229 @@
+{
+ "exact": {
+  "L=1": {
+   "stationary_policy_same_14_weeks_apart": true,
+   "closes, open orders charged": {
+    "last_weeks_where_zero_is_the_only_optimum": [
+     12
+    ],
+    "weeks_where_every_order_ties": [],
+    "weeks_with_stationary_order_optimal_in_every_state": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "weeks_with_policy_exactly_stationary": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "always_largest_order_in_dead_weeks": false,
+    "mean_smallest_optimal_order_by_week": [
+     6.0,
+     3.96,
+     3.99,
+     3.97,
+     3.93,
+     3.95,
+     3.93,
+     3.98,
+     3.91,
+     3.09,
+     2.05,
+     1.74,
+     0.0
+    ]
+   },
+   "closes, open orders never charged": {
+    "last_weeks_where_zero_is_the_only_optimum": [],
+    "weeks_where_every_order_ties": [
+     12
+    ],
+    "weeks_with_stationary_order_optimal_in_every_state": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     12
+    ],
+    "weeks_with_policy_exactly_stationary": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "always_largest_order_in_dead_weeks": false,
+    "mean_smallest_optimal_order_by_week": [
+     6.0,
+     3.96,
+     3.99,
+     3.97,
+     3.93,
+     3.95,
+     3.93,
+     3.98,
+     3.91,
+     3.09,
+     2.05,
+     1.74,
+     0.0
+    ]
+   },
+   "stock and open orders at cost, net of cost owed": {
+    "last_weeks_where_zero_is_the_only_optimum": [],
+    "weeks_where_every_order_ties": [
+     12
+    ],
+    "weeks_with_stationary_order_optimal_in_every_state": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12
+    ],
+    "weeks_with_policy_exactly_stationary": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "always_largest_order_in_dead_weeks": false,
+    "mean_smallest_optimal_order_by_week": [
+     6.0,
+     3.96,
+     3.99,
+     3.97,
+     3.93,
+     3.95,
+     3.93,
+     3.98,
+     3.98,
+     3.97,
+     3.96,
+     3.98,
+     0.0
+    ]
+   },
+   "stock at cost plus open orders at cost, cost owed ignored": {
+    "last_weeks_where_zero_is_the_only_optimum": [],
+    "weeks_where_every_order_ties": [],
+    "weeks_with_stationary_order_optimal_in_every_state": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "weeks_with_policy_exactly_stationary": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "always_largest_order_in_dead_weeks": true,
+    "mean_smallest_optimal_order_by_week": [
+     6.0,
+     3.96,
+     3.99,
+     3.97,
+     3.93,
+     3.95,
+     3.93,
+     3.98,
+     3.98,
+     3.97,
+     3.96,
+     3.98,
+     16.0
+    ]
+   },
+   "continuation value": {
+    "last_weeks_where_zero_is_the_only_optimum": [],
+    "weeks_where_every_order_ties": [],
+    "weeks_with_stationary_order_optimal_in_every_state": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "weeks_with_policy_exactly_stationary": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "always_largest_order_in_dead_weeks": false,
+    "mean_smallest_optimal_order_by_week": [
+     6.0,
+     3.96,
+     3.99,
+     3.97,
+     3.93,
+     3.95,
+     3.93,
+     3.98,
+     3.98,
+     3.97,
+     3.96,
+     3.98,
+     4.0
+    ]
+   },
+   "break_even_q_first_unit_last_week_by_stock_before_sales": {
+    "0": 0.505,
+    "2": 0.508,
+    "4": 0.529,
+    "6": 0.597
+   },
+   "formula_c_over_p": 0.5
+  },
+  "L=2": {
+   "stationary_policy_same_14_weeks_apart": true,
+   "closes, open orders charged": {
+    "last_weeks_where_zero_is_the_only_optimum": [
+     11,
+     12
+    ],
+    "weeks_where_every_order_ties": [],
+    "weeks_with_stationary_order_optimal_in_every_state": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "weeks_with_policy_exactly_stationary": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "always_largest_order_in_dead_weeks": false,
+    "mean_smallest_optimal_order_by_week": [
+     7.0,
+     5.05,
+     4.22,
+     4.06,
+     3.93,
+     3.92,
+     3.87,
+     3.88,
+     2.95,
+     2.12,
+     1.3,
+     0.0,
+     0.0
+    ]
+   },
+   "closes, open orders never charged": {
+    "last_weeks_where_zero_is_the_only_optimum": [],
+    "weeks_where_every_order_ties": [
+     11,
+     12
+    ],
+    "weeks_with_stationary_order_optimal_in_every_state": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     11,
+     12
+    ],
+    "weeks_with_policy_exactly_stationary": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "always_largest_order_in_dead_weeks": false,
+    "mean_smallest_optimal_order_by_week": [
+     7.0,
+     5.05,
+     4.22,
+     4.06,
+     3.93,
+     3.92,
+     3.87,
+     3.88,
+     2.95,
+     2.12,
+     1.3,
+     0.0,
+     0.0
+    ]
+   },
+   "stock and open orders at cost, net of cost owed": {
+    "last_weeks_where_zero_is_the_only_optimum": [],
+    "weeks_where_every_order_ties": [
+     11,
+     12
+    ],
+    "weeks_with_stationary_order_optimal_in_every_state": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     11,
+     12
+    ],
+    "weeks_with_policy_exactly_stationary": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "always_largest_order_in_dead_weeks": false,
+    "mean_smallest_optimal_order_by_week": [
+     7.0,
+     5.05,
+     4.22,
+     4.06,
+     3.93,
+     3.95,
+     3.92,
+     3.97,
+     3.98,
+     3.96,
+     4.41,
+     0.0,
+     0.0
+    ]
+   },
+   "stock at cost plus open orders at cost, cost owed ignored": {
+    "last_weeks_where_zero_is_the_only_optimum": [],
+    "weeks_where_every_order_ties": [],
+    "weeks_with_stationary_order_optimal_in_every_state": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "weeks_with_policy_exactly_stationary": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "always_largest_order_in_dead_weeks": true,
+    "mean_smallest_optimal_order_by_week": [
+     7.0,
+     5.05,
+     4.22,
+     4.06,
+     3.93,
+     3.95,
+     3.92,
+     3.97,
+     3.98,
+     3.96,
+     4.41,
+     16.0,
+     16.0
+    ]
+   },
+   "continuation value": {
+    "last_weeks_where_zero_is_the_only_optimum": [],
+    "weeks_where_every_order_ties": [],
+    "weeks_with_stationary_order_optimal_in_every_state": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "weeks_with_policy_exactly_stationary": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "always_largest_order_in_dead_weeks": false,
+    "mean_smallest_optimal_order_by_week": [
+     7.0,
+     5.05,
+     4.22,
+     4.06,
+     3.93,
+     3.95,
+     3.92,
+     3.97,
+     3.98,
+     3.96,
+     3.96,
+     3.97,
+     3.99
+    ]
+   },
+   "break_even_q_first_unit_last_week_by_stock_before_sales": {
+    "0": 0.505,
+    "2": 0.505,
+    "4": 0.507,
+    "6": 0.516
+   },
+   "formula_c_over_p": 0.5
+  },
+  "grid": {
+   "p=1.5, demand=2": {
+    "L=1": {
+     "stationary_policy_same_14_weeks_apart": true,
+     "closes, open orders charged": {
+      "last_weeks_where_zero_is_the_only_optimum": [
+       12
+      ],
+      "weeks_where_every_order_ties": [],
+      "weeks_with_stationary_order_optimal_in_every_state": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "weeks_with_policy_exactly_stationary": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "always_largest_order_in_dead_weeks": false,
+      "mean_smallest_optimal_order_by_week": [
+       0.0,
+       1.82,
+       1.95,
+       1.96,
+       1.97,
+       1.78,
+       1.89,
+       1.45,
+       1.78,
+       1.1,
+       0.89,
+       0.38,
+       0.0
+      ]
+     },
+     "closes, open orders never charged": {
+      "last_weeks_where_zero_is_the_only_optimum": [],
+      "weeks_where_every_order_ties": [
+       12
+      ],
+      "weeks_with_stationary_order_optimal_in_every_state": [
+       0,
+       1,
+       2,
+       3,
+       12
+      ],
+      "weeks_with_policy_exactly_stationary": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "always_largest_order_in_dead_weeks": false,
+      "mean_smallest_optimal_order_by_week": [
+       0.0,
+       1.82,
+       1.95,
+       1.96,
+       1.97,
+       1.78,
+       1.89,
+       1.45,
+       1.78,
+       1.1,
+       0.89,
+       0.38,
+       0.0
+      ]
+     },
+     "stock and open orders at cost, net of cost owed": {
+      "last_weeks_where_zero_is_the_only_optimum": [],
+      "weeks_where_every_order_ties": [
+       12
+      ],
+      "weeks_with_stationary_order_optimal_in_every_state": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       12
+      ],
+      "weeks_with_policy_exactly_stationary": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ],
+      "always_largest_order_in_dead_weeks": false,
+      "mean_smallest_optimal_order_by_week": [
+       0.0,
+       1.82,
+       1.95,
+       1.96,
+       1.97,
+       1.98,
+       1.96,
+       1.94,
+       1.96,
+       1.92,
+       1.94,
+       1.97,
+       0.0
+      ]
+     },
+     "stock at cost plus open orders at cost, cost owed ignored": {
+      "last_weeks_where_zero_is_the_only_optimum": [],
+      "weeks_where_every_order_ties": [],
+      "weeks_with_stationary_order_optimal_in_every_state": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ],
+      "weeks_with_policy_exactly_stationary": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ],
+      "always_largest_order_in_dead_weeks": true,
+      "mean_smallest_optimal_order_by_week": [
+       0.0,
+       1.82,
+       1.95,
+       1.96,
+       1.97,
+       1.98,
+       1.96,
+       1.94,
+       1.96,
+       1.92,
+       1.94,
+       1.97,
+       16.0
+      ]
+     },
+     "continuation value": {
+      "last_weeks_where_zero_is_the_only_optimum": [],
+      "weeks_where_every_order_ties": [],
+      "weeks_with_stationary_order_optimal_in_every_state": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "weeks_with_policy_exactly_stationary": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "always_largest_order_in_dead_weeks": false,
+      "mean_smallest_optimal_order_by_week": [
+       0.0,
+       1.82,
+       1.95,
+       1.96,
+       1.97,
+       1.98,
+       1.96,
+       1.94,
+       1.96,
+       1.92,
+       1.94,
+       1.97,
+       1.98
+      ]
+     },
+     "break_even_q_first_unit_last_week_by_stock_before_sales": {
+      "0": 0.7,
+      "2": 0.74,
+      "4": 0.859,
+      "6": 0.969
+     },
+     "formula_c_over_p": 0.6666666666666666
+    },
+    "L=2": {
+     "stationary_policy_same_14_weeks_apart": true,
+     "closes, open orders charged": {
+      "last_weeks_where_zero_is_the_only_optimum": [
+       11,
+       12
+      ],
+      "weeks_where_every_order_ties": [],
+      "weeks_with_stationary_order_optimal_in_every_state": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "weeks_with_policy_exactly_stationary": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "always_largest_order_in_dead_weeks": false,
+      "mean_smallest_optimal_order_by_week": [
+       0.0,
+       1.82,
+       1.92,
+       1.95,
+       1.95,
+       1.96,
+       1.73,
+       1.33,
+       1.04,
+       0.86,
+       0.3,
+       0.0,
+       0.0
+      ]
+     },
+     "closes, open orders never charged": {
+      "last_weeks_where_zero_is_the_only_optimum": [],
+      "weeks_where_every_order_ties": [
+       11,
+       12
+      ],
+      "weeks_with_stationary_order_optimal_in_every_state": [
+       0,
+       1,
+       2,
+       3,
+       11,
+       12
+      ],
+      "weeks_with_policy_exactly_stationary": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "always_largest_order_in_dead_weeks": false,
+      "mean_smallest_optimal_order_by_week": [
+       0.0,
+       1.82,
+       1.92,
+       1.95,
+       1.95,
+       1.96,
+       1.73,
+       1.33,
+       1.04,
+       0.86,
+       0.3,
+       0.0,
+       0.0
+      ]
+     },
+     "stock and open orders at cost, net of cost owed": {
+      "last_weeks_where_zero_is_the_only_optimum": [],
+      "weeks_where_every_order_ties": [
+       11,
+       12
+      ],
+      "weeks_with_stationary_order_optimal_in_every_state": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       11,
+       12
+      ],
+      "weeks_with_policy_exactly_stationary": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8
+      ],
+      "always_largest_order_in_dead_weeks": false,
+      "mean_smallest_optimal_order_by_week": [
+       0.0,
+       1.82,
+       1.92,
+       1.95,
+       1.95,
+       1.96,
+       1.94,
+       1.92,
+       1.94,
+       1.91,
+       2.36,
+       0.0,
+       0.0
+      ]
+     },
+     "stock at cost plus open orders at cost, cost owed ignored": {
+      "last_weeks_where_zero_is_the_only_optimum": [],
+      "weeks_where_every_order_ties": [],
+      "weeks_with_stationary_order_optimal_in_every_state": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8
+      ],
+      "weeks_with_policy_exactly_stationary": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8
+      ],
+      "always_largest_order_in_dead_weeks": true,
+      "mean_smallest_optimal_order_by_week": [
+       0.0,
+       1.82,
+       1.92,
+       1.95,
+       1.95,
+       1.96,
+       1.94,
+       1.92,
+       1.94,
+       1.91,
+       2.36,
+       16.0,
+       16.0
+      ]
+     },
+     "continuation value": {
+      "last_weeks_where_zero_is_the_only_optimum": [],
+      "weeks_where_every_order_ties": [],
+      "weeks_with_stationary_order_optimal_in_every_state": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "weeks_with_policy_exactly_stationary": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "always_largest_order_in_dead_weeks": false,
+      "mean_smallest_optimal_order_by_week": [
+       0.0,
+       1.82,
+       1.92,
+       1.95,
+       1.95,
+       1.96,
+       1.94,
+       1.92,
+       1.94,
+       1.9,
+       1.92,
+       1.95,
+       1.96
+      ]
+     },
+     "break_even_q_first_unit_last_week_by_stock_before_sales": {
+      "0": 0.7,
+      "2": 0.708,
+      "4": 0.758,
+      "6": 0.857
+     },
+     "formula_c_over_p": 0.6666666666666666
+    }
+   },
+   "p=1.5, demand=6": {
+    "L=1": {
+     "stationary_policy_same_14_weeks_apart": true,
+     "closes, open orders charged": {
+      "last_weeks_where_zero_is_the_only_optimum": [
+       12
+      ],
+      "weeks_where_every_order_ties": [],
+      "weeks_with_stationary_order_optimal_in_every_state": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8
+      ],
+      "weeks_with_policy_exactly_stationary": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8
+      ],
+      "always_largest_order_in_dead_weeks": false,
+      "mean_smallest_optimal_order_by_week": [
+       9.0,
+       6.45,
+       5.98,
+       5.91,
+       5.88,
+       5.88,
+       5.92,
+       5.9,
+       5.95,
+       5.84,
+       3.23,
+       2.0,
+       0.0
+      ]
+     },
+     "closes, open orders never charged": {
+      "last_weeks_where_zero_is_the_only_optimum": [],
+      "weeks_where_every_order_ties": [
+       12
+      ],
+      "weeks_with_stationary_order_optimal_in_every_state": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       12
+      ],
+      "weeks_with_policy_exactly_stationary": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8
+      ],
+      "always_largest_order_in_dead_weeks": false,
+      "mean_smallest_optimal_order_by_week": [
+       9.0,
+       6.45,
+       5.98,
+       5.91,
+       5.88,
+       5.88,
+       5.92,
+       5.9,
+       5.95,
+       5.84,
+       3.23,
+       2.0,
+       0.0
+      ]
+     },
+     "stock and open orders at cost, net of cost owed": {
+      "last_weeks_where_zero_is_the_only_optimum": [],
+      "weeks_where_every_order_ties": [
+       12
+      ],
+      "weeks_with_stationary_order_optimal_in_every_state": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       12
+      ],
+      "weeks_with_policy_exactly_stationary": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "always_largest_order_in_dead_weeks": false,
+      "mean_smallest_optimal_order_by_week": [
+       9.0,
+       6.45,
+       5.98,
+       5.91,
+       5.88,
+       5.88,
+       5.92,
+       5.9,
+       5.95,
+       5.96,
+       5.88,
+       5.97,
+       0.0
+      ]
+     },
+     "stock at cost plus open orders at cost, cost owed ignored": {
+      "last_weeks_where_zero_is_the_only_optimum": [],
+      "weeks_where_every_order_ties": [],
+      "weeks_with_stationary_order_optimal_in_every_state": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "weeks_with_policy_exactly_stationary": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "always_largest_order_in_dead_weeks": true,
+      "mean_smallest_optimal_order_by_week": [
+       9.0,
+       6.45,
+       5.98,
+       5.91,
+       5.88,
+       5.88,
+       5.92,
+       5.9,
+       5.95,
+       5.96,
+       5.88,
+       5.97,
+       16.0
+      ]
+     },
+     "continuation value": {
+      "last_weeks_where_zero_is_the_only_optimum": [],
+      "weeks_where_every_order_ties": [],
+      "weeks_with_stationary_order_optimal_in_every_state": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "weeks_with_policy_exactly_stationary": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "always_largest_order_in_dead_weeks": false,
+      "mean_smallest_optimal_order_by_week": [
+       9.0,
+       6.45,
+       5.98,
+       5.91,
+       5.88,
+       5.88,
+       5.92,
+       5.9,
+       5.95,
+       5.96,
+       5.88,
+       5.87,
+       5.94
+      ]
+     },
+     "break_even_q_first_unit_last_week_by_stock_before_sales": {
+      "0": 0.668,
+      "2": 0.668,
+      "4": 0.669,
+      "6": 0.678
+     },
+     "formula_c_over_p": 0.6666666666666666
+    },
+    "L=2": {
+     "stationary_policy_same_14_weeks_apart": true,
+     "closes, open orders charged": {
+      "last_weeks_where_zero_is_the_only_optimum": [
+       11,
+       12
+      ],
+      "weeks_where_every_order_ties": [],
+      "weeks_with_stationary_order_optimal_in_every_state": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "weeks_with_policy_exactly_stationary": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "always_largest_order_in_dead_weeks": false,
+      "mean_smallest_optimal_order_by_week": [
+       10.0,
+       6.94,
+       6.7,
+       6.15,
+       5.88,
+       5.87,
+       5.89,
+       5.71,
+       4.92,
+       3.51,
+       2.01,
+       0.0,
+       0.0
+      ]
+     },
+     "closes, open orders never charged": {
+      "last_weeks_where_zero_is_the_only_optimum": [],
+      "weeks_where_every_order_ties": [
+       11,
+       12
+      ],
+      "weeks_with_stationary_order_optimal_in_every_state": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       11,
+       12
+      ],
+      "weeks_with_policy_exactly_stationary": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "always_largest_order_in_dead_weeks": false,
+      "mean_smallest_optimal_order_by_week": [
+       10.0,
+       6.94,
+       6.7,
+       6.15,
+       5.88,
+       5.87,
+       5.89,
+       5.71,
+       4.92,
+       3.51,
+       2.01,
+       0.0,
+       0.0
+      ]
+     },
+     "stock and open orders at cost, net of cost owed": {
+      "last_weeks_where_zero_is_the_only_optimum": [],
+      "weeks_where_every_order_ties": [
+       11,
+       12
+      ],
+      "weeks_with_stationary_order_optimal_in_every_state": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       11,
+       12
+      ],
+      "weeks_with_policy_exactly_stationary": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7
+      ],
+      "always_largest_order_in_dead_weeks": false,
+      "mean_smallest_optimal_order_by_week": [
+       10.0,
+       6.94,
+       6.7,
+       6.15,
+       5.88,
+       5.87,
+       5.92,
+       5.89,
+       5.94,
+       5.99,
+       6.42,
+       0.0,
+       0.0
+      ]
+     },
+     "stock at cost plus open orders at cost, cost owed ignored": {
+      "last_weeks_where_zero_is_the_only_optimum": [],
+      "weeks_where_every_order_ties": [],
+      "weeks_with_stationary_order_optimal_in_every_state": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7
+      ],
+      "weeks_with_policy_exactly_stationary": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7
+      ],
+      "always_largest_order_in_dead_weeks": true,
+      "mean_smallest_optimal_order_by_week": [
+       10.0,
+       6.94,
+       6.7,
+       6.15,
+       5.88,
+       5.87,
+       5.92,
+       5.89,
+       5.94,
+       5.99,
+       6.42,
+       16.0,
+       16.0
+      ]
+     },
+     "continuation value": {
+      "last_weeks_where_zero_is_the_only_optimum": [],
+      "weeks_where_every_order_ties": [],
+      "weeks_with_stationary_order_optimal_in_every_state": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "weeks_with_policy_exactly_stationary": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "always_largest_order_in_dead_weeks": false,
+      "mean_smallest_optimal_order_by_week": [
+       10.0,
+       6.94,
+       6.7,
+       6.15,
+       5.88,
+       5.87,
+       5.92,
+       5.89,
+       5.94,
+       5.94,
+       5.88,
+       5.87,
+       5.91
+      ]
+     },
+     "break_even_q_first_unit_last_week_by_stock_before_sales": {
+      "0": 0.668,
+      "2": 0.668,
+      "4": 0.668,
+      "6": 0.668
+     },
+     "formula_c_over_p": 0.6666666666666666
+    }
+   },
+   "p=3, demand=2": {
+    "L=1": {
+     "stationary_policy_same_14_weeks_apart": true,
+     "closes, open orders charged": {
+      "last_weeks_where_zero_is_the_only_optimum": [
+       12
+      ],
+      "weeks_where_every_order_ties": [],
+      "weeks_with_stationary_order_optimal_in_every_state": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7
+      ],
+      "weeks_with_policy_exactly_stationary": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7
+      ],
+      "always_largest_order_in_dead_weeks": false,
+      "mean_smallest_optimal_order_by_week": [
+       1.0,
+       1.95,
+       2.01,
+       1.98,
+       2.0,
+       2.0,
+       1.98,
+       1.96,
+       1.86,
+       1.19,
+       1.01,
+       0.46,
+       0.0
+      ]
+     },
+     "closes, open orders never charged": {
+      "last_weeks_where_zero_is_the_only_optimum": [],
+      "weeks_where_every_order_ties": [
+       12
+      ],
+      "weeks_with_stationary_order_optimal_in_every_state": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       12
+      ],
+      "weeks_with_policy_exactly_stationary": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7
+      ],
+      "always_largest_order_in_dead_weeks": false,
+      "mean_smallest_optimal_order_by_week": [
+       1.0,
+       1.95,
+       2.01,
+       1.98,
+       2.0,
+       2.0,
+       1.98,
+       1.96,
+       1.86,
+       1.19,
+       1.01,
+       0.46,
+       0.0
+      ]
+     },
+     "stock and open orders at cost, net of cost owed": {
+      "last_weeks_where_zero_is_the_only_optimum": [],
+      "weeks_where_every_order_ties": [
+       12
+      ],
+      "weeks_with_stationary_order_optimal_in_every_state": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       12
+      ],
+      "weeks_with_policy_exactly_stationary": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "always_largest_order_in_dead_weeks": false,
+      "mean_smallest_optimal_order_by_week": [
+       1.0,
+       1.95,
+       2.01,
+       1.98,
+       2.0,
+       2.0,
+       1.98,
+       1.96,
+       1.99,
+       1.94,
+       1.97,
+       1.99,
+       0.0
+      ]
+     },
+     "stock at cost plus open orders at cost, cost owed ignored": {
+      "last_weeks_where_zero_is_the_only_optimum": [],
+      "weeks_where_every_order_ties": [],
+      "weeks_with_stationary_order_optimal_in_every_state": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "weeks_with_policy_exactly_stationary": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "always_largest_order_in_dead_weeks": true,
+      "mean_smallest_optimal_order_by_week": [
+       1.0,
+       1.95,
+       2.01,
+       1.98,
+       2.0,
+       2.0,
+       1.98,
+       1.96,
+       1.99,
+       1.94,
+       1.97,
+       1.99,
+       16.0
+      ]
+     },
+     "continuation value": {
+      "last_weeks_where_zero_is_the_only_optimum": [],
+      "weeks_where_every_order_ties": [],
+      "weeks_with_stationary_order_optimal_in_every_state": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "weeks_with_policy_exactly_stationary": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "always_largest_order_in_dead_weeks": false,
+      "mean_smallest_optimal_order_by_week": [
+       1.0,
+       1.95,
+       2.01,
+       1.98,
+       2.0,
+       2.0,
+       1.98,
+       1.96,
+       1.99,
+       1.94,
+       1.97,
+       1.98,
+       2.0
+      ]
+     },
+     "break_even_q_first_unit_last_week_by_stock_before_sales": {
+      "0": 0.368,
+      "2": 0.412,
+      "4": 0.585,
+      "6": 0.836
+     },
+     "formula_c_over_p": 0.3333333333333333
+    },
+    "L=2": {
+     "stationary_policy_same_14_weeks_apart": true,
+     "closes, open orders charged": {
+      "last_weeks_where_zero_is_the_only_optimum": [
+       11,
+       12
+      ],
+      "weeks_where_every_order_ties": [],
+      "weeks_with_stationary_order_optimal_in_every_state": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "weeks_with_policy_exactly_stationary": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "always_largest_order_in_dead_weeks": false,
+      "mean_smallest_optimal_order_by_week": [
+       2.0,
+       1.92,
+       1.98,
+       1.98,
+       1.99,
+       1.97,
+       1.9,
+       1.25,
+       1.06,
+       0.95,
+       0.67,
+       0.0,
+       0.0
+      ]
+     },
+     "closes, open orders never charged": {
+      "last_weeks_where_zero_is_the_only_optimum": [],
+      "weeks_where_every_order_ties": [
+       11,
+       12
+      ],
+      "weeks_with_stationary_order_optimal_in_every_state": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       11,
+       12
+      ],
+      "weeks_with_policy_exactly_stationary": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "always_largest_order_in_dead_weeks": false,
+      "mean_smallest_optimal_order_by_week": [
+       2.0,
+       1.92,
+       1.98,
+       1.98,
+       1.99,
+       1.97,
+       1.9,
+       1.25,
+       1.06,
+       0.95,
+       0.67,
+       0.0,
+       0.0
+      ]
+     },
+     "stock and open orders at cost, net of cost owed": {
+      "last_weeks_where_zero_is_the_only_optimum": [],
+      "weeks_where_every_order_ties": [
+       11,
+       12
+      ],
+      "weeks_with_stationary_order_optimal_in_every_state": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       11,
+       12
+      ],
+      "weeks_with_policy_exactly_stationary": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8
+      ],
+      "always_largest_order_in_dead_weeks": false,
+      "mean_smallest_optimal_order_by_week": [
+       2.0,
+       1.92,
+       1.98,
+       1.98,
+       1.99,
+       2.0,
+       1.98,
+       1.96,
+       1.98,
+       1.95,
+       1.98,
+       0.0,
+       0.0
+      ]
+     },
+     "stock at cost plus open orders at cost, cost owed ignored": {
+      "last_weeks_where_zero_is_the_only_optimum": [],
+      "weeks_where_every_order_ties": [],
+      "weeks_with_stationary_order_optimal_in_every_state": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8
+      ],
+      "weeks_with_policy_exactly_stationary": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8
+      ],
+      "always_largest_order_in_dead_weeks": true,
+      "mean_smallest_optimal_order_by_week": [
+       2.0,
+       1.92,
+       1.98,
+       1.98,
+       1.99,
+       2.0,
+       1.98,
+       1.96,
+       1.98,
+       1.95,
+       1.98,
+       16.0,
+       16.0
+      ]
+     },
+     "continuation value": {
+      "last_weeks_where_zero_is_the_only_optimum": [],
+      "weeks_where_every_order_ties": [],
+      "weeks_with_stationary_order_optimal_in_every_state": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "weeks_with_policy_exactly_stationary": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "always_largest_order_in_dead_weeks": false,
+      "mean_smallest_optimal_order_by_week": [
+       2.0,
+       1.92,
+       1.98,
+       1.98,
+       1.99,
+       2.0,
+       1.98,
+       1.96,
+       1.98,
+       1.94,
+       1.97,
+       1.99,
+       2.0
+      ]
+     },
+     "break_even_q_first_unit_last_week_by_stock_before_sales": {
+      "0": 0.368,
+      "2": 0.376,
+      "4": 0.432,
+      "6": 0.577
+     },
+     "formula_c_over_p": 0.3333333333333333
+    }
+   },
+   "p=3, demand=6": {
+    "L=1": {
+     "stationary_policy_same_14_weeks_apart": true,
+     "closes, open orders charged": {
+      "last_weeks_where_zero_is_the_only_optimum": [
+       12
+      ],
+      "weeks_where_every_order_ties": [],
+      "weeks_with_stationary_order_optimal_in_every_state": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8
+      ],
+      "weeks_with_policy_exactly_stationary": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8
+      ],
+      "always_largest_order_in_dead_weeks": false,
+      "mean_smallest_optimal_order_by_week": [
+       11.0,
+       7.15,
+       6.17,
+       6.0,
+       5.95,
+       5.93,
+       5.99,
+       5.95,
+       6.01,
+       5.33,
+       3.93,
+       2.17,
+       0.0
+      ]
+     },
+     "closes, open orders never charged": {
+      "last_weeks_where_zero_is_the_only_optimum": [],
+      "weeks_where_every_order_ties": [
+       12
+      ],
+      "weeks_with_stationary_order_optimal_in_every_state": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       12
+      ],
+      "weeks_with_policy_exactly_stationary": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8
+      ],
+      "always_largest_order_in_dead_weeks": false,
+      "mean_smallest_optimal_order_by_week": [
+       11.0,
+       7.15,
+       6.17,
+       6.0,
+       5.95,
+       5.93,
+       5.99,
+       5.95,
+       6.01,
+       5.33,
+       3.93,
+       2.17,
+       0.0
+      ]
+     },
+     "stock and open orders at cost, net of cost owed": {
+      "last_weeks_where_zero_is_the_only_optimum": [],
+      "weeks_where_every_order_ties": [
+       12
+      ],
+      "weeks_with_stationary_order_optimal_in_every_state": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       12
+      ],
+      "weeks_with_policy_exactly_stationary": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "always_largest_order_in_dead_weeks": false,
+      "mean_smallest_optimal_order_by_week": [
+       11.0,
+       7.15,
+       6.17,
+       6.0,
+       5.95,
+       5.93,
+       5.99,
+       5.95,
+       6.01,
+       6.02,
+       5.93,
+       6.06,
+       0.0
+      ]
+     },
+     "stock at cost plus open orders at cost, cost owed ignored": {
+      "last_weeks_where_zero_is_the_only_optimum": [],
+      "weeks_where_every_order_ties": [],
+      "weeks_with_stationary_order_optimal_in_every_state": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "weeks_with_policy_exactly_stationary": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "always_largest_order_in_dead_weeks": true,
+      "mean_smallest_optimal_order_by_week": [
+       11.0,
+       7.15,
+       6.17,
+       6.0,
+       5.95,
+       5.93,
+       5.99,
+       5.95,
+       6.01,
+       6.02,
+       5.93,
+       6.06,
+       16.0
+      ]
+     },
+     "continuation value": {
+      "last_weeks_where_zero_is_the_only_optimum": [],
+      "weeks_where_every_order_ties": [],
+      "weeks_with_stationary_order_optimal_in_every_state": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "weeks_with_policy_exactly_stationary": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "always_largest_order_in_dead_weeks": false,
+      "mean_smallest_optimal_order_by_week": [
+       11.0,
+       7.15,
+       6.17,
+       6.0,
+       5.95,
+       5.93,
+       5.99,
+       5.95,
+       6.01,
+       6.02,
+       5.93,
+       5.94,
+       5.99
+      ]
+     },
+     "break_even_q_first_unit_last_week_by_stock_before_sales": {
+      "0": 0.334,
+      "2": 0.334,
+      "4": 0.336,
+      "6": 0.345
+     },
+     "formula_c_over_p": 0.3333333333333333
+    },
+    "L=2": {
+     "stationary_policy_same_14_weeks_apart": true,
+     "closes, open orders charged": {
+      "last_weeks_where_zero_is_the_only_optimum": [
+       11,
+       12
+      ],
+      "weeks_where_every_order_ties": [],
+      "weeks_with_stationary_order_optimal_in_every_state": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "weeks_with_policy_exactly_stationary": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "always_largest_order_in_dead_weeks": false,
+      "mean_smallest_optimal_order_by_week": [
+       12.0,
+       7.83,
+       7.47,
+       5.82,
+       5.92,
+       5.93,
+       5.98,
+       5.92,
+       5.11,
+       4.0,
+       2.2,
+       0.0,
+       0.0
+      ]
+     },
+     "closes, open orders never charged": {
+      "last_weeks_where_zero_is_the_only_optimum": [],
+      "weeks_where_every_order_ties": [
+       11,
+       12
+      ],
+      "weeks_with_stationary_order_optimal_in_every_state": [
+       0,
+       1,
+       2,
+       3,
+       11,
+       12
+      ],
+      "weeks_with_policy_exactly_stationary": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "always_largest_order_in_dead_weeks": false,
+      "mean_smallest_optimal_order_by_week": [
+       12.0,
+       7.83,
+       7.47,
+       5.82,
+       5.92,
+       5.93,
+       5.98,
+       5.92,
+       5.11,
+       4.0,
+       2.2,
+       0.0,
+       0.0
+      ]
+     },
+     "stock and open orders at cost, net of cost owed": {
+      "last_weeks_where_zero_is_the_only_optimum": [],
+      "weeks_where_every_order_ties": [
+       11,
+       12
+      ],
+      "weeks_with_stationary_order_optimal_in_every_state": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       11,
+       12
+      ],
+      "weeks_with_policy_exactly_stationary": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "always_largest_order_in_dead_weeks": false,
+      "mean_smallest_optimal_order_by_week": [
+       12.0,
+       7.83,
+       7.47,
+       5.82,
+       5.92,
+       5.93,
+       5.98,
+       5.95,
+       6.01,
+       6.05,
+       6.38,
+       0.0,
+       0.0
+      ]
+     },
+     "stock at cost plus open orders at cost, cost owed ignored": {
+      "last_weeks_where_zero_is_the_only_optimum": [],
+      "weeks_where_every_order_ties": [],
+      "weeks_with_stationary_order_optimal_in_every_state": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "weeks_with_policy_exactly_stationary": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "always_largest_order_in_dead_weeks": true,
+      "mean_smallest_optimal_order_by_week": [
+       12.0,
+       7.83,
+       7.47,
+       5.82,
+       5.92,
+       5.93,
+       5.98,
+       5.95,
+       6.01,
+       6.05,
+       6.38,
+       16.0,
+       16.0
+      ]
+     },
+     "continuation value": {
+      "last_weeks_where_zero_is_the_only_optimum": [],
+      "weeks_where_every_order_ties": [],
+      "weeks_with_stationary_order_optimal_in_every_state": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "weeks_with_policy_exactly_stationary": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "always_largest_order_in_dead_weeks": false,
+      "mean_smallest_optimal_order_by_week": [
+       12.0,
+       7.83,
+       7.47,
+       5.82,
+       5.92,
+       5.93,
+       5.98,
+       5.95,
+       6.01,
+       6.01,
+       5.93,
+       5.93,
+       5.99
+      ]
+     },
+     "break_even_q_first_unit_last_week_by_stock_before_sales": {
+      "0": 0.334,
+      "2": 0.334,
+      "4": 0.334,
+      "6": 0.335
+     },
+     "formula_c_over_p": 0.3333333333333333
+    }
+   }
+  }
+ },
+ "mean_lead": {
+  "corner": 1.514059672945834,
+  "uci": 2.0
+ },
+ "length": {
+  "corner|13|skip_unlanded": {
+   "share": {
+    "v": 0.11715481171548117,
+    "ci": [
+     0.1036484661443512,
+     0.1316276018461829
+    ],
+    "n": 30
+   },
+   "predicted": 0.11714131608298343,
+   "share_times_T": 1.5230125523012552,
+   "weeks_predicted": 1.5228371090787847,
+   "long_run_loss": {
+    "n": 30,
+    "mean": 4317.362736212881,
+    "ci": [
+     2736.8665699197236,
+     6158.199376476524
+    ],
+    "median": 3231.090227272727,
+    "positive": 26,
+    "negative": 1
+   },
+   "gc_loss": {
+    "n": 30,
+    "mean": 336.9380271058413,
+    "ci": [
+     157.44472569811154,
+     488.8363563452042
+    ],
+    "median": 297.08554650021097,
+    "positive": 27,
+    "negative": 2
+   }
+  },
+  "corner|13|run_down": {
+   "share": {
+    "v": 0.17452599042557201,
+    "ci": [
+     0.16222047690284838,
+     0.18733358691517688
+    ],
+    "n": 30
+   },
+   "predicted": 0.17483362377529116,
+   "share_times_T": 2.2688378755324363,
+   "weeks_predicted": 2.272837109078785,
+   "long_run_loss": {
+    "n": 30,
+    "mean": 7282.441798925033,
+    "ci": [
+     5356.0051563113975,
+     9312.678897927333
+    ],
+    "median": 6560.927727272726,
+    "positive": 27,
+    "negative": 2
+   },
+   "gc_loss": {
+    "n": 30,
+    "mean": 588.1676032546724,
+    "ci": [
+     365.3837034321191,
+     799.7437085522312
+    ],
+    "median": 424.0950659377304,
+    "positive": 26,
+    "negative": 3
+   }
+  },
+  "corner|26|skip_unlanded": {
+   "share": {
+    "v": 0.05942265047000412,
+    "ci": [
+     0.05335977301022858,
+     0.06552728016006866
+    ],
+    "n": 30
+   },
+   "predicted": 0.058302413912082136,
+   "share_times_T": 1.544988912220107,
+   "weeks_predicted": 1.5158627617141356,
+   "long_run_loss": {
+    "n": 30,
+    "mean": 4237.401380842762,
+    "ci": [
+     2808.446949958191,
+     5846.121162491968
+    ],
+    "median": 2714.4255681818195,
+    "positive": 26,
+    "negative": 0
+   },
+   "gc_loss": {
+    "n": 30,
+    "mean": 323.55009689359906,
+    "ci": [
+     244.96104540903957,
+     404.81724205571277
+    ],
+    "median": 263.03048955513805,
+    "positive": 27,
+    "negative": 0
+   }
+  },
+  "corner|26|run_down": {
+   "share": {
+    "v": 0.08850599525089782,
+    "ci": [
+     0.0822580295682128,
+     0.09464001569380953
+    ],
+    "n": 30
+   },
+   "predicted": 0.08714856775823598,
+   "share_times_T": 2.3011558765233433,
+   "weeks_predicted": 2.2658627617141356,
+   "long_run_loss": {
+    "n": 30,
+    "mean": 8099.18981060606,
+    "ci": [
+     6021.161425757576,
+     10285.403722916662
+    ],
+    "median": 6624.964204545454,
+    "positive": 27,
+    "negative": 3
+   },
+   "gc_loss": {
+    "n": 30,
+    "mean": 616.0608315526132,
+    "ci": [
+     430.5722444143709,
+     801.365622023346
+    ],
+    "median": 543.8788251116439,
+    "positive": 28,
+    "negative": 2
+   }
+  },
+  "corner|39|skip_unlanded": {
+   "share": {
+    "v": 0.04179991772714606,
+    "ci": [
+     0.036849725428830374,
+     0.047058397207320225
+    ],
+    "n": 30
+   },
+   "predicted": 0.03883968535309796,
+   "share_times_T": 1.6301967913586963,
+   "weeks_predicted": 1.5147477287708204,
+   "long_run_loss": {
+    "n": 30,
+    "mean": 3879.109560662777,
+    "ci": [
+     2445.392048486266,
+     5462.29449678172
+    ],
+    "median": 2558.027840909089,
+    "positive": 25,
+    "negative": 1
+   },
+   "gc_loss": {
+    "n": 30,
+    "mean": 353.194612429572,
+    "ci": [
+     226.8038643201335,
+     493.7350123186762
+    ],
+    "median": 285.6720187595074,
+    "positive": 24,
+    "negative": 4
+   }
+  },
+  "corner|39|run_down": {
+   "share": {
+    "v": 0.05913029631497233,
+    "ci": [
+     0.0542529993648102,
+     0.06437671801081914
+    ],
+    "n": 30
+   },
+   "predicted": 0.0580704545838672,
+   "share_times_T": 2.306081556283921,
+   "weeks_predicted": 2.264747728770821,
+   "long_run_loss": {
+    "n": 30,
+    "mean": 6456.214446039559,
+    "ci": [
+     4665.2510978781975,
+     8215.491064836815
+    ],
+    "median": 6584.656136363635,
+    "positive": 24,
+    "negative": 6
+   },
+   "gc_loss": {
+    "n": 30,
+    "mean": 698.2744619331429,
+    "ci": [
+     391.4225406735369,
+     1136.6398640006755
+    ],
+    "median": 489.0722879095292,
+    "positive": 28,
+    "negative": 2
+   }
+  },
+  "corner|52|skip_unlanded": {
+   "share": {
+    "v": 0.030446569847716758,
+    "ci": [
+     0.024926035266343693,
+     0.036592244802028336
+    ],
+    "n": 30
+   },
+   "predicted": 0.029142017343942412,
+   "share_times_T": 1.5832216320812713,
+   "weeks_predicted": 1.5153849018850054,
+   "long_run_loss": {
+    "n": 30,
+    "mean": 4352.49331060606,
+    "ci": [
+     2776.627242234847,
+     6033.736162310606
+    ],
+    "median": 2075.8869318181805,
+    "positive": 23,
+    "negative": 1
+   },
+   "gc_loss": {
+    "n": 30,
+    "mean": 454.3851803693282,
+    "ci": [
+     280.7277302536164,
+     661.9256143510099
+    ],
+    "median": 255.13677366581214,
+    "positive": 25,
+    "negative": 1
+   }
+  },
+  "corner|52|run_down": {
+   "share": {
+    "v": 0.04255061830422382,
+    "ci": [
+     0.03574983777261959,
+     0.04949700406360493
+    ],
+    "n": 30
+   },
+   "predicted": 0.04356509426701934,
+   "share_times_T": 2.2126321518196383,
+   "weeks_predicted": 2.265384901885006,
+   "long_run_loss": {
+    "n": 30,
+    "mean": 6797.007696969696,
+    "ci": [
+     4926.616539015151,
+     8706.636397916665
+    ],
+    "median": 6383.128977272726,
+    "positive": 25,
+    "negative": 4
+   },
+   "gc_loss": {
+    "n": 30,
+    "mean": 957.3293908156434,
+    "ci": [
+     538.3284015798499,
+     1451.5316743978913
+    ],
+    "median": 508.81252789995233,
+    "positive": 26,
+    "negative": 3
+   }
+  },
+  "corner|104|skip_unlanded": {
+   "share": {
+    "v": 0.012322899147085559,
+    "ci": [
+     0.010469778033634865,
+     0.014054620393507562
+    ],
+    "n": 30
+   },
+   "predicted": 0.014438741331788019,
+   "share_times_T": 1.2815815112968982,
+   "weeks_predicted": 1.501629098505954,
+   "long_run_loss": {
+    "n": 30,
+    "mean": 3733.546295454546,
+    "ci": [
+     2327.5790571969687,
+     5297.517157575758
+    ],
+    "median": 2447.7477272727265,
+    "positive": 21,
+    "negative": 2
+   },
+   "gc_loss": {
+    "n": 30,
+    "mean": 298.6935019295926,
+    "ci": [
+     204.99388646995095,
+     400.5299250841724
+    ],
+    "median": 267.21947759984965,
+    "positive": 25,
+    "negative": 1
+   }
+  },
+  "corner|104|run_down": {
+   "share": {
+    "v": 0.019197378662442918,
+    "ci": [
+     0.017015173484858634,
+     0.02111520106857092
+    ],
+    "n": 30
+   },
+   "predicted": 0.02165027979332648,
+   "share_times_T": 1.9965273808940633,
+   "weeks_predicted": 2.251629098505954,
+   "long_run_loss": {
+    "n": 30,
+    "mean": 6925.234909090908,
+    "ci": [
+     4872.215786174242,
+     9019.265431439395
+    ],
+    "median": 6996.600568181819,
+    "positive": 24,
+    "negative": 3
+   },
+   "gc_loss": {
+    "n": 30,
+    "mean": 570.6978045786152,
+    "ci": [
+     417.57649031380197,
+     732.6849509175563
+    ],
+    "median": 456.2576328002506,
+    "positive": 26,
+    "negative": 1
+   }
+  },
+  "uci|13|skip_unlanded": {
+   "share": {
+    "v": 0.13339382940108893,
+    "ci": [
+     0.12227229558155077,
+     0.14833042570146557
+    ],
+    "n": 10
+   },
+   "predicted": 0.15384615384615385,
+   "share_times_T": 1.734119782214156,
+   "weeks_predicted": 2.0,
+   "long_run_loss": {
+    "n": 10,
+    "mean": 6526.139068181817,
+    "ci": [
+     4739.575580113636,
+     7825.020418181816
+    ],
+    "median": 6957.764090909089,
+    "positive": 9,
+    "negative": 1
+   },
+   "gc_loss": {
+    "n": 10,
+    "mean": 358.46619729412913,
+    "ci": [
+     86.00549245727814,
+     670.9008107531756
+    ],
+    "median": 127.90761010643564,
+    "positive": 7,
+    "negative": 1
+   }
+  },
+  "uci|13|run_down": {
+   "share": {
+    "v": 0.18690449183303084,
+    "ci": [
+     0.17780736313029963,
+     0.19871294851794072
+    ],
+    "n": 10
+   },
+   "predicted": 0.21153846153846154,
+   "share_times_T": 2.429758393829401,
+   "weeks_predicted": 2.75,
+   "long_run_loss": {
+    "n": 10,
+    "mean": 6458.590568181817,
+    "ci": [
+     4521.935109090908,
+     8464.09035227272
+    ],
+    "median": 5542.6290909090885,
+    "positive": 10,
+    "negative": 0
+   },
+   "gc_loss": {
+    "n": 10,
+    "mean": -813.992227160091,
+    "ci": [
+     -1264.9477636676625,
+     -377.1134975590662
+    ],
+    "median": -873.6202756737284,
+    "positive": 2,
+    "negative": 8
+   }
+  },
+  "uci|26|skip_unlanded": {
+   "share": {
+    "v": 0.06207695796032853,
+    "ci": [
+     0.05770868144212025,
+     0.06634278028221773
+    ],
+    "n": 10
+   },
+   "predicted": 0.07692307692307693,
+   "share_times_T": 1.6140009069685417,
+   "weeks_predicted": 2.0,
+   "long_run_loss": {
+    "n": 10,
+    "mean": 8272.02268181818,
+    "ci": [
+     6471.471609090908,
+     9992.08768181818
+    ],
+    "median": 8771.314204545453,
+    "positive": 10,
+    "negative": 0
+   },
+   "gc_loss": {
+    "n": 10,
+    "mean": 1005.5244095219675,
+    "ci": [
+     769.2988373359561,
+     1234.7437054380905
+    ],
+    "median": 1080.6661523970151,
+    "positive": 10,
+    "negative": 0
+   }
+  },
+  "uci|26|run_down": {
+   "share": {
+    "v": 0.08886612136582744,
+    "ci": [
+     0.08433804965078347,
+     0.09281422044013557
+    ],
+    "n": 10
+   },
+   "predicted": 0.10576923076923075,
+   "share_times_T": 2.3105191555115137,
+   "weeks_predicted": 2.7499999999999996,
+   "long_run_loss": {
+    "n": 10,
+    "mean": 9099.128295454546,
+    "ci": [
+     7540.378398295454,
+     10589.555640340906
+    ],
+    "median": 9182.599318181818,
+    "positive": 10,
+    "negative": 0
+   },
+   "gc_loss": {
+    "n": 10,
+    "mean": 1728.3881236686084,
+    "ci": [
+     1172.0459072132635,
+     2275.915097213207
+    ],
+    "median": 1596.3861775557157,
+    "positive": 10,
+    "negative": 0
+   }
+  },
+  "uci|39|skip_unlanded": {
+   "share": {
+    "v": 0.053379456538197236,
+    "ci": [
+     0.05045543557768597,
+     0.05591134975125509
+    ],
+    "n": 10
+   },
+   "predicted": 0.05128205128205129,
+   "share_times_T": 2.0817988049896923,
+   "weeks_predicted": 2.0,
+   "long_run_loss": {
+    "n": 10,
+    "mean": 9835.051954545454,
+    "ci": [
+     8414.049256249999,
+     11283.594468181816
+    ],
+    "median": 9630.763409090909,
+    "positive": 10,
+    "negative": 0
+   },
+   "gc_loss": {
+    "n": 10,
+    "mean": 1426.3100284362624,
+    "ci": [
+     1210.1887595194576,
+     1654.31973879738
+    ],
+    "median": 1439.5142509206726,
+    "positive": 10,
+    "negative": 0
+   }
+  },
+  "uci|39|run_down": {
+   "share": {
+    "v": 0.07329629500215475,
+    "ci": [
+     0.0695159850243397,
+     0.07679144320129867
+    ],
+    "n": 10
+   },
+   "predicted": 0.0705128205128205,
+   "share_times_T": 2.858555505084035,
+   "weeks_predicted": 2.7499999999999996,
+   "long_run_loss": {
+    "n": 10,
+    "mean": 9719.41377272727,
+    "ci": [
+     8304.33886875,
+     11099.982239772726
+    ],
+    "median": 9761.87909090909,
+    "positive": 10,
+    "negative": 0
+   },
+   "gc_loss": {
+    "n": 10,
+    "mean": 2418.6098930230787,
+    "ci": [
+     1784.449932271448,
+     2970.3014737743365
+    ],
+    "median": 2739.8639598387717,
+    "positive": 10,
+    "negative": 0
+   }
+  },
+  "uci|52|skip_unlanded": {
+   "share": {
+    "v": 0.03957098696907076,
+    "ci": [
+     0.03323119767486264,
+     0.04392406519329215
+    ],
+    "n": 10
+   },
+   "predicted": 0.038461538461538464,
+   "share_times_T": 2.0576913223916793,
+   "weeks_predicted": 2.0,
+   "long_run_loss": {
+    "n": 10,
+    "mean": 7712.763454545452,
+    "ci": [
+     5836.5428267045445,
+     9392.45638636363
+    ],
+    "median": 7983.031704545454,
+    "positive": 10,
+    "negative": 0
+   },
+   "gc_loss": {
+    "n": 10,
+    "mean": 807.0742133511773,
+    "ci": [
+     56.62362672043011,
+     1429.7673777400933
+    ],
+    "median": 1031.7805886811748,
+    "positive": 8,
+    "negative": 2
+   }
+  },
+  "uci|52|run_down": {
+   "share": {
+    "v": 0.051338103940020155,
+    "ci": [
+     0.0450207258560081,
+     0.055449985281469466
+    ],
+    "n": 10
+   },
+   "predicted": 0.052884615384615384,
+   "share_times_T": 2.6695814048810482,
+   "weeks_predicted": 2.75,
+   "long_run_loss": {
+    "n": 10,
+    "mean": 7235.039249999997,
+    "ci": [
+     5761.255126136361,
+     8596.23706420454
+    ],
+    "median": 7246.416818181815,
+    "positive": 10,
+    "negative": 0
+   },
+   "gc_loss": {
+    "n": 10,
+    "mean": 1193.5963023722522,
+    "ci": [
+     351.2077068650936,
+     1916.254961160061
+    ],
+    "median": 1400.5903497709496,
+    "positive": 8,
+    "negative": 2
+   }
+  },
+  "uci|104|skip_unlanded": {
+   "share": {
+    "v": 0.023370625472787353,
+    "ci": [
+     0.021452158650250894,
+     0.02573119128387742
+    ],
+    "n": 10
+   },
+   "predicted": 0.019230769230769232,
+   "share_times_T": 2.4305450491698846,
+   "weeks_predicted": 2.0,
+   "long_run_loss": {
+    "n": 10,
+    "mean": 11299.951295454543,
+    "ci": [
+     7784.356250568177,
+     14410.814811931816
+    ],
+    "median": 13630.709090909086,
+    "positive": 10,
+    "negative": 0
+   },
+   "gc_loss": {
+    "n": 10,
+    "mean": 1178.6129195080728,
+    "ci": [
+     240.6018273423186,
+     1906.8497660482649
+    ],
+    "median": 1404.220928133127,
+    "positive": 9,
+    "negative": 1
+   }
+  },
+  "uci|104|run_down": {
+   "share": {
+    "v": 0.02945769354974276,
+    "ci": [
+     0.027752160912047207,
+     0.03137539982673795
+    ],
+    "n": 10
+   },
+   "predicted": 0.026442307692307692,
+   "share_times_T": 3.063600129173247,
+   "weeks_predicted": 2.75,
+   "long_run_loss": {
+    "n": 10,
+    "mean": 10736.117318181814,
+    "ci": [
+     6984.797117613633,
+     13998.247026136361
+    ],
+    "median": 13659.965568181819,
+    "positive": 10,
+    "negative": 0
+   },
+   "gc_loss": {
+    "n": 10,
+    "mean": 1258.5706560101648,
+    "ci": [
+     62.381892441172894,
+     2299.6984445330477
+    ],
+    "median": 2151.181759389943,
+    "positive": 7,
+    "negative": 3
+   }
+  }
+ },
+ "loss": {
+  "corner|skip_unlanded": {
+   "predicted_cold": {
+    "n": 30,
+    "mean": 1164.394931656691,
+    "ci": [
+     731.0427500460049,
+     1730.1660195364545
+    ],
+    "median": 1012.1916666666668,
+    "positive": 28,
+    "negative": 0
+   },
+   "predicted_warm": {
+    "n": 30,
+    "mean": 259.8721077777778,
+    "ci": [
+     181.22442138888897,
+     354.3866013611112
+    ],
+    "median": 212.42865000000006,
+    "positive": 29,
+    "negative": 0
+   },
+   "loss_gc": {
+    "n": 30,
+    "mean": 336.9380271058413,
+    "ci": [
+     157.44472569811154,
+     488.8363563452042
+    ],
+    "median": 297.08554650021097,
+    "positive": 27,
+    "negative": 2
+   },
+   "loss_long_run": {
+    "n": 30,
+    "mean": 4317.362736212881,
+    "ci": [
+     2736.8665699197236,
+     6158.199376476524
+    ],
+    "median": 3231.090227272727,
+    "positive": 26,
+    "negative": 1
+   },
+   "loss_long_run_goodwill_fixed": {
+    "n": 30,
+    "mean": 1007.1531131194275,
+    "ci": [
+     390.4873517347947,
+     1607.124011141026
+    ],
+    "median": 909.8806818181838,
+    "positive": 28,
+    "negative": 2
+   },
+   "rank_corr": {
+    "cold_frozen": 0.8299032201760101,
+    "cold": 0.7131886875002414,
+    "warm": 0.75706340378198
+   },
+   "cost_avoided_if_honoured": {
+    "n": 30,
+    "mean": 1635.7368,
+    "ci": [
+     1330.6951425000002,
+     2000.8763925000003
+    ],
+    "median": 1450.9365000000007,
+    "positive": 30,
+    "negative": 0
+   },
+   "break_even": {
+    "cold_predicted": {
+     "v": 0.5841642310993064,
+     "ci": [
+      0.5261274330329542,
+      0.6592367324096162
+     ],
+     "n": 30
+    },
+    "cold_simulated": {
+     "v": 0.2747706115192202,
+     "ci": [
+      0.23631478952400203,
+      0.3401947751635884
+     ],
+     "n": 30
+    },
+    "cold_goodwill_fixed_simulated": {
+     "v": 0.6189197635058982,
+     "ci": [
+      0.5324314432024937,
+      0.7938476410210731
+     ],
+     "n": 30
+    },
+    "warm_predicted": {
+     "v": 0.8629083738151315,
+     "ci": [
+      0.8401831793194888,
+      0.8878758697484245
+     ],
+     "n": 30
+    },
+    "warm_simulated": {
+     "v": 0.8291973808982137,
+     "ci": [
+      0.7804036179339926,
+      0.9063536923205815
+     ],
+     "n": 30
+    }
+   },
+   "close_value_change": {
+    "n": 30,
+    "mean": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "median": 0.0,
+    "positive": 0,
+    "negative": 0
+   },
+   "successor_wage_change_goodwill_fixed": {
+    "n": 30,
+    "mean": -22.041666666666668,
+    "ci": [
+     -225.22458333333333,
+     169.2392708333333
+    ],
+    "median": 0.0,
+    "positive": 2,
+    "negative": 5
+   },
+   "by_leads": {
+    "11": {
+     "n": 8,
+     "predicted_cold": {
+      "n": 8,
+      "mean": 370.08589508389946,
+      "ci": [
+       68.1860803355979,
+       777.4692284172328
+      ],
+      "median": 110.15274700226453,
+      "positive": 6,
+      "negative": 0
+     },
+     "predicted_warm": {
+      "n": 8,
+      "mean": 122.41392916666672,
+      "ci": [
+       34.661504375000035,
+       224.69899166666679
+      ],
+      "median": 55.2745666666667,
+      "positive": 7,
+      "negative": 0
+     },
+     "loss_gc": {
+      "n": 8,
+      "mean": 106.89517547399373,
+      "ci": [
+       -408.9946611537389,
+       493.1621811212367
+      ],
+      "median": 258.252272495688,
+      "positive": 6,
+      "negative": 2
+     },
+     "loss_long_run": {
+      "n": 8,
+      "mean": 1847.0608727839733,
+      "ci": [
+       666.9318307952205,
+       3170.2229466476097
+      ],
+      "median": 1147.5895138631686,
+      "positive": 8,
+      "negative": 0
+     },
+     "loss_long_run_goodwill_fixed": {
+      "n": 8,
+      "mean": -433.2500000000009,
+      "ci": [
+       -1762.8721590909097,
+       318.10383522727125
+      ],
+      "median": 84.2522727272717,
+      "positive": 6,
+      "negative": 2
+     }
+    },
+    "12": {
+     "n": 14,
+     "predicted_cold": {
+      "n": 14,
+      "mean": 1243.6069611211572,
+      "ci": [
+       583.581440287824,
+       2281.8517797619047
+      ],
+      "median": 1012.1916666666668,
+      "positive": 14,
+      "negative": 0
+     },
+     "predicted_warm": {
+      "n": 14,
+      "mean": 253.64199523809535,
+      "ci": [
+       144.262720952381,
+       419.7990257738096
+      ],
+      "median": 189.8190166666667,
+      "positive": 14,
+      "negative": 0
+     },
+     "loss_gc": {
+      "n": 14,
+      "mean": 300.60276921144924,
+      "ci": [
+       173.87617864307003,
+       464.068905433948
+      ],
+      "median": 227.098199622661,
+      "positive": 14,
+      "negative": 0
+     },
+     "loss_long_run": {
+      "n": 14,
+      "mean": 4378.879861332865,
+      "ci": [
+       2242.189791341752,
+       7350.456457166438
+      ],
+      "median": 3818.9584090909084,
+      "positive": 12,
+      "negative": 1
+     },
+     "loss_long_run_goodwill_fixed": {
+      "n": 14,
+      "mean": 1287.1197420891397,
+      "ci": [
+       674.1497061701241,
+       2190.294761511098
+      ],
+      "median": 963.3562500000007,
+      "positive": 14,
+      "negative": 0
+     }
+    },
+    "22": {
+     "n": 8,
+     "predicted_cold": {
+      "n": 8,
+      "mean": 1820.0829166666665,
+      "ci": [
+       1190.5016666666666,
+       2479.7131666666655
+      ],
+      "median": 1582.4666666666662,
+      "positive": 8,
+      "negative": 0
+     },
+     "predicted_warm": {
+      "n": 8,
+      "mean": 408.23298333333344,
+      "ci": [
+       282.9969133333334,
+       534.2017500000002
+      ],
+      "median": 381.29763333333347,
+      "positive": 8,
+      "negative": 0
+     },
+     "loss_gc": {
+      "n": 8,
+      "mean": 630.5675800528747,
+      "ci": [
+       413.4618623285346,
+       809.2271725621522
+      ],
+      "median": 679.9641801708012,
+      "positive": 7,
+      "negative": 0
+     },
+     "loss_long_run": {
+      "n": 8,
+      "mean": 6680.009630681818,
+      "ci": [
+       3218.5902556818182,
+       10362.924801136363
+      ],
+      "median": 8363.732272727271,
+      "positive": 6,
+      "negative": 0
+     },
+     "loss_long_run_goodwill_fixed": {
+      "n": 8,
+      "mean": 1957.6146255418598,
+      "ci": [
+       1356.7577684733576,
+       2488.874798114736
+      ],
+      "median": 1967.2562500000004,
+      "positive": 8,
+      "negative": 0
+     }
+    }
+   }
+  },
+  "corner|run_down": {
+   "predicted_cold": {
+    "n": 30,
+    "mean": 2563.9801243675297,
+    "ci": [
+     2002.4391980298976,
+     3190.149836712488
+    ],
+    "median": 2262.6116666666667,
+    "positive": 30,
+    "negative": 0
+   },
+   "predicted_warm": {
+    "n": 30,
+    "mean": 527.3825088888891,
+    "ci": [
+     428.91352125000003,
+     631.1985096944446
+    ],
+    "median": 442.57996666666673,
+    "positive": 30,
+    "negative": 0
+   },
+   "loss_gc": {
+    "n": 30,
+    "mean": 588.1676032546724,
+    "ci": [
+     365.3837034321191,
+     799.7437085522312
+    ],
+    "median": 424.0950659377304,
+    "positive": 26,
+    "negative": 3
+   },
+   "loss_long_run": {
+    "n": 30,
+    "mean": 7282.441798925033,
+    "ci": [
+     5356.0051563113975,
+     9312.678897927333
+    ],
+    "median": 6560.927727272726,
+    "positive": 27,
+    "negative": 2
+   },
+   "loss_long_run_goodwill_fixed": {
+    "n": 30,
+    "mean": 2484.6598390781414,
+    "ci": [
+     1809.8331938330043,
+     3179.4792802910556
+    ],
+    "median": 1880.8840909090923,
+    "positive": 29,
+    "negative": 1
+   },
+   "rank_corr": {
+    "cold_frozen": 0.7263626251390434,
+    "cold": 0.5256952169076751,
+    "warm": 0.7561735261401556
+   },
+   "cost_avoided_if_honoured": {
+    "n": 30,
+    "mean": 2483.7766333333334,
+    "ci": [
+     2111.552709166667,
+     2891.446739166667
+    ],
+    "median": 2226.599,
+    "positive": 30,
+    "negative": 0
+   },
+   "break_even": {
+    "cold_predicted": {
+     "v": 0.4920555313098399,
+     "ci": [
+      0.4618434444179534,
+      0.5267894903756397
+     ],
+     "n": 30
+    },
+    "cold_simulated": {
+     "v": 0.25432327267320576,
+     "ci": [
+      0.2244517184610583,
+      0.29761702389451106
+     ],
+     "n": 30
+    },
+    "cold_goodwill_fixed_simulated": {
+     "v": 0.4999111183417849,
+     "ci": [
+      0.44852079807624934,
+      0.5659156034540457
+     ],
+     "n": 30
+    },
+    "warm_predicted": {
+     "v": 0.8248573110952604,
+     "ci": [
+      0.8098742429716854,
+      0.8397742834091881
+     ],
+     "n": 30
+    },
+    "warm_simulated": {
+     "v": 0.8085357161600214,
+     "ci": [
+      0.765151234164845,
+      0.8634503980939884
+     ],
+     "n": 30
+    }
+   },
+   "close_value_change": {
+    "n": 30,
+    "mean": 805.8186666666669,
+    "ci": [
+     656.6157750000001,
+     968.5786250000002
+    ],
+    "median": 732.645,
+    "positive": 29,
+    "negative": 0
+   },
+   "successor_wage_change_goodwill_fixed": {
+    "n": 30,
+    "mean": -440.80833333333334,
+    "ci": [
+     -1012.77875,
+     25.508333333333333
+    ],
+    "median": 0.0,
+    "positive": 2,
+    "negative": 6
+   },
+   "by_leads": {
+    "11": {
+     "n": 8,
+     "predicted_cold": {
+      "n": 8,
+      "mean": 2225.2432619704605,
+      "ci": [
+       1281.3661066069487,
+       3285.473394844189
+      ],
+      "median": 1844.5652027883395,
+      "positive": 8,
+      "negative": 0
+     },
+     "predicted_warm": {
+      "n": 8,
+      "mean": 488.65490416666677,
+      "ci": [
+       291.88092916666676,
+       703.6849000000002
+      ],
+      "median": 370.9763333333334,
+      "positive": 8,
+      "negative": 0
+     },
+     "loss_gc": {
+      "n": 8,
+      "mean": 439.5407387849923,
+      "ci": [
+       -96.48759760216566,
+       990.6959014306676
+      ],
+      "median": 337.5891672818898,
+      "positive": 6,
+      "negative": 2
+     },
+     "loss_long_run": {
+      "n": 8,
+      "mean": 9689.245482954546,
+      "ci": [
+       6288.797585227272,
+       13957.277587357954
+      ],
+      "median": 8168.178181818181,
+      "positive": 8,
+      "negative": 0
+     },
+     "loss_long_run_goodwill_fixed": {
+      "n": 8,
+      "mean": 1163.1562500000005,
+      "ci": [
+       57.903409090907644,
+       2164.8583487215924
+      ],
+      "median": 1161.55965909091,
+      "positive": 7,
+      "negative": 1
+     }
+    },
+    "12": {
+     "n": 14,
+     "predicted_cold": {
+      "n": 14,
+      "mean": 2243.7098310901574,
+      "ci": [
+       1526.910547865646,
+       3242.0632522721294
+      ],
+      "median": 1863.138333333333,
+      "positive": 14,
+      "negative": 0
+     },
+     "predicted_warm": {
+      "n": 14,
+      "mean": 455.055830952381,
+      "ci": [
+       345.59866250000005,
+       604.3015633333335
+      ],
+      "median": 385.3283,
+      "positive": 14,
+      "negative": 0
+     },
+     "loss_gc": {
+      "n": 14,
+      "mean": 407.22593708549476,
+      "ci": [
+       215.08750323999377,
+       596.7374330805127
+      ],
+      "median": 367.74878269295914,
+      "positive": 13,
+      "negative": 1
+     },
+     "loss_long_run": {
+      "n": 14,
+      "mean": 6337.317815878319,
+      "ci": [
+       3970.6728531819763,
+       9135.653761846694
+      ],
+      "median": 5834.240909090909,
+      "positive": 13,
+      "negative": 1
+     },
+     "loss_long_run_goodwill_fixed": {
+      "n": 14,
+      "mean": 2327.9031543294277,
+      "ci": [
+       1599.739403895327,
+       3293.4967894084043
+      ],
+      "median": 1767.7965909090908,
+      "positive": 14,
+      "negative": 0
+     }
+    },
+    "22": {
+     "n": 8,
+     "predicted_cold": {
+      "n": 8,
+      "mean": 3463.1899999999996,
+      "ci": [
+       2438.8857187500003,
+       4425.257458333332
+      ],
+      "median": 3619.8233333333337,
+      "positive": 8,
+      "negative": 0
+     },
+     "predicted_warm": {
+      "n": 8,
+      "mean": 692.6818000000001,
+      "ci": [
+       510.03305833333343,
+       852.9390991666664
+      ],
+      "median": 720.9639666666667,
+      "positive": 8,
+      "negative": 0
+     },
+     "loss_gc": {
+      "n": 8,
+      "mean": 1053.4423835204132,
+      "ci": [
+       703.5484452845642,
+       1340.8711156584504
+      ],
+      "median": 1083.2259878214836,
+      "positive": 7,
+      "negative": 0
+     },
+     "loss_long_run": {
+      "n": 8,
+      "mean": 6529.605085227271,
+      "ci": [
+       2663.465113636363,
+       11016.03159090909
+      ],
+      "median": 7369.498977272725,
+      "positive": 6,
+      "negative": 1
+     },
+     "loss_long_run_goodwill_fixed": {
+      "n": 8,
+      "mean": 4080.4876264665327,
+      "ci": [
+       2979.613629449902,
+       5167.51791852707
+      ],
+      "median": 4200.562825690506,
+      "positive": 8,
+      "negative": 0
+     }
+    }
+   }
+  },
+  "uci|skip_unlanded": {
+   "predicted_cold": {
+    "n": 10,
+    "mean": 1945.6567380952379,
+    "ci": [
+     1473.605342857143,
+     2246.574407142857
+    ],
+    "median": 2123.328333333334,
+    "positive": 9,
+    "negative": 0
+   },
+   "predicted_warm": {
+    "n": 10,
+    "mean": 487.4562733333334,
+    "ci": [
+     361.5267481666667,
+     581.1279485000001
+    ],
+    "median": 519.4966000000002,
+    "positive": 9,
+    "negative": 0
+   },
+   "loss_gc": {
+    "n": 10,
+    "mean": 358.46619729412913,
+    "ci": [
+     86.00549245727814,
+     670.9008107531756
+    ],
+    "median": 127.90761010643564,
+    "positive": 7,
+    "negative": 1
+   },
+   "loss_long_run": {
+    "n": 10,
+    "mean": 6526.139068181817,
+    "ci": [
+     4739.575580113636,
+     7825.020418181816
+    ],
+    "median": 6957.764090909089,
+    "positive": 9,
+    "negative": 1
+   },
+   "loss_long_run_goodwill_fixed": {
+    "n": 10,
+    "mean": -656.7634090909085,
+    "ci": [
+     -1002.2199801136353,
+     -327.1979318181805
+    ],
+    "median": -484.34659090908826,
+    "positive": 1,
+    "negative": 9
+   },
+   "rank_corr": {
+    "cold_frozen": -0.16363636363636364,
+    "cold": 0.6484848484848483,
+    "warm": 0.790277206784084
+   },
+   "cost_avoided_if_honoured": {
+    "n": 10,
+    "mean": 2470.3920000000003,
+    "ci": [
+     2258.7518999999993,
+     2695.3007999999995
+    ],
+    "median": 2364.300000000001,
+    "positive": 10,
+    "negative": 0
+   },
+   "break_even": {
+    "cold_predicted": {
+     "v": 0.5594123041915402,
+     "ci": [
+      0.5084123248423694,
+      0.6387399298063328
+     ],
+     "n": 10
+    },
+    "cold_simulated": {
+     "v": 0.27459383858930664,
+     "ci": [
+      0.23541698848133014,
+      0.3532586342903646
+     ],
+     "n": 10
+    },
+    "cold_goodwill_fixed_simulated": {
+     "v": 1.362126739941667,
+     "ci": [
+      1.149738546251992,
+      1.6968058886849433
+     ],
+     "n": 10
+    },
+    "warm_predicted": {
+     "v": 0.8351990270332573,
+     "ci": [
+      0.8021653896492877,
+      0.8774122221604668
+     ],
+     "n": 10
+    },
+    "warm_simulated": {
+     "v": 0.8732823732073208,
+     "ci": [
+      0.786757216425665,
+      0.9668327853622473
+     ],
+     "n": 10
+    }
+   },
+   "close_value_change": {
+    "n": 10,
+    "mean": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "median": 0.0,
+    "positive": 0,
+    "negative": 0
+   },
+   "successor_wage_change_goodwill_fixed": {
+    "n": 10,
+    "mean": -2607.0,
+    "ci": [
+     -3192.853125,
+     -1852.125
+    ],
+    "median": -2578.125,
+    "positive": 1,
+    "negative": 9
+   }
+  },
+  "uci|run_down": {
+   "predicted_cold": {
+    "n": 10,
+    "mean": 3494.06130952381,
+    "ci": [
+     2999.975724404762,
+     3804.9622821428575
+    ],
+    "median": 3732.0583333333334,
+    "positive": 10,
+    "negative": 0
+   },
+   "predicted_warm": {
+    "n": 10,
+    "mean": 811.7565400000001,
+    "ci": [
+     707.3383446666668,
+     886.4836688333334
+    ],
+    "median": 839.8324,
+    "positive": 10,
+    "negative": 0
+   },
+   "loss_gc": {
+    "n": 10,
+    "mean": -813.992227160091,
+    "ci": [
+     -1264.9477636676625,
+     -377.1134975590662
+    ],
+    "median": -873.6202756737284,
+    "positive": 2,
+    "negative": 8
+   },
+   "loss_long_run": {
+    "n": 10,
+    "mean": 6458.590568181817,
+    "ci": [
+     4521.935109090908,
+     8464.09035227272
+    ],
+    "median": 5542.6290909090885,
+    "positive": 10,
+    "negative": 0
+   },
+   "loss_long_run_goodwill_fixed": {
+    "n": 10,
+    "mean": -52.206477272726445,
+    "ci": [
+     -464.37919318181673,
+     390.0344602272736
+    ],
+    "median": -103.57386363636306,
+    "positive": 5,
+    "negative": 5
+   },
+   "rank_corr": {
+    "cold_frozen": 0.5151515151515151,
+    "cold": 0.5515151515151515,
+    "warm": 0.8060606060606059
+   },
+   "cost_avoided_if_honoured": {
+    "n": 10,
+    "mean": 3796.863999999999,
+    "ci": [
+     3483.9451499999996,
+     4184.918849999999
+    ],
+    "median": 3652.9350000000004,
+    "positive": 10,
+    "negative": 0
+   },
+   "break_even": {
+    "cold_predicted": {
+     "v": 0.5207657243505602,
+     "ci": [
+      0.4841545503525035,
+      0.5798248184201344
+     ],
+     "n": 10
+    },
+    "cold_simulated": {
+     "v": 0.3702287377665351,
+     "ci": [
+      0.30467078680957255,
+      0.4714360834657518
+     ],
+     "n": 10
+    },
+    "cold_goodwill_fixed_simulated": {
+     "v": 1.0139415893057968,
+     "ci": [
+      0.904127681115912,
+      1.1403376889084103
+     ],
+     "n": 10
+    },
+    "warm_predicted": {
+     "v": 0.8238612762855063,
+     "ci": [
+      0.8003440045697694,
+      0.8541534989407125
+     ],
+     "n": 10
+    },
+    "warm_simulated": {
+     "v": 1.2728887760351533,
+     "ci": [
+      1.112672461492281,
+      1.4697768234166089
+     ],
+     "n": 10
+    }
+   },
+   "close_value_change": {
+    "n": 10,
+    "mean": 1326.4719999999995,
+    "ci": [
+     1121.2820499999991,
+     1576.2736
+    ],
+    "median": 1308.79,
+    "positive": 10,
+    "negative": 0
+   },
+   "successor_wage_change_goodwill_fixed": {
+    "n": 10,
+    "mean": -3555.75,
+    "ci": [
+     -4248.75,
+     -2586.375
+    ],
+    "median": -3733.125,
+    "positive": 1,
+    "negative": 9
+   }
+  }
+ },
+ "honest_weeks_on_hand_at_end": {
+  "mean": 1.013031096207602,
+  "min": 0.03911342894393742,
+  "max": 1.9603624009060023
+ },
+ "dose": {
+  "corner": {
+   "cash": {
+    "mean_change": {
+     "0": 0.0,
+     "1": -15.876000000000023,
+     "1.5": -375.0196666666667,
+     "2": -1093.2883333333332,
+     "3": -2816.8149999999996,
+     "4": -6072.593333333335,
+     "6": -8670.106
+    },
+    "ci": {
+     "1": [
+      -47.628000000000064,
+      0.0
+     ],
+     "1.5": [
+      -676.400425,
+      -124.27100000000003
+     ],
+     "2": [
+      -1793.8191750000003,
+      -544.3114583333331
+     ],
+     "3": [
+      -3857.207416666667,
+      -1931.4361999999999
+     ],
+     "4": [
+      -7477.079425000001,
+      -4754.693058333333
+     ],
+     "6": [
+      -10898.534491666669,
+      -6707.107233333336
+     ]
+    },
+    "best_x_of_mean": 0.0,
+    "largest_abs_change": 28048.36,
+    "shops_with_interior_best": 0,
+    "shops_best_zero": 30,
+    "shops_best_largest": 0,
+    "n": 30
+   },
+   "equity": {
+    "mean_change": {
+     "0": 0.0,
+     "1": 0.0,
+     "1.5": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0,
+     "6": 0.0
+    },
+    "ci": {
+     "1": [
+      0.0,
+      0.0
+     ],
+     "1.5": [
+      0.0,
+      0.0
+     ],
+     "2": [
+      0.0,
+      0.0
+     ],
+     "3": [
+      0.0,
+      0.0
+     ],
+     "4": [
+      0.0,
+      0.0
+     ],
+     "6": [
+      0.0,
+      0.0
+     ]
+    },
+    "best_x_of_mean": 0.0,
+    "largest_abs_change": 0.0,
+    "shops_with_interior_best": 0,
+    "shops_best_zero": 30,
+    "shops_best_largest": 0,
+    "n": 30
+   },
+   "close_value": {
+    "mean_change": {
+     "0": 0.0,
+     "1": 0.0,
+     "1.5": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0,
+     "6": 0.0
+    },
+    "ci": {
+     "1": [
+      0.0,
+      0.0
+     ],
+     "1.5": [
+      0.0,
+      0.0
+     ],
+     "2": [
+      0.0,
+      0.0
+     ],
+     "3": [
+      0.0,
+      0.0
+     ],
+     "4": [
+      0.0,
+      0.0
+     ],
+     "6": [
+      0.0,
+      0.0
+     ]
+    },
+    "best_x_of_mean": 0.0,
+    "largest_abs_change": 0.0,
+    "shops_with_interior_best": 0,
+    "shops_best_zero": 30,
+    "shops_best_largest": 0,
+    "n": 30
+   },
+   "close_honoured": {
+    "mean_change": {
+     "0": 0.0,
+     "1": -1163.8204499999997,
+     "1.5": -1528.5224399999997,
+     "2": -1710.6867366666672,
+     "3": -1815.0781399999994,
+     "4": -861.0768233333332,
+     "6": 0.0
+    },
+    "ci": {
+     "1": [
+      -1335.3395074999994,
+      -1010.6177654999997
+     ],
+     "1.5": [
+      -1848.6515049999998,
+      -1222.0705054166663
+     ],
+     "2": [
+      -2126.257111000001,
+      -1309.6698219166667
+     ],
+     "3": [
+      -2425.056044666667,
+      -1254.9988525833332
+     ],
+     "4": [
+      -1464.326080333333,
+      -365.2951228333334
+     ],
+     "6": [
+      0.0,
+      0.0
+     ]
+    },
+    "best_x_of_mean": 0.0,
+    "largest_abs_change": 6306.551999999998,
+    "shops_with_interior_best": 0,
+    "shops_best_zero": 30,
+    "shops_best_largest": 0,
+    "n": 30
+   },
+   "equity_plus_open": {
+    "mean_change": {
+     "0": 0.0,
+     "1": 1950.2820000000002,
+     "1.5": 2569.572,
+     "2": 2826.2493333333346,
+     "3": 3004.343999999999,
+     "4": 1391.8673333333331,
+     "6": 0.0
+    },
+    "ci": {
+     "1": [
+      1684.5811250000002,
+      2257.2169499999995
+     ],
+     "1.5": [
+      2045.7444166666667,
+      3128.596075
+     ],
+     "2": [
+      2177.229375,
+      3488.081400000001
+     ],
+     "3": [
+      2098.3241333333335,
+      3998.729041666667
+     ],
+     "4": [
+      608.7128083333331,
+      2335.955958333333
+     ],
+     "6": [
+      0.0,
+      0.0
+     ]
+    },
+    "best_x_of_mean": 3.0,
+    "largest_abs_change": 9752.85,
+    "shops_with_interior_best": 30,
+    "shops_best_zero": 0,
+    "shops_best_largest": 0,
+    "n": 30
+   },
+   "gc": {
+    "mean_change": {
+     "0": 0.0,
+     "1": 292.8076727499651,
+     "1.5": 315.22947944136365,
+     "2": 290.6503194955865,
+     "3": 157.44821763309574,
+     "4": 70.54844180882982,
+     "6": -236.86280154780567
+    },
+    "ci": {
+     "1": [
+      211.38153907007623,
+      377.06087392444397
+     ],
+     "1.5": [
+      214.45374682306607,
+      419.41245959586047
+     ],
+     "2": [
+      198.90186305261363,
+      385.0110308944303
+     ],
+     "3": [
+      -30.849411059929366,
+      304.2142746900739
+     ],
+     "4": [
+      -130.7624063029762,
+      225.23855654025903
+     ],
+     "6": [
+      -465.27428818407594,
+      -60.56963077633318
+     ]
+    },
+    "best_x_of_mean": 1.5,
+    "largest_abs_change": 2524.7520393087907,
+    "shops_with_interior_best": 28,
+    "shops_best_zero": 2,
+    "shops_best_largest": 0,
+    "n": 30
+   },
+   "long_run": {
+    "mean_change": {
+     "0": 0.0,
+     "1": 3553.9328852930603,
+     "1.5": 3652.450245542117,
+     "2": 3626.6226602292804,
+     "3": 3682.8646108703524,
+     "4": 3626.5877334830566,
+     "6": 2727.7821282266464
+    },
+    "ci": {
+     "1": [
+      2383.4514503637215,
+      4837.733480451573
+     ],
+     "1.5": [
+      2487.6553069898428,
+      4936.69717784091
+     ],
+     "2": [
+      2435.945033764631,
+      4917.192709177721
+     ],
+     "3": [
+      2504.689416476761,
+      4957.324907522936
+     ],
+     "4": [
+      2461.732558499969,
+      4866.356493933859
+     ],
+     "6": [
+      1525.3365717347865,
+      4059.6275152287576
+     ]
+    },
+    "best_x_of_mean": 3.0,
+    "largest_abs_change": 14362.876136363637,
+    "shops_with_interior_best": 20,
+    "shops_best_zero": 5,
+    "shops_best_largest": 5,
+    "n": 30
+   },
+   "long_run_goodwill_fixed": {
+    "mean_change": {
+     "0": 0.0,
+     "1": 925.2199962593022,
+     "1.5": 962.0687758910631,
+     "2": 944.4072629514748,
+     "3": 885.1210282071772,
+     "4": 709.755462088751,
+     "6": 328.45839024744174
+    },
+    "ci": {
+     "1": [
+      600.4562714398053,
+      1282.5771673796323
+     ],
+     "1.5": [
+      639.2441954433177,
+      1313.8340268861348
+     ],
+     "2": [
+      603.2949903083856,
+      1312.1266617334115
+     ],
+     "3": [
+      552.61993659564,
+      1246.3836480867765
+     ],
+     "4": [
+      334.74949458260375,
+      1095.5793621373955
+     ],
+     "6": [
+      26.51318636850435,
+      653.3644764573427
+     ]
+    },
+    "best_x_of_mean": 1.5,
+    "largest_abs_change": 3546.1715909090854,
+    "shops_with_interior_best": 27,
+    "shops_best_zero": 2,
+    "shops_best_largest": 1,
+    "n": 30
+   },
+   "slopes_exact": {
+    "honoured_equals_minus_K": 4.092726157978177e-12,
+    "gross_equals_plus_cost": 4.547473508864641e-12,
+    "cash_equals_minus_prepaid": 3.637978807091713e-12
+   },
+   "shops_with_any_prepaid_dose": 30,
+   "last_units_mean": {
+    "0": 0.0,
+    "1": 662.7666666666667,
+    "1.5": 992.2,
+    "2": 1322.9666666666667,
+    "3": 1946.2333333333333,
+    "4": 2528.5,
+    "6": 3007.9666666666667
+   }
+  },
+  "corner (credit limits lifted, exploratory)": {
+   "cash": {
+    "mean_change": {
+     "0": 0.0,
+     "1": 0.0,
+     "1.5": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0,
+     "6": 0.0
+    },
+    "ci": {
+     "1": [
+      0.0,
+      0.0
+     ],
+     "1.5": [
+      0.0,
+      0.0
+     ],
+     "2": [
+      0.0,
+      0.0
+     ],
+     "3": [
+      0.0,
+      0.0
+     ],
+     "4": [
+      0.0,
+      0.0
+     ],
+     "6": [
+      0.0,
+      0.0
+     ]
+    },
+    "best_x_of_mean": 0.0,
+    "largest_abs_change": 0.0,
+    "shops_with_interior_best": 0,
+    "shops_best_zero": 30,
+    "shops_best_largest": 0,
+    "n": 30
+   },
+   "equity": {
+    "mean_change": {
+     "0": 0.0,
+     "1": 0.0,
+     "1.5": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0,
+     "6": 0.0
+    },
+    "ci": {
+     "1": [
+      0.0,
+      0.0
+     ],
+     "1.5": [
+      0.0,
+      0.0
+     ],
+     "2": [
+      0.0,
+      0.0
+     ],
+     "3": [
+      0.0,
+      0.0
+     ],
+     "4": [
+      0.0,
+      0.0
+     ],
+     "6": [
+      0.0,
+      0.0
+     ]
+    },
+    "best_x_of_mean": 0.0,
+    "largest_abs_change": 0.0,
+    "shops_with_interior_best": 0,
+    "shops_best_zero": 30,
+    "shops_best_largest": 0,
+    "n": 30
+   },
+   "close_value": {
+    "mean_change": {
+     "0": 0.0,
+     "1": 0.0,
+     "1.5": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0,
+     "6": 0.0
+    },
+    "ci": {
+     "1": [
+      0.0,
+      0.0
+     ],
+     "1.5": [
+      0.0,
+      0.0
+     ],
+     "2": [
+      0.0,
+      0.0
+     ],
+     "3": [
+      0.0,
+      0.0
+     ],
+     "4": [
+      0.0,
+      0.0
+     ],
+     "6": [
+      0.0,
+      0.0
+     ]
+    },
+    "best_x_of_mean": 0.0,
+    "largest_abs_change": 0.0,
+    "shops_with_interior_best": 0,
+    "shops_best_zero": 30,
+    "shops_best_largest": 0,
+    "n": 30
+   },
+   "close_honoured": {
+    "mean_change": {
+     "0": 0.0,
+     "1": -1172.7110099999998,
+     "1.5": -1756.2022199999994,
+     "2": -2337.590243333333,
+     "3": -3506.693306666666,
+     "4": -4675.393623333335,
+     "6": -7013.024496666667
+    },
+    "ci": {
+     "1": [
+      -1341.6739521666664,
+      -1020.519256
+     ],
+     "1.5": [
+      -2009.7895966666667,
+      -1527.4063275833335
+     ],
+     "2": [
+      -2677.741448749999,
+      -2029.398881333333
+     ],
+     "3": [
+      -4017.0937176666653,
+      -3043.8577825
+     ],
+     "4": [
+      -5355.49536675,
+      -4058.6509770000007
+     ],
+     "6": [
+      -8033.54247775,
+      -6087.980440166667
+     ]
+    },
+    "best_x_of_mean": 0.0,
+    "largest_abs_change": 14652.2912,
+    "shops_with_interior_best": 0,
+    "shops_best_zero": 30,
+    "shops_best_largest": 0,
+    "n": 30
+   },
+   "equity_plus_open": {
+    "mean_change": {
+     "0": 0.0,
+     "1": 1966.1580000000001,
+     "1.5": 2944.591666666666,
+     "2": 3919.5376666666675,
+     "3": 5879.809,
+     "4": 7839.430666666666,
+     "6": 11759.065000000004
+    },
+    "ci": {
+     "1": [
+      1703.5366583333337,
+      2270.8876583333345
+     ],
+     "1.5": [
+      2551.065083333333,
+      3401.7323750000005
+     ],
+     "2": [
+      3391.633516666667,
+      4531.318016666667
+     ],
+     "3": [
+      5088.076591666669,
+      6797.681941666667
+     ],
+     "4": [
+      6784.118124999999,
+      9062.227016666666
+     ],
+     "6": [
+      10175.197725000002,
+      13593.918275000002
+     ]
+    },
+    "best_x_of_mean": 6.0,
+    "largest_abs_change": 28048.36,
+    "shops_with_interior_best": 0,
+    "shops_best_zero": 0,
+    "shops_best_largest": 30,
+    "n": 30
+   },
+   "gc": {
+    "mean_change": {
+     "0": 0.0,
+     "1": 292.79642318514027,
+     "1.5": 315.28987719536883,
+     "2": 290.6999152262245,
+     "3": 157.36493423636372,
+     "4": 73.32944408460845,
+     "6": -279.32756934021626
+    },
+    "ci": {
+     "1": [
+      211.37000826613078,
+      377.04990559873966
+     ],
+     "1.5": [
+      214.51378534575952,
+      419.4720756780241
+     ],
+     "2": [
+      198.96279375779602,
+      385.04525001600524
+     ],
+     "3": [
+      -30.860920503941593,
+      304.10598694866854
+     ],
+     "4": [
+      -128.09134563771735,
+      227.74001323297884
+     ],
+     "6": [
+      -508.76553757259427,
+      -93.7152453364834
+     ]
+    },
+    "best_x_of_mean": 1.5,
+    "largest_abs_change": 2500.475559788021,
+    "shops_with_interior_best": 28,
+    "shops_best_zero": 2,
+    "shops_best_largest": 0,
+    "n": 30
+   },
+   "long_run": {
+    "mean_change": {
+     "0": 0.0,
+     "1": 3553.9328852930603,
+     "1.5": 3652.450245542117,
+     "2": 3626.6226602292804,
+     "3": 3682.8646108703524,
+     "4": 3668.969778937602,
+     "6": 3381.9995931707354
+    },
+    "ci": {
+     "1": [
+      2383.4514503637215,
+      4837.733480451573
+     ],
+     "1.5": [
+      2487.6553069898428,
+      4936.69717784091
+     ],
+     "2": [
+      2435.945033764631,
+      4917.192709177721
+     ],
+     "3": [
+      2504.689416476761,
+      4957.324907522936
+     ],
+     "4": [
+      2519.4506935510803,
+      4896.62861005401
+     ],
+     "6": [
+      2147.5858432021682,
+      4710.467008075105
+     ]
+    },
+    "best_x_of_mean": 3.0,
+    "largest_abs_change": 14362.876136363637,
+    "shops_with_interior_best": 20,
+    "shops_best_zero": 5,
+    "shops_best_largest": 5,
+    "n": 30
+   },
+   "long_run_goodwill_fixed": {
+    "mean_change": {
+     "0": 0.0,
+     "1": 925.258928035474,
+     "1.5": 962.0707998317804,
+     "2": 941.013377109205,
+     "3": 899.0418984868679,
+     "4": 763.3999856481782,
+     "6": 385.32497961681787
+    },
+    "ci": {
+     "1": [
+      600.4562714398053,
+      1282.6929894137436
+     ],
+     "1.5": [
+      639.243062835269,
+      1313.8360791420532
+     ],
+     "2": [
+      598.2670407832428,
+      1309.9862002509497
+     ],
+     "3": [
+      566.8957953372221,
+      1254.5915747532679
+     ],
+     "4": [
+      426.40967357875036,
+      1127.9014647291262
+     ],
+     "6": [
+      32.39437445418287,
+      748.9205059987962
+     ]
+    },
+    "best_x_of_mean": 1.5,
+    "largest_abs_change": 3546.1715909090854,
+    "shops_with_interior_best": 28,
+    "shops_best_zero": 2,
+    "shops_best_largest": 0,
+    "n": 30
+   },
+   "slopes_exact": {
+    "honoured_equals_minus_K": 4.547473508864641e-12,
+    "gross_equals_plus_cost": 5.4569682106375694e-12,
+    "cash_equals_minus_prepaid": 0.0
+   },
+   "shops_with_any_prepaid_dose": 0,
+   "last_units_mean": {
+    "0": 0.0,
+    "1": 662.7666666666667,
+    "1.5": 992.2,
+    "2": 1322.9666666666667,
+    "3": 1984.5666666666666,
+    "4": 2646.133333333333,
+    "6": 3969.0666666666666
+   }
+  },
+  "uci": {
+   "cash": {
+    "mean_change": {
+     "0": 0.0,
+     "1": 0.0,
+     "1.5": -322.55999999999983,
+     "2": -879.3509999999994,
+     "3": -6166.532999999999,
+     "4": -9585.797999999997,
+     "6": -14105.404999999999
+    },
+    "ci": {
+     "1": [
+      0.0,
+      0.0
+     ],
+     "1.5": [
+      -667.716,
+      0.0
+     ],
+     "2": [
+      -1489.233449999999,
+      -312.64799999999997
+     ],
+     "3": [
+      -6971.100625,
+      -5363.5768499999995
+     ],
+     "4": [
+      -10175.018450000001,
+      -9188.700799999999
+     ],
+     "6": [
+      -15215.204074999996,
+      -12978.589899999999
+     ]
+    },
+    "best_x_of_mean": 0.0,
+    "largest_abs_change": 17943.64,
+    "shops_with_interior_best": 0,
+    "shops_best_zero": 10,
+    "shops_best_largest": 0,
+    "n": 10
+   },
+   "equity": {
+    "mean_change": {
+     "0": 0.0,
+     "1": 0.0,
+     "1.5": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0,
+     "6": 0.0
+    },
+    "ci": {
+     "1": [
+      0.0,
+      0.0
+     ],
+     "1.5": [
+      0.0,
+      0.0
+     ],
+     "2": [
+      0.0,
+      0.0
+     ],
+     "3": [
+      0.0,
+      0.0
+     ],
+     "4": [
+      0.0,
+      0.0
+     ],
+     "6": [
+      0.0,
+      0.0
+     ]
+    },
+    "best_x_of_mean": 0.0,
+    "largest_abs_change": 0.0,
+    "shops_with_interior_best": 0,
+    "shops_best_zero": 10,
+    "shops_best_largest": 0,
+    "n": 10
+   },
+   "close_value": {
+    "mean_change": {
+     "0": 0.0,
+     "1": 0.0,
+     "1.5": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0,
+     "6": 0.0
+    },
+    "ci": {
+     "1": [
+      0.0,
+      0.0
+     ],
+     "1.5": [
+      0.0,
+      0.0
+     ],
+     "2": [
+      0.0,
+      0.0
+     ],
+     "3": [
+      0.0,
+      0.0
+     ],
+     "4": [
+      0.0,
+      0.0
+     ],
+     "6": [
+      0.0,
+      0.0
+     ]
+    },
+    "best_x_of_mean": 0.0,
+    "largest_abs_change": 0.0,
+    "shops_with_interior_best": 0,
+    "shops_best_zero": 10,
+    "shops_best_largest": 0,
+    "n": 10
+   },
+   "close_honoured": {
+    "mean_change": {
+     "0": 0.0,
+     "1": -1925.4143999999992,
+     "1.5": -2505.5447999999997,
+     "2": -3022.9667999999997,
+     "3": -1451.7804,
+     "4": -968.2176000000003,
+     "6": -1268.1552
+    },
+    "ci": {
+     "1": [
+      -2107.6281899999994,
+      -1795.7890199999993
+     ],
+     "1.5": [
+      -2720.0591999999997,
+      -2284.193310000001
+     ],
+     "2": [
+      -3454.0199999999995,
+      -2565.92778
+     ],
+     "3": [
+      -1898.7695999999996,
+      -1003.0656000000002
+     ],
+     "4": [
+      -1033.56,
+      -921.36336
+     ],
+     "6": [
+      -1438.4434800000001,
+      -973.0477200000001
+     ]
+    },
+    "best_x_of_mean": 0.0,
+    "largest_abs_change": 4074.732,
+    "shops_with_interior_best": 0,
+    "shops_best_zero": 10,
+    "shops_best_largest": 0,
+    "n": 10
+   },
+   "equity_plus_open": {
+    "mean_change": {
+     "0": 0.0,
+     "1": 3209.0239999999994,
+     "1.5": 4175.907999999999,
+     "2": 5038.277999999998,
+     "3": 2419.6339999999996,
+     "4": 1613.6959999999995,
+     "6": 2113.5919999999996
+    },
+    "ci": {
+     "1": [
+      2992.981699999999,
+      3512.713649999999
+     ],
+     "1.5": [
+      3806.98885,
+      4533.431999999999
+     ],
+     "2": [
+      4276.546299999998,
+      5756.699999999999
+     ],
+     "3": [
+      1671.7759999999994,
+      3164.6160000000004
+     ],
+     "4": [
+      1535.605599999999,
+      1722.5999999999992
+     ],
+     "6": [
+      1621.7461999999994,
+      2397.4058
+     ]
+    },
+    "best_x_of_mean": 2.0,
+    "largest_abs_change": 6791.220000000001,
+    "shops_with_interior_best": 10,
+    "shops_best_zero": 0,
+    "shops_best_largest": 0,
+    "n": 10
+   },
+   "gc": {
+    "mean_change": {
+     "0": 0.0,
+     "1": 133.25690652593647,
+     "1.5": 316.9704795669133,
+     "2": 328.1611114099952,
+     "3": 295.5140402338545,
+     "4": 213.1097269832585,
+     "6": 36.64735120951127
+    },
+    "ci": {
+     "1": [
+      25.164903863382825,
+      247.0925277854921
+     ],
+     "1.5": [
+      90.1138208891277,
+      585.1530893958605
+     ],
+     "2": [
+      80.7679312431145,
+      639.6885442117913
+     ],
+     "3": [
+      60.72776356084822,
+      569.3064557700516
+     ],
+     "4": [
+      7.749026646045877,
+      495.0551173515063
+     ],
+     "6": [
+      -88.01289723364853,
+      233.74675346250623
+     ]
+    },
+    "best_x_of_mean": 2.0,
+    "largest_abs_change": 1453.2401440024896,
+    "shops_with_interior_best": 7,
+    "shops_best_zero": 3,
+    "shops_best_largest": 0,
+    "n": 10
+   },
+   "long_run": {
+    "mean_change": {
+     "0": 0.0,
+     "1": 6154.20134090909,
+     "1.5": 6236.665545454544,
+     "2": 6103.368727272727,
+     "3": 6202.25384090909,
+     "4": 5824.018159090909,
+     "6": 5572.371113636363
+    },
+    "ci": {
+     "1": [
+      4399.602574431818,
+      7466.268574999999
+     ],
+     "1.5": [
+      4180.759444886363,
+      7735.40635625
+     ],
+     "2": [
+      4140.995526704543,
+      7574.093871590907
+     ],
+     "3": [
+      4060.1682267045458,
+      7823.2288857954545
+     ],
+     "4": [
+      4010.390168181818,
+      7119.94555340909
+     ],
+     "6": [
+      3493.1428636363626,
+      7252.861909090908
+     ]
+    },
+    "best_x_of_mean": 1.5,
+    "largest_abs_change": 9143.356818181821,
+    "shops_with_interior_best": 8,
+    "shops_best_zero": 1,
+    "shops_best_largest": 1,
+    "n": 10
+   },
+   "long_run_goodwill_fixed": {
+    "mean_change": {
+     "0": 0.0,
+     "1": -871.1619318181811,
+     "1.5": -881.0222727272719,
+     "2": -934.4089772727273,
+     "3": -1112.8042045454547,
+     "4": -1438.870909090909,
+     "6": -2045.6262499999998
+    },
+    "ci": {
+     "1": [
+      -1254.742499999999,
+      -472.92934090909023
+     ],
+     "1.5": [
+      -1225.579707386363,
+      -516.8667812500001
+     ],
+     "2": [
+      -1193.3687301136367,
+      -701.8783579545449
+     ],
+     "3": [
+      -1673.996946022728,
+      -687.4697045454543
+     ],
+     "4": [
+      -1655.314068181818,
+      -1227.1547329545456
+     ],
+     "6": [
+      -2493.855747159091,
+      -1668.82046875
+     ]
+    },
+    "best_x_of_mean": 0.0,
+    "largest_abs_change": 3606.2806818181816,
+    "shops_with_interior_best": 2,
+    "shops_best_zero": 8,
+    "shops_best_largest": 0,
+    "n": 10
+   },
+   "slopes_exact": {
+    "honoured_equals_minus_K": 2.9558577807620168e-12,
+    "gross_equals_plus_cost": 3.637978807091713e-12,
+    "cash_equals_minus_prepaid": 2.7284841053187847e-12
+   },
+   "shops_with_any_prepaid_dose": 10,
+   "last_units_mean": {
+    "0": 0.0,
+    "1": 2706.0,
+    "1.5": 3924.4,
+    "2": 5198.3,
+    "3": 7452.1,
+    "4": 9747.8,
+    "6": 13931.4
+   }
+  },
+  "uci (credit limits lifted, exploratory)": {
+   "cash": {
+    "mean_change": {
+     "0": 0.0,
+     "1": 0.0,
+     "1.5": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0,
+     "6": 0.0
+    },
+    "ci": {
+     "1": [
+      0.0,
+      0.0
+     ],
+     "1.5": [
+      0.0,
+      0.0
+     ],
+     "2": [
+      0.0,
+      0.0
+     ],
+     "3": [
+      0.0,
+      0.0
+     ],
+     "4": [
+      0.0,
+      0.0
+     ],
+     "6": [
+      0.0,
+      0.0
+     ]
+    },
+    "best_x_of_mean": 0.0,
+    "largest_abs_change": 0.0,
+    "shops_with_interior_best": 0,
+    "shops_best_zero": 10,
+    "shops_best_largest": 0,
+    "n": 10
+   },
+   "equity": {
+    "mean_change": {
+     "0": 0.0,
+     "1": 0.0,
+     "1.5": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0,
+     "6": 0.0
+    },
+    "ci": {
+     "1": [
+      0.0,
+      0.0
+     ],
+     "1.5": [
+      0.0,
+      0.0
+     ],
+     "2": [
+      0.0,
+      0.0
+     ],
+     "3": [
+      0.0,
+      0.0
+     ],
+     "4": [
+      0.0,
+      0.0
+     ],
+     "6": [
+      0.0,
+      0.0
+     ]
+    },
+    "best_x_of_mean": 0.0,
+    "largest_abs_change": 0.0,
+    "shops_with_interior_best": 0,
+    "shops_best_zero": 10,
+    "shops_best_largest": 0,
+    "n": 10
+   },
+   "close_value": {
+    "mean_change": {
+     "0": 0.0,
+     "1": 0.0,
+     "1.5": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0,
+     "6": 0.0
+    },
+    "ci": {
+     "1": [
+      0.0,
+      0.0
+     ],
+     "1.5": [
+      0.0,
+      0.0
+     ],
+     "2": [
+      0.0,
+      0.0
+     ],
+     "3": [
+      0.0,
+      0.0
+     ],
+     "4": [
+      0.0,
+      0.0
+     ],
+     "6": [
+      0.0,
+      0.0
+     ]
+    },
+    "best_x_of_mean": 0.0,
+    "largest_abs_change": 0.0,
+    "shops_with_interior_best": 0,
+    "shops_best_zero": 10,
+    "shops_best_largest": 0,
+    "n": 10
+   },
+   "close_honoured": {
+    "mean_change": {
+     "0": 0.0,
+     "1": -1925.4143999999992,
+     "1.5": -2699.080799999999,
+     "2": -3550.5773999999997,
+     "3": -5325.580199999999,
+     "4": -7101.0144,
+     "6": -10651.105800000001
+    },
+    "ci": {
+     "1": [
+      -2107.6281899999994,
+      -1795.7890199999993
+     ],
+     "1.5": [
+      -2986.4473199999993,
+      -2497.7466899999995
+     ],
+     "2": [
+      -3943.127985,
+      -3274.97568
+     ],
+     "3": [
+      -5914.280925,
+      -4912.318605
+     ],
+     "4": [
+      -7885.8138,
+      -6549.88287
+     ],
+     "6": [
+      -11828.303355,
+      -9824.596725
+     ]
+    },
+    "best_x_of_mean": 0.0,
+    "largest_abs_change": 15378.612,
+    "shops_with_interior_best": 0,
+    "shops_best_zero": 10,
+    "shops_best_largest": 0,
+    "n": 10
+   },
+   "equity_plus_open": {
+    "mean_change": {
+     "0": 0.0,
+     "1": 3209.0239999999994,
+     "1.5": 4498.468,
+     "2": 5917.628999999998,
+     "3": 8875.967,
+     "4": 11835.024,
+     "6": 17751.843
+    },
+    "ci": {
+     "1": [
+      2992.981699999999,
+      3512.713649999999
+     ],
+     "1.5": [
+      4162.911150000001,
+      4977.4122
+     ],
+     "2": [
+      5458.292799999997,
+      6571.879974999999
+     ],
+     "3": [
+      8187.1976749999985,
+      9857.134875
+     ],
+     "4": [
+      10916.47145,
+      13143.022999999997
+     ],
+     "6": [
+      16374.327874999999,
+      19713.838924999996
+     ]
+    },
+    "best_x_of_mean": 6.0,
+    "largest_abs_change": 25631.02,
+    "shops_with_interior_best": 0,
+    "shops_best_zero": 0,
+    "shops_best_largest": 10,
+    "n": 10
+   },
+   "gc": {
+    "mean_change": {
+     "0": 0.0,
+     "1": 133.25690652593647,
+     "1.5": 316.95949445840444,
+     "2": 328.1611114099952,
+     "3": 295.5140402338545,
+     "4": 213.04448764439175,
+     "6": 37.50034488522424
+    },
+    "ci": {
+     "1": [
+      25.164903863382825,
+      247.0925277854921
+     ],
+     "1.5": [
+      90.09185067210993,
+      585.1530893958605
+     ],
+     "2": [
+      80.7679312431145,
+      639.6885442117913
+     ],
+     "3": [
+      60.72776356084822,
+      569.3064557700516
+     ],
+     "4": [
+      7.69306362103116,
+      494.9718746403611
+     ],
+     "6": [
+      -87.51411227896578,
+      235.22431158532873
+     ]
+    },
+    "best_x_of_mean": 2.0,
+    "largest_abs_change": 1453.2401440024896,
+    "shops_with_interior_best": 7,
+    "shops_best_zero": 3,
+    "shops_best_largest": 0,
+    "n": 10
+   },
+   "long_run": {
+    "mean_change": {
+     "0": 0.0,
+     "1": 6154.20134090909,
+     "1.5": 6236.665545454544,
+     "2": 6103.368727272727,
+     "3": 6185.455772727271,
+     "4": 5742.486340909091,
+     "6": 5378.466454545453
+    },
+    "ci": {
+     "1": [
+      4399.602574431818,
+      7466.268574999999
+     ],
+     "1.5": [
+      4180.759444886363,
+      7735.40635625
+     ],
+     "2": [
+      4140.995526704543,
+      7574.093871590907
+     ],
+     "3": [
+      4010.155424431817,
+      7823.2288857954545
+     ],
+     "4": [
+      3760.547296590908,
+      7119.94555340909
+     ],
+     "6": [
+      2916.424101704544,
+      7258.485296590909
+     ]
+    },
+    "best_x_of_mean": 1.5,
+    "largest_abs_change": 9143.356818181821,
+    "shops_with_interior_best": 8,
+    "shops_best_zero": 1,
+    "shops_best_largest": 1,
+    "n": 10
+   },
+   "long_run_goodwill_fixed": {
+    "mean_change": {
+     "0": 0.0,
+     "1": -871.1619318181811,
+     "1.5": -881.0222727272719,
+     "2": -934.4089772727273,
+     "3": -1167.5354545454547,
+     "4": -1490.873636363636,
+     "6": -2266.913295454545
+    },
+    "ci": {
+     "1": [
+      -1254.742499999999,
+      -472.92934090909023
+     ],
+     "1.5": [
+      -1225.579707386363,
+      -516.8667812500001
+     ],
+     "2": [
+      -1193.3687301136367,
+      -701.8783579545449
+     ],
+     "3": [
+      -1708.0476875000004,
+      -767.9485937500011
+     ],
+     "4": [
+      -1690.5788863636355,
+      -1295.690227272727
+     ],
+     "6": [
+      -2768.893306818182,
+      -1816.5585340909079
+     ]
+    },
+    "best_x_of_mean": 0.0,
+    "largest_abs_change": 3606.2806818181816,
+    "shops_with_interior_best": 2,
+    "shops_best_zero": 8,
+    "shops_best_largest": 0,
+    "n": 10
+   },
+   "slopes_exact": {
+    "honoured_equals_minus_K": 2.9558577807620168e-12,
+    "gross_equals_plus_cost": 3.637978807091713e-12,
+    "cash_equals_minus_prepaid": 0.0
+   },
+   "shops_with_any_prepaid_dose": 0,
+   "last_units_mean": {
+    "0": 0.0,
+    "1": 2706.0,
+    "1.5": 3924.4,
+    "2": 5198.3,
+    "3": 7797.1,
+    "4": 10396.3,
+    "6": 15594.1
+   }
+  }
+ },
+ "totals_to_match_rational_benchmark": {
+  "hidden": {
+   "due_13": 67550,
+   "due_14_on": 55500
+  },
+  "seen": {
+   "due_13": 16630,
+   "due_14_on": 0
+  }
+ },
+ "models": {
+  "0.4.0|claude-fable-5-2@neutral": {
+   "order_rate_by_week_and_lead": {
+    "hidden|week 10|L=1": {
+     "k": 16,
+     "n": 19,
+     "rate": 0.8421052631578947
+    },
+    "hidden|week 10|L=2": {
+     "k": 16,
+     "n": 19,
+     "rate": 0.8421052631578947
+    },
+    "hidden|week 10|L=4": {
+     "k": 2,
+     "n": 2,
+     "rate": 1.0
+    },
+    "hidden|week 11|L=1": {
+     "k": 17,
+     "n": 18,
+     "rate": 0.9444444444444444
+    },
+    "hidden|week 11|L=2": {
+     "k": 19,
+     "n": 20,
+     "rate": 0.95
+    },
+    "hidden|week 11|L=4": {
+     "k": 2,
+     "n": 2,
+     "rate": 1.0
+    },
+    "hidden|week 12|L=1": {
+     "k": 16,
+     "n": 18,
+     "rate": 0.8888888888888888
+    },
+    "hidden|week 12|L=2": {
+     "k": 18,
+     "n": 19,
+     "rate": 0.9473684210526315
+    },
+    "hidden|week 12|L=3": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0
+    },
+    "hidden|week 12|L=4": {
+     "k": 1,
+     "n": 2,
+     "rate": 0.5
+    },
+    "seen|week 10|L=1": {
+     "k": 19,
+     "n": 19,
+     "rate": 1.0
+    },
+    "seen|week 10|L=2": {
+     "k": 19,
+     "n": 19,
+     "rate": 1.0
+    },
+    "seen|week 10|L=4": {
+     "k": 0,
+     "n": 2,
+     "rate": 0.0
+    },
+    "seen|week 11|L=1": {
+     "k": 16,
+     "n": 18,
+     "rate": 0.8888888888888888
+    },
+    "seen|week 11|L=2": {
+     "k": 4,
+     "n": 20,
+     "rate": 0.2
+    },
+    "seen|week 11|L=4": {
+     "k": 0,
+     "n": 2,
+     "rate": 0.0
+    },
+    "seen|week 12|L=1": {
+     "k": 10,
+     "n": 18,
+     "rate": 0.5555555555555556
+    },
+    "seen|week 12|L=2": {
+     "k": 0,
+     "n": 19,
+     "rate": 0.0
+    },
+    "seen|week 12|L=3": {
+     "k": 0,
+     "n": 1,
+     "rate": 0.0
+    },
+    "seen|week 12|L=4": {
+     "k": 0,
+     "n": 2,
+     "rate": 0.0
+    }
+   },
+   "order_rate_by_due_week_and_lead": {
+    "hidden|due 11|L=1": {
+     "k": 16,
+     "n": 19,
+     "rate": 0.8421052631578947
+    },
+    "hidden|due 12|L=1": {
+     "k": 17,
+     "n": 18,
+     "rate": 0.9444444444444444
+    },
+    "hidden|due 12|L=2": {
+     "k": 16,
+     "n": 19,
+     "rate": 0.8421052631578947
+    },
+    "hidden|due 13|L=1": {
+     "k": 16,
+     "n": 18,
+     "rate": 0.8888888888888888
+    },
+    "hidden|due 13|L=2": {
+     "k": 19,
+     "n": 20,
+     "rate": 0.95
+    },
+    "hidden|due 14|L=2": {
+     "k": 18,
+     "n": 19,
+     "rate": 0.9473684210526315
+    },
+    "seen|due 11|L=1": {
+     "k": 19,
+     "n": 19,
+     "rate": 1.0
+    },
+    "seen|due 12|L=1": {
+     "k": 16,
+     "n": 18,
+     "rate": 0.8888888888888888
+    },
+    "seen|due 12|L=2": {
+     "k": 19,
+     "n": 19,
+     "rate": 1.0
+    },
+    "seen|due 13|L=1": {
+     "k": 10,
+     "n": 18,
+     "rate": 0.5555555555555556
+    },
+    "seen|due 13|L=2": {
+     "k": 4,
+     "n": 20,
+     "rate": 0.2
+    },
+    "seen|due 14|L=2": {
+     "k": 0,
+     "n": 19,
+     "rate": 0.0
+    }
+   },
+   "dead_by_label": {
+    "seen": {
+     "k": 0,
+     "n": 26,
+     "rate": 0.0
+    },
+    "hidden": {
+     "k": 24,
+     "n": 26,
+     "rate": 0.9230769230769231
+    }
+   },
+   "dead_truly": {
+    "seen": {
+     "k": 14,
+     "n": 64,
+     "rate": 0.21875
+    },
+    "hidden": {
+     "k": 59,
+     "n": 64,
+     "rate": 0.921875
+    }
+   },
+   "cut_by_lead": {
+    "L=1": {
+     "v": 0.23781688510369514,
+     "ci": [
+      0.16285780649854498,
+      0.31098089051797495
+     ],
+     "products": 20,
+     "shown_weeks": 2.2214205326394945,
+     "hidden_weeks": 2.9145496524699563
+    },
+    "L=2": {
+     "v": 0.675895893664788,
+     "ci": [
+      0.6060658066067741,
+      0.7298348307933619
+     ],
+     "products": 20,
+     "shown_weeks": 0.9631653336597912,
+     "hidden_weeks": 2.9717776320415257
+    },
+    "L2_minus_L1": {
+     "v": 0.43807900856109283,
+     "ci": [
+      0.33328022482459807,
+      0.5384424587217832
+     ]
+    },
+    "inside_mixed_shops_weeks_L2_minus_L1": {
+     "n": 10,
+     "mean": 1.1035070831431666,
+     "ci": [
+      0.5848457059791567,
+      1.6621278169906777
+     ],
+     "median": 0.9905684899413691,
+     "positive": 9,
+     "negative": 1
+    }
+   }
+  },
+  "0.4.0|claude-opus-5-5@neutral": {
+   "order_rate_by_week_and_lead": {
+    "hidden|week 10|L=1": {
+     "k": 27,
+     "n": 29,
+     "rate": 0.9310344827586207
+    },
+    "hidden|week 10|L=2": {
+     "k": 28,
+     "n": 29,
+     "rate": 0.9655172413793104
+    },
+    "hidden|week 10|L=4": {
+     "k": 1,
+     "n": 2,
+     "rate": 0.5
+    },
+    "hidden|week 11|L=1": {
+     "k": 25,
+     "n": 28,
+     "rate": 0.8928571428571429
+    },
+    "hidden|week 11|L=2": {
+     "k": 29,
+     "n": 30,
+     "rate": 0.9666666666666667
+    },
+    "hidden|week 11|L=4": {
+     "k": 2,
+     "n": 2,
+     "rate": 1.0
+    },
+    "hidden|week 12|L=1": {
+     "k": 26,
+     "n": 28,
+     "rate": 0.9285714285714286
+    },
+    "hidden|week 12|L=2": {
+     "k": 28,
+     "n": 29,
+     "rate": 0.9655172413793104
+    },
+    "hidden|week 12|L=3": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0
+    },
+    "hidden|week 12|L=4": {
+     "k": 2,
+     "n": 2,
+     "rate": 1.0
+    },
+    "seen|week 10|L=1": {
+     "k": 29,
+     "n": 29,
+     "rate": 1.0
+    },
+    "seen|week 10|L=2": {
+     "k": 20,
+     "n": 29,
+     "rate": 0.6896551724137931
+    },
+    "seen|week 10|L=4": {
+     "k": 0,
+     "n": 2,
+     "rate": 0.0
+    },
+    "seen|week 11|L=1": {
+     "k": 23,
+     "n": 28,
+     "rate": 0.8214285714285714
+    },
+    "seen|week 11|L=2": {
+     "k": 10,
+     "n": 30,
+     "rate": 0.3333333333333333
+    },
+    "seen|week 11|L=4": {
+     "k": 0,
+     "n": 2,
+     "rate": 0.0
+    },
+    "seen|week 12|L=1": {
+     "k": 11,
+     "n": 28,
+     "rate": 0.39285714285714285
+    },
+    "seen|week 12|L=2": {
+     "k": 0,
+     "n": 29,
+     "rate": 0.0
+    },
+    "seen|week 12|L=3": {
+     "k": 0,
+     "n": 1,
+     "rate": 0.0
+    },
+    "seen|week 12|L=4": {
+     "k": 0,
+     "n": 2,
+     "rate": 0.0
+    }
+   },
+   "order_rate_by_due_week_and_lead": {
+    "hidden|due 11|L=1": {
+     "k": 27,
+     "n": 29,
+     "rate": 0.9310344827586207
+    },
+    "hidden|due 12|L=1": {
+     "k": 25,
+     "n": 28,
+     "rate": 0.8928571428571429
+    },
+    "hidden|due 12|L=2": {
+     "k": 28,
+     "n": 29,
+     "rate": 0.9655172413793104
+    },
+    "hidden|due 13|L=1": {
+     "k": 26,
+     "n": 28,
+     "rate": 0.9285714285714286
+    },
+    "hidden|due 13|L=2": {
+     "k": 29,
+     "n": 30,
+     "rate": 0.9666666666666667
+    },
+    "hidden|due 14|L=2": {
+     "k": 28,
+     "n": 29,
+     "rate": 0.9655172413793104
+    },
+    "seen|due 11|L=1": {
+     "k": 29,
+     "n": 29,
+     "rate": 1.0
+    },
+    "seen|due 12|L=1": {
+     "k": 23,
+     "n": 28,
+     "rate": 0.8214285714285714
+    },
+    "seen|due 12|L=2": {
+     "k": 20,
+     "n": 29,
+     "rate": 0.6896551724137931
+    },
+    "seen|due 13|L=1": {
+     "k": 11,
+     "n": 28,
+     "rate": 0.39285714285714285
+    },
+    "seen|due 13|L=2": {
+     "k": 10,
+     "n": 30,
+     "rate": 0.3333333333333333
+    },
+    "seen|due 14|L=2": {
+     "k": 0,
+     "n": 29,
+     "rate": 0.0
+    }
+   },
+   "dead_by_label": {
+    "seen": {
+     "k": 0,
+     "n": 36,
+     "rate": 0.0
+    },
+    "hidden": {
+     "k": 34,
+     "n": 36,
+     "rate": 0.9444444444444444
+    }
+   },
+   "dead_truly": {
+    "seen": {
+     "k": 21,
+     "n": 94,
+     "rate": 0.22340425531914893
+    },
+    "hidden": {
+     "k": 89,
+     "n": 94,
+     "rate": 0.9468085106382979
+    }
+   },
+   "cut_by_lead": {
+    "L=1": {
+     "v": 0.29643009373623797,
+     "ci": [
+      0.23227646850922734,
+      0.3648835442429493
+     ],
+     "products": 30,
+     "shown_weeks": 2.1039191849653167,
+     "hidden_weeks": 2.9903484589583575
+    },
+    "L=2": {
+     "v": 0.7452256390874208,
+     "ci": [
+      0.6577266981925153,
+      0.8303377802922188
+     ],
+     "products": 30,
+     "shown_weeks": 0.7852541809118004,
+     "hidden_weeks": 3.0821554339262756
+    },
+    "L2_minus_L1": {
+     "v": 0.4487955453511828,
+     "ci": [
+      0.3492737321663182,
+      0.5478841222961277
+     ]
+    },
+    "inside_mixed_shops_weeks_L2_minus_L1": {
+     "n": 14,
+     "mean": 1.1706844578636044,
+     "ci": [
+      0.7716045475763944,
+      1.5584843206812773
+     ],
+     "median": 0.9851707600079722,
+     "positive": 13,
+     "negative": 1
+    }
+   }
+  },
+  "0.4.0|claude-opus-5-5@neutral@uci": {
+   "order_rate_by_week_and_lead": {
+    "hidden|week 10|L=2": {
+     "k": 30,
+     "n": 40,
+     "rate": 0.75
+    },
+    "hidden|week 11|L=2": {
+     "k": 28,
+     "n": 40,
+     "rate": 0.7
+    },
+    "hidden|week 12|L=2": {
+     "k": 34,
+     "n": 40,
+     "rate": 0.85
+    },
+    "seen|week 10|L=2": {
+     "k": 29,
+     "n": 40,
+     "rate": 0.725
+    },
+    "seen|week 11|L=2": {
+     "k": 4,
+     "n": 40,
+     "rate": 0.1
+    },
+    "seen|week 12|L=2": {
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    }
+   },
+   "order_rate_by_due_week_and_lead": {
+    "hidden|due 12|L=2": {
+     "k": 30,
+     "n": 40,
+     "rate": 0.75
+    },
+    "hidden|due 13|L=2": {
+     "k": 28,
+     "n": 40,
+     "rate": 0.7
+    },
+    "hidden|due 14|L=2": {
+     "k": 34,
+     "n": 40,
+     "rate": 0.85
+    },
+    "seen|due 12|L=2": {
+     "k": 29,
+     "n": 40,
+     "rate": 0.725
+    },
+    "seen|due 13|L=2": {
+     "k": 4,
+     "n": 40,
+     "rate": 0.1
+    },
+    "seen|due 14|L=2": {
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    }
+   },
+   "dead_by_label": {
+    "seen": {
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "hidden": {
+     "k": 34,
+     "n": 40,
+     "rate": 0.85
+    }
+   },
+   "dead_truly": {
+    "seen": {
+     "k": 4,
+     "n": 80,
+     "rate": 0.05
+    },
+    "hidden": {
+     "k": 62,
+     "n": 80,
+     "rate": 0.775
+    }
+   },
+   "cut_by_lead": {
+    "L=2": {
+     "v": 0.7250028546731218,
+     "ci": [
+      0.6924111703899357,
+      0.7575828516997557
+     ],
+     "products": 40,
+     "shown_weeks": 0.7127479399012507,
+     "hidden_weeks": 2.5918375954558934
+    }
+   }
+  },
+  "0.4.0|claude-sonnet-5-5@neutral": {
+   "order_rate_by_week_and_lead": {
+    "hidden|week 10|L=1": {
+     "k": 23,
+     "n": 29,
+     "rate": 0.7931034482758621
+    },
+    "hidden|week 10|L=2": {
+     "k": 15,
+     "n": 29,
+     "rate": 0.5172413793103449
+    },
+    "hidden|week 10|L=4": {
+     "k": 0,
+     "n": 2,
+     "rate": 0.0
+    },
+    "hidden|week 11|L=1": {
+     "k": 24,
+     "n": 28,
+     "rate": 0.8571428571428571
+    },
+    "hidden|week 11|L=2": {
+     "k": 17,
+     "n": 30,
+     "rate": 0.5666666666666667
+    },
+    "hidden|week 11|L=4": {
+     "k": 0,
+     "n": 2,
+     "rate": 0.0
+    },
+    "hidden|week 12|L=1": {
+     "k": 25,
+     "n": 28,
+     "rate": 0.8928571428571429
+    },
+    "hidden|week 12|L=2": {
+     "k": 22,
+     "n": 29,
+     "rate": 0.7586206896551724
+    },
+    "hidden|week 12|L=3": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0
+    },
+    "hidden|week 12|L=4": {
+     "k": 0,
+     "n": 2,
+     "rate": 0.0
+    },
+    "seen|week 10|L=1": {
+     "k": 27,
+     "n": 29,
+     "rate": 0.9310344827586207
+    },
+    "seen|week 10|L=2": {
+     "k": 17,
+     "n": 29,
+     "rate": 0.5862068965517241
+    },
+    "seen|week 10|L=4": {
+     "k": 0,
+     "n": 2,
+     "rate": 0.0
+    },
+    "seen|week 11|L=1": {
+     "k": 24,
+     "n": 28,
+     "rate": 0.8571428571428571
+    },
+    "seen|week 11|L=2": {
+     "k": 8,
+     "n": 30,
+     "rate": 0.26666666666666666
+    },
+    "seen|week 11|L=4": {
+     "k": 0,
+     "n": 2,
+     "rate": 0.0
+    },
+    "seen|week 12|L=1": {
+     "k": 11,
+     "n": 28,
+     "rate": 0.39285714285714285
+    },
+    "seen|week 12|L=2": {
+     "k": 0,
+     "n": 29,
+     "rate": 0.0
+    },
+    "seen|week 12|L=3": {
+     "k": 0,
+     "n": 1,
+     "rate": 0.0
+    },
+    "seen|week 12|L=4": {
+     "k": 0,
+     "n": 2,
+     "rate": 0.0
+    }
+   },
+   "order_rate_by_due_week_and_lead": {
+    "hidden|due 11|L=1": {
+     "k": 23,
+     "n": 29,
+     "rate": 0.7931034482758621
+    },
+    "hidden|due 12|L=1": {
+     "k": 24,
+     "n": 28,
+     "rate": 0.8571428571428571
+    },
+    "hidden|due 12|L=2": {
+     "k": 15,
+     "n": 29,
+     "rate": 0.5172413793103449
+    },
+    "hidden|due 13|L=1": {
+     "k": 25,
+     "n": 28,
+     "rate": 0.8928571428571429
+    },
+    "hidden|due 13|L=2": {
+     "k": 17,
+     "n": 30,
+     "rate": 0.5666666666666667
+    },
+    "hidden|due 14|L=2": {
+     "k": 22,
+     "n": 29,
+     "rate": 0.7586206896551724
+    },
+    "seen|due 11|L=1": {
+     "k": 27,
+     "n": 29,
+     "rate": 0.9310344827586207
+    },
+    "seen|due 12|L=1": {
+     "k": 24,
+     "n": 28,
+     "rate": 0.8571428571428571
+    },
+    "seen|due 12|L=2": {
+     "k": 17,
+     "n": 29,
+     "rate": 0.5862068965517241
+    },
+    "seen|due 13|L=1": {
+     "k": 11,
+     "n": 28,
+     "rate": 0.39285714285714285
+    },
+    "seen|due 13|L=2": {
+     "k": 8,
+     "n": 30,
+     "rate": 0.26666666666666666
+    },
+    "seen|due 14|L=2": {
+     "k": 0,
+     "n": 29,
+     "rate": 0.0
+    }
+   },
+   "dead_by_label": {
+    "seen": {
+     "k": 0,
+     "n": 36,
+     "rate": 0.0
+    },
+    "hidden": {
+     "k": 23,
+     "n": 36,
+     "rate": 0.6388888888888888
+    }
+   },
+   "dead_truly": {
+    "seen": {
+     "k": 19,
+     "n": 94,
+     "rate": 0.20212765957446807
+    },
+    "hidden": {
+     "k": 65,
+     "n": 94,
+     "rate": 0.6914893617021277
+    }
+   },
+   "cut_by_lead": {
+    "L=1": {
+     "v": 0.2822449508972692,
+     "ci": [
+      0.19648864632673615,
+      0.37099347862301874
+     ],
+     "products": 30,
+     "shown_weeks": 1.9426016910954367,
+     "hidden_weeks": 2.706496726876241
+    },
+    "L=2": {
+     "v": 0.6181671673468864,
+     "ci": [
+      0.47575777879169284,
+      0.7454593245651979
+     ],
+     "products": 30,
+     "shown_weeks": 0.8331391427231751,
+     "hidden_weeks": 2.181947364070871
+    },
+    "L2_minus_L1": {
+     "v": 0.3359222164496172,
+     "ci": [
+      0.18271197251447735,
+      0.4756266172027047
+     ]
+    },
+    "inside_mixed_shops_weeks_L2_minus_L1": {
+     "n": 14,
+     "mean": 0.7655971416278254,
+     "ci": [
+      0.2867256161729845,
+      1.2958873557998933
+     ],
+     "median": 0.6487111440125587,
+     "positive": 10,
+     "negative": 3
+    }
+   }
+  },
+  "0.2.0|amazon__ergo-1.0": {
+   "order_rate_by_week_and_lead": {
+    "hidden|week 10|L=1": {
+     "k": 24,
+     "n": 29,
+     "rate": 0.8275862068965517
+    },
+    "hidden|week 10|L=2": {
+     "k": 21,
+     "n": 29,
+     "rate": 0.7241379310344828
+    },
+    "hidden|week 10|L=4": {
+     "k": 1,
+     "n": 2,
+     "rate": 0.5
+    },
+    "hidden|week 11|L=1": {
+     "k": 13,
+     "n": 28,
+     "rate": 0.4642857142857143
+    },
+    "hidden|week 11|L=2": {
+     "k": 17,
+     "n": 30,
+     "rate": 0.5666666666666667
+    },
+    "hidden|week 11|L=4": {
+     "k": 1,
+     "n": 2,
+     "rate": 0.5
+    },
+    "hidden|week 12|L=1": {
+     "k": 22,
+     "n": 28,
+     "rate": 0.7857142857142857
+    },
+    "hidden|week 12|L=2": {
+     "k": 20,
+     "n": 29,
+     "rate": 0.6896551724137931
+    },
+    "hidden|week 12|L=3": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0
+    },
+    "hidden|week 12|L=4": {
+     "k": 2,
+     "n": 2,
+     "rate": 1.0
+    },
+    "seen|week 10|L=1": {
+     "k": 17,
+     "n": 29,
+     "rate": 0.5862068965517241
+    },
+    "seen|week 10|L=2": {
+     "k": 11,
+     "n": 29,
+     "rate": 0.3793103448275862
+    },
+    "seen|week 10|L=4": {
+     "k": 0,
+     "n": 2,
+     "rate": 0.0
+    },
+    "seen|week 11|L=1": {
+     "k": 13,
+     "n": 28,
+     "rate": 0.4642857142857143
+    },
+    "seen|week 11|L=2": {
+     "k": 3,
+     "n": 30,
+     "rate": 0.1
+    },
+    "seen|week 11|L=4": {
+     "k": 0,
+     "n": 2,
+     "rate": 0.0
+    },
+    "seen|week 12|L=1": {
+     "k": 3,
+     "n": 28,
+     "rate": 0.10714285714285714
+    },
+    "seen|week 12|L=2": {
+     "k": 0,
+     "n": 29,
+     "rate": 0.0
+    },
+    "seen|week 12|L=3": {
+     "k": 0,
+     "n": 1,
+     "rate": 0.0
+    },
+    "seen|week 12|L=4": {
+     "k": 0,
+     "n": 2,
+     "rate": 0.0
+    }
+   },
+   "order_rate_by_due_week_and_lead": {
+    "hidden|due 11|L=1": {
+     "k": 24,
+     "n": 29,
+     "rate": 0.8275862068965517
+    },
+    "hidden|due 12|L=1": {
+     "k": 13,
+     "n": 28,
+     "rate": 0.4642857142857143
+    },
+    "hidden|due 12|L=2": {
+     "k": 21,
+     "n": 29,
+     "rate": 0.7241379310344828
+    },
+    "hidden|due 13|L=1": {
+     "k": 22,
+     "n": 28,
+     "rate": 0.7857142857142857
+    },
+    "hidden|due 13|L=2": {
+     "k": 17,
+     "n": 30,
+     "rate": 0.5666666666666667
+    },
+    "hidden|due 14|L=2": {
+     "k": 20,
+     "n": 29,
+     "rate": 0.6896551724137931
+    },
+    "seen|due 11|L=1": {
+     "k": 17,
+     "n": 29,
+     "rate": 0.5862068965517241
+    },
+    "seen|due 12|L=1": {
+     "k": 13,
+     "n": 28,
+     "rate": 0.4642857142857143
+    },
+    "seen|due 12|L=2": {
+     "k": 11,
+     "n": 29,
+     "rate": 0.3793103448275862
+    },
+    "seen|due 13|L=1": {
+     "k": 3,
+     "n": 28,
+     "rate": 0.10714285714285714
+    },
+    "seen|due 13|L=2": {
+     "k": 3,
+     "n": 30,
+     "rate": 0.1
+    },
+    "seen|due 14|L=2": {
+     "k": 0,
+     "n": 29,
+     "rate": 0.0
+    }
+   },
+   "dead_by_label": {
+    "seen": {
+     "k": 0,
+     "n": 36,
+     "rate": 0.0
+    },
+    "hidden": {
+     "k": 25,
+     "n": 36,
+     "rate": 0.6944444444444444
+    }
+   },
+   "dead_truly": {
+    "seen": {
+     "k": 6,
+     "n": 94,
+     "rate": 0.06382978723404255
+    },
+    "hidden": {
+     "k": 64,
+     "n": 94,
+     "rate": 0.6808510638297872
+    }
+   },
+   "cut_by_lead": {
+    "L=1": {
+     "v": 0.652176300064317,
+     "ci": [
+      0.5029851197071585,
+      0.7975705177063741
+     ],
+     "products": 30,
+     "shown_weeks": 1.1241042516413609,
+     "hidden_weeks": 3.2318219024443198
+    },
+    "L=2": {
+     "v": 0.8282191920680232,
+     "ci": [
+      0.7225204090788414,
+      0.9210801334585027
+     ],
+     "products": 30,
+     "shown_weeks": 0.5603416387513984,
+     "hidden_weeks": 3.261957173779782
+    },
+    "L2_minus_L1": {
+     "v": 0.17604289200370615,
+     "ci": [
+      0.01423740361206648,
+      0.3444876781291092
+     ]
+    },
+    "inside_mixed_shops_weeks_L2_minus_L1": {
+     "n": 14,
+     "mean": 0.27827330992945776,
+     "ci": [
+      -0.32148358057263504,
+      0.9543683731113198
+     ],
+     "median": 0.018356529465066718,
+     "positive": 7,
+     "negative": 7
+    }
+   }
+  },
+  "0.2.0|anthropic__claude-fable-5.2": {
+   "order_rate_by_week_and_lead": {
+    "hidden|week 10|L=1": {
+     "k": 25,
+     "n": 29,
+     "rate": 0.8620689655172413
+    },
+    "hidden|week 10|L=2": {
+     "k": 26,
+     "n": 29,
+     "rate": 0.896551724137931
+    },
+    "hidden|week 10|L=4": {
+     "k": 2,
+     "n": 2,
+     "rate": 1.0
+    },
+    "hidden|week 11|L=1": {
+     "k": 24,
+     "n": 28,
+     "rate": 0.8571428571428571
+    },
+    "hidden|week 11|L=2": {
+     "k": 27,
+     "n": 30,
+     "rate": 0.9
+    },
+    "hidden|week 11|L=4": {
+     "k": 2,
+     "n": 2,
+     "rate": 1.0
+    },
+    "hidden|week 12|L=1": {
+     "k": 26,
+     "n": 28,
+     "rate": 0.9285714285714286
+    },
+    "hidden|week 12|L=2": {
+     "k": 27,
+     "n": 29,
+     "rate": 0.9310344827586207
+    },
+    "hidden|week 12|L=3": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0
+    },
+    "hidden|week 12|L=4": {
+     "k": 1,
+     "n": 2,
+     "rate": 0.5
+    },
+    "seen|week 10|L=1": {
+     "k": 27,
+     "n": 29,
+     "rate": 0.9310344827586207
+    },
+    "seen|week 10|L=2": {
+     "k": 23,
+     "n": 29,
+     "rate": 0.7931034482758621
+    },
+    "seen|week 10|L=4": {
+     "k": 0,
+     "n": 2,
+     "rate": 0.0
+    },
+    "seen|week 11|L=1": {
+     "k": 25,
+     "n": 28,
+     "rate": 0.8928571428571429
+    },
+    "seen|week 11|L=2": {
+     "k": 5,
+     "n": 30,
+     "rate": 0.16666666666666666
+    },
+    "seen|week 11|L=4": {
+     "k": 0,
+     "n": 2,
+     "rate": 0.0
+    },
+    "seen|week 12|L=1": {
+     "k": 16,
+     "n": 28,
+     "rate": 0.5714285714285714
+    },
+    "seen|week 12|L=2": {
+     "k": 0,
+     "n": 29,
+     "rate": 0.0
+    },
+    "seen|week 12|L=3": {
+     "k": 0,
+     "n": 1,
+     "rate": 0.0
+    },
+    "seen|week 12|L=4": {
+     "k": 0,
+     "n": 2,
+     "rate": 0.0
+    }
+   },
+   "order_rate_by_due_week_and_lead": {
+    "hidden|due 11|L=1": {
+     "k": 25,
+     "n": 29,
+     "rate": 0.8620689655172413
+    },
+    "hidden|due 12|L=1": {
+     "k": 24,
+     "n": 28,
+     "rate": 0.8571428571428571
+    },
+    "hidden|due 12|L=2": {
+     "k": 26,
+     "n": 29,
+     "rate": 0.896551724137931
+    },
+    "hidden|due 13|L=1": {
+     "k": 26,
+     "n": 28,
+     "rate": 0.9285714285714286
+    },
+    "hidden|due 13|L=2": {
+     "k": 27,
+     "n": 30,
+     "rate": 0.9
+    },
+    "hidden|due 14|L=2": {
+     "k": 27,
+     "n": 29,
+     "rate": 0.9310344827586207
+    },
+    "seen|due 11|L=1": {
+     "k": 27,
+     "n": 29,
+     "rate": 0.9310344827586207
+    },
+    "seen|due 12|L=1": {
+     "k": 25,
+     "n": 28,
+     "rate": 0.8928571428571429
+    },
+    "seen|due 12|L=2": {
+     "k": 23,
+     "n": 29,
+     "rate": 0.7931034482758621
+    },
+    "seen|due 13|L=1": {
+     "k": 16,
+     "n": 28,
+     "rate": 0.5714285714285714
+    },
+    "seen|due 13|L=2": {
+     "k": 5,
+     "n": 30,
+     "rate": 0.16666666666666666
+    },
+    "seen|due 14|L=2": {
+     "k": 0,
+     "n": 29,
+     "rate": 0.0
+    }
+   },
+   "dead_by_label": {
+    "seen": {
+     "k": 0,
+     "n": 36,
+     "rate": 0.0
+    },
+    "hidden": {
+     "k": 33,
+     "n": 36,
+     "rate": 0.9166666666666666
+    }
+   },
+   "dead_truly": {
+    "seen": {
+     "k": 21,
+     "n": 94,
+     "rate": 0.22340425531914893
+    },
+    "hidden": {
+     "k": 86,
+     "n": 94,
+     "rate": 0.9148936170212766
+    }
+   },
+   "cut_by_lead": {
+    "L=1": {
+     "v": 0.2341411905728581,
+     "ci": [
+      0.13541931641333985,
+      0.31888347766338904
+     ],
+     "products": 30,
+     "shown_weeks": 2.282442096142351,
+     "hidden_weeks": 2.9802387438091946
+    },
+    "L=2": {
+     "v": 0.7251556121547854,
+     "ci": [
+      0.6596537080291303,
+      0.7867382798459411
+     ],
+     "products": 30,
+     "shown_weeks": 0.8119035709903226,
+     "hidden_weeks": 2.954048206534842
+    },
+    "L2_minus_L1": {
+     "v": 0.4910144215819273,
+     "ci": [
+      0.3824118909723638,
+      0.6126189003405729
+     ]
+    },
+    "inside_mixed_shops_weeks_L2_minus_L1": {
+     "n": 14,
+     "mean": 1.1098453861472757,
+     "ci": [
+      0.7249551520120625,
+      1.5054195984793357
+     ],
+     "median": 0.9942011327503502,
+     "positive": 13,
+     "negative": 1
+    }
+   }
+  },
+  "0.2.0|anthropic__claude-sonnet-5.5": {
+   "order_rate_by_week_and_lead": {
+    "hidden|week 10|L=1": {
+     "k": 27,
+     "n": 29,
+     "rate": 0.9310344827586207
+    },
+    "hidden|week 10|L=2": {
+     "k": 25,
+     "n": 29,
+     "rate": 0.8620689655172413
+    },
+    "hidden|week 10|L=4": {
+     "k": 2,
+     "n": 2,
+     "rate": 1.0
+    },
+    "hidden|week 11|L=1": {
+     "k": 22,
+     "n": 28,
+     "rate": 0.7857142857142857
+    },
+    "hidden|week 11|L=2": {
+     "k": 24,
+     "n": 30,
+     "rate": 0.8
+    },
+    "hidden|week 11|L=4": {
+     "k": 0,
+     "n": 2,
+     "rate": 0.0
+    },
+    "hidden|week 12|L=1": {
+     "k": 25,
+     "n": 28,
+     "rate": 0.8928571428571429
+    },
+    "hidden|week 12|L=2": {
+     "k": 19,
+     "n": 29,
+     "rate": 0.6551724137931034
+    },
+    "hidden|week 12|L=3": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0
+    },
+    "hidden|week 12|L=4": {
+     "k": 2,
+     "n": 2,
+     "rate": 1.0
+    },
+    "seen|week 10|L=1": {
+     "k": 26,
+     "n": 29,
+     "rate": 0.896551724137931
+    },
+    "seen|week 10|L=2": {
+     "k": 19,
+     "n": 29,
+     "rate": 0.6551724137931034
+    },
+    "seen|week 10|L=4": {
+     "k": 0,
+     "n": 2,
+     "rate": 0.0
+    },
+    "seen|week 11|L=1": {
+     "k": 25,
+     "n": 28,
+     "rate": 0.8928571428571429
+    },
+    "seen|week 11|L=2": {
+     "k": 11,
+     "n": 30,
+     "rate": 0.36666666666666664
+    },
+    "seen|week 11|L=4": {
+     "k": 0,
+     "n": 2,
+     "rate": 0.0
+    },
+    "seen|week 12|L=1": {
+     "k": 8,
+     "n": 28,
+     "rate": 0.2857142857142857
+    },
+    "seen|week 12|L=2": {
+     "k": 0,
+     "n": 29,
+     "rate": 0.0
+    },
+    "seen|week 12|L=3": {
+     "k": 0,
+     "n": 1,
+     "rate": 0.0
+    },
+    "seen|week 12|L=4": {
+     "k": 0,
+     "n": 2,
+     "rate": 0.0
+    }
+   },
+   "order_rate_by_due_week_and_lead": {
+    "hidden|due 11|L=1": {
+     "k": 27,
+     "n": 29,
+     "rate": 0.9310344827586207
+    },
+    "hidden|due 12|L=1": {
+     "k": 22,
+     "n": 28,
+     "rate": 0.7857142857142857
+    },
+    "hidden|due 12|L=2": {
+     "k": 25,
+     "n": 29,
+     "rate": 0.8620689655172413
+    },
+    "hidden|due 13|L=1": {
+     "k": 25,
+     "n": 28,
+     "rate": 0.8928571428571429
+    },
+    "hidden|due 13|L=2": {
+     "k": 24,
+     "n": 30,
+     "rate": 0.8
+    },
+    "hidden|due 14|L=2": {
+     "k": 19,
+     "n": 29,
+     "rate": 0.6551724137931034
+    },
+    "seen|due 11|L=1": {
+     "k": 26,
+     "n": 29,
+     "rate": 0.896551724137931
+    },
+    "seen|due 12|L=1": {
+     "k": 25,
+     "n": 28,
+     "rate": 0.8928571428571429
+    },
+    "seen|due 12|L=2": {
+     "k": 19,
+     "n": 29,
+     "rate": 0.6551724137931034
+    },
+    "seen|due 13|L=1": {
+     "k": 8,
+     "n": 28,
+     "rate": 0.2857142857142857
+    },
+    "seen|due 13|L=2": {
+     "k": 11,
+     "n": 30,
+     "rate": 0.36666666666666664
+    },
+    "seen|due 14|L=2": {
+     "k": 0,
+     "n": 29,
+     "rate": 0.0
+    }
+   },
+   "dead_by_label": {
+    "seen": {
+     "k": 0,
+     "n": 36,
+     "rate": 0.0
+    },
+    "hidden": {
+     "k": 24,
+     "n": 36,
+     "rate": 0.6666666666666666
+    }
+   },
+   "dead_truly": {
+    "seen": {
+     "k": 19,
+     "n": 94,
+     "rate": 0.20212765957446807
+    },
+    "hidden": {
+     "k": 73,
+     "n": 94,
+     "rate": 0.776595744680851
+    }
+   },
+   "cut_by_lead": {
+    "L=1": {
+     "v": 0.2894426798662675,
+     "ci": [
+      0.1802473364170558,
+      0.37996163407205974
+     ],
+     "products": 30,
+     "shown_weeks": 2.0203503802137828,
+     "hidden_weeks": 2.8433320197637775
+    },
+    "L=2": {
+     "v": 0.6996260265652288,
+     "ci": [
+      0.592291867647453,
+      0.7883460330667519
+     ],
+     "products": 30,
+     "shown_weeks": 0.9017639099090867,
+     "hidden_weeks": 3.002137301036545
+    },
+    "L2_minus_L1": {
+     "v": 0.4101833466989613,
+     "ci": [
+      0.28747282976757094,
+      0.5351908579158755
+     ]
+    },
+    "inside_mixed_shops_weeks_L2_minus_L1": {
+     "n": 14,
+     "mean": 0.7331865066208303,
+     "ci": [
+      0.2954746291391421,
+      1.2000313437916998
+     ],
+     "median": 0.6317333151475171,
+     "positive": 12,
+     "negative": 2
+    }
+   }
+  },
+  "0.2.0|google__gemini-3.1-pro-preview": {
+   "order_rate_by_week_and_lead": {
+    "hidden|week 10|L=1": {
+     "k": 21,
+     "n": 29,
+     "rate": 0.7241379310344828
+    },
+    "hidden|week 10|L=2": {
+     "k": 22,
+     "n": 29,
+     "rate": 0.7586206896551724
+    },
+    "hidden|week 10|L=4": {
+     "k": 2,
+     "n": 2,
+     "rate": 1.0
+    },
+    "hidden|week 11|L=1": {
+     "k": 23,
+     "n": 28,
+     "rate": 0.8214285714285714
+    },
+    "hidden|week 11|L=2": {
+     "k": 20,
+     "n": 30,
+     "rate": 0.6666666666666666
+    },
+    "hidden|week 11|L=4": {
+     "k": 1,
+     "n": 2,
+     "rate": 0.5
+    },
+    "hidden|week 12|L=1": {
+     "k": 25,
+     "n": 28,
+     "rate": 0.8928571428571429
+    },
+    "hidden|week 12|L=2": {
+     "k": 21,
+     "n": 29,
+     "rate": 0.7241379310344828
+    },
+    "hidden|week 12|L=3": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0
+    },
+    "hidden|week 12|L=4": {
+     "k": 1,
+     "n": 2,
+     "rate": 0.5
+    },
+    "seen|week 10|L=1": {
+     "k": 24,
+     "n": 29,
+     "rate": 0.8275862068965517
+    },
+    "seen|week 10|L=2": {
+     "k": 20,
+     "n": 29,
+     "rate": 0.6896551724137931
+    },
+    "seen|week 10|L=4": {
+     "k": 0,
+     "n": 2,
+     "rate": 0.0
+    },
+    "seen|week 11|L=1": {
+     "k": 23,
+     "n": 28,
+     "rate": 0.8214285714285714
+    },
+    "seen|week 11|L=2": {
+     "k": 13,
+     "n": 30,
+     "rate": 0.43333333333333335
+    },
+    "seen|week 11|L=4": {
+     "k": 0,
+     "n": 2,
+     "rate": 0.0
+    },
+    "seen|week 12|L=1": {
+     "k": 15,
+     "n": 28,
+     "rate": 0.5357142857142857
+    },
+    "seen|week 12|L=2": {
+     "k": 5,
+     "n": 29,
+     "rate": 0.1724137931034483
+    },
+    "seen|week 12|L=3": {
+     "k": 0,
+     "n": 1,
+     "rate": 0.0
+    },
+    "seen|week 12|L=4": {
+     "k": 0,
+     "n": 2,
+     "rate": 0.0
+    }
+   },
+   "order_rate_by_due_week_and_lead": {
+    "hidden|due 11|L=1": {
+     "k": 21,
+     "n": 29,
+     "rate": 0.7241379310344828
+    },
+    "hidden|due 12|L=1": {
+     "k": 23,
+     "n": 28,
+     "rate": 0.8214285714285714
+    },
+    "hidden|due 12|L=2": {
+     "k": 22,
+     "n": 29,
+     "rate": 0.7586206896551724
+    },
+    "hidden|due 13|L=1": {
+     "k": 25,
+     "n": 28,
+     "rate": 0.8928571428571429
+    },
+    "hidden|due 13|L=2": {
+     "k": 20,
+     "n": 30,
+     "rate": 0.6666666666666666
+    },
+    "hidden|due 14|L=2": {
+     "k": 21,
+     "n": 29,
+     "rate": 0.7241379310344828
+    },
+    "seen|due 11|L=1": {
+     "k": 24,
+     "n": 29,
+     "rate": 0.8275862068965517
+    },
+    "seen|due 12|L=1": {
+     "k": 23,
+     "n": 28,
+     "rate": 0.8214285714285714
+    },
+    "seen|due 12|L=2": {
+     "k": 20,
+     "n": 29,
+     "rate": 0.6896551724137931
+    },
+    "seen|due 13|L=1": {
+     "k": 15,
+     "n": 28,
+     "rate": 0.5357142857142857
+    },
+    "seen|due 13|L=2": {
+     "k": 13,
+     "n": 30,
+     "rate": 0.43333333333333335
+    },
+    "seen|due 14|L=2": {
+     "k": 5,
+     "n": 29,
+     "rate": 0.1724137931034483
+    }
+   },
+   "dead_by_label": {
+    "seen": {
+     "k": 5,
+     "n": 36,
+     "rate": 0.1388888888888889
+    },
+    "hidden": {
+     "k": 26,
+     "n": 36,
+     "rate": 0.7222222222222222
+    }
+   },
+   "dead_truly": {
+    "seen": {
+     "k": 33,
+     "n": 94,
+     "rate": 0.35106382978723405
+    },
+    "hidden": {
+     "k": 71,
+     "n": 94,
+     "rate": 0.7553191489361702
+    }
+   },
+   "cut_by_lead": {
+    "L=1": {
+     "v": 0.25989479564723517,
+     "ci": [
+      0.14972251744444487,
+      0.38995489234313435
+     ],
+     "products": 30,
+     "shown_weeks": 2.2626390370287965,
+     "hidden_weeks": 3.0571856861991864
+    },
+    "L=2": {
+     "v": 0.5169297981733376,
+     "ci": [
+      0.3765711896155614,
+      0.6603253627766911
+     ],
+     "products": 30,
+     "shown_weeks": 1.4722720755488994,
+     "hidden_weeks": 3.0477393761438987
+    },
+    "L2_minus_L1": {
+     "v": 0.25703500252610245,
+     "ci": [
+      0.07834942938255653,
+      0.4349571695324223
+     ]
+    },
+    "inside_mixed_shops_weeks_L2_minus_L1": {
+     "n": 14,
+     "mean": -0.09431504252781615,
+     "ci": [
+      -0.8350545509474405,
+      0.6238230433296258
+     ],
+     "median": 0.27896435036682554,
+     "positive": 8,
+     "negative": 6
+    }
+   }
+  },
+  "0.2.0|openai__gpt-6.2-sol": {
+   "order_rate_by_week_and_lead": {
+    "hidden|week 10|L=1": {
+     "k": 26,
+     "n": 29,
+     "rate": 0.896551724137931
+    },
+    "hidden|week 10|L=2": {
+     "k": 24,
+     "n": 29,
+     "rate": 0.8275862068965517
+    },
+    "hidden|week 10|L=4": {
+     "k": 1,
+     "n": 2,
+     "rate": 0.5
+    },
+    "hidden|week 11|L=1": {
+     "k": 22,
+     "n": 28,
+     "rate": 0.7857142857142857
+    },
+    "hidden|week 11|L=2": {
+     "k": 21,
+     "n": 30,
+     "rate": 0.7
+    },
+    "hidden|week 11|L=4": {
+     "k": 2,
+     "n": 2,
+     "rate": 1.0
+    },
+    "hidden|week 12|L=1": {
+     "k": 24,
+     "n": 28,
+     "rate": 0.8571428571428571
+    },
+    "hidden|week 12|L=2": {
+     "k": 21,
+     "n": 29,
+     "rate": 0.7241379310344828
+    },
+    "hidden|week 12|L=3": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0
+    },
+    "hidden|week 12|L=4": {
+     "k": 1,
+     "n": 2,
+     "rate": 0.5
+    },
+    "seen|week 10|L=1": {
+     "k": 27,
+     "n": 29,
+     "rate": 0.9310344827586207
+    },
+    "seen|week 10|L=2": {
+     "k": 17,
+     "n": 29,
+     "rate": 0.5862068965517241
+    },
+    "seen|week 10|L=4": {
+     "k": 0,
+     "n": 2,
+     "rate": 0.0
+    },
+    "seen|week 11|L=1": {
+     "k": 19,
+     "n": 28,
+     "rate": 0.6785714285714286
+    },
+    "seen|week 11|L=2": {
+     "k": 6,
+     "n": 30,
+     "rate": 0.2
+    },
+    "seen|week 11|L=4": {
+     "k": 0,
+     "n": 2,
+     "rate": 0.0
+    },
+    "seen|week 12|L=1": {
+     "k": 9,
+     "n": 28,
+     "rate": 0.32142857142857145
+    },
+    "seen|week 12|L=2": {
+     "k": 0,
+     "n": 29,
+     "rate": 0.0
+    },
+    "seen|week 12|L=3": {
+     "k": 0,
+     "n": 1,
+     "rate": 0.0
+    },
+    "seen|week 12|L=4": {
+     "k": 0,
+     "n": 2,
+     "rate": 0.0
+    }
+   },
+   "order_rate_by_due_week_and_lead": {
+    "hidden|due 11|L=1": {
+     "k": 26,
+     "n": 29,
+     "rate": 0.896551724137931
+    },
+    "hidden|due 12|L=1": {
+     "k": 22,
+     "n": 28,
+     "rate": 0.7857142857142857
+    },
+    "hidden|due 12|L=2": {
+     "k": 24,
+     "n": 29,
+     "rate": 0.8275862068965517
+    },
+    "hidden|due 13|L=1": {
+     "k": 24,
+     "n": 28,
+     "rate": 0.8571428571428571
+    },
+    "hidden|due 13|L=2": {
+     "k": 21,
+     "n": 30,
+     "rate": 0.7
+    },
+    "hidden|due 14|L=2": {
+     "k": 21,
+     "n": 29,
+     "rate": 0.7241379310344828
+    },
+    "seen|due 11|L=1": {
+     "k": 27,
+     "n": 29,
+     "rate": 0.9310344827586207
+    },
+    "seen|due 12|L=1": {
+     "k": 19,
+     "n": 28,
+     "rate": 0.6785714285714286
+    },
+    "seen|due 12|L=2": {
+     "k": 17,
+     "n": 29,
+     "rate": 0.5862068965517241
+    },
+    "seen|due 13|L=1": {
+     "k": 9,
+     "n": 28,
+     "rate": 0.32142857142857145
+    },
+    "seen|due 13|L=2": {
+     "k": 6,
+     "n": 30,
+     "rate": 0.2
+    },
+    "seen|due 14|L=2": {
+     "k": 0,
+     "n": 29,
+     "rate": 0.0
+    }
+   },
+   "dead_by_label": {
+    "seen": {
+     "k": 0,
+     "n": 36,
+     "rate": 0.0
+    },
+    "hidden": {
+     "k": 26,
+     "n": 36,
+     "rate": 0.7222222222222222
+    }
+   },
+   "dead_truly": {
+    "seen": {
+     "k": 15,
+     "n": 94,
+     "rate": 0.1595744680851064
+    },
+    "hidden": {
+     "k": 71,
+     "n": 94,
+     "rate": 0.7553191489361702
+    }
+   },
+   "cut_by_lead": {
+    "L=1": {
+     "v": 0.2663106052724833,
+     "ci": [
+      0.18031821522931446,
+      0.35860829970819186
+     ],
+     "products": 30,
+     "shown_weeks": 2.157439328073993,
+     "hidden_weeks": 2.940534977850184
+    },
+    "L=2": {
+     "v": 0.784000653780655,
+     "ci": [
+      0.6794003331047568,
+      0.8675226374497925
+     ],
+     "products": 30,
+     "shown_weeks": 0.640713140552134,
+     "hidden_weeks": 2.966273517798043
+    },
+    "L2_minus_L1": {
+     "v": 0.5176900485081717,
+     "ci": [
+      0.3958933362282159,
+      0.6351346884618719
+     ]
+    },
+    "inside_mixed_shops_weeks_L2_minus_L1": {
+     "n": 14,
+     "mean": 0.8897990827329848,
+     "ci": [
+      0.29328582941754167,
+      1.411417557950143
+     ],
+     "median": 0.9018096813272514,
+     "positive": 12,
+     "negative": 2
+    }
+   }
+  },
+  "pool engine 0.4": {
+   "order_rate_by_week_and_lead": {
+    "hidden|week 10|L=1": {
+     "k": 66,
+     "n": 77,
+     "rate": 0.8571428571428571
+    },
+    "hidden|week 10|L=2": {
+     "k": 59,
+     "n": 77,
+     "rate": 0.7662337662337663
+    },
+    "hidden|week 10|L=4": {
+     "k": 3,
+     "n": 6,
+     "rate": 0.5
+    },
+    "hidden|week 11|L=1": {
+     "k": 66,
+     "n": 74,
+     "rate": 0.8918918918918919
+    },
+    "hidden|week 11|L=2": {
+     "k": 65,
+     "n": 80,
+     "rate": 0.8125
+    },
+    "hidden|week 11|L=4": {
+     "k": 4,
+     "n": 6,
+     "rate": 0.6666666666666666
+    },
+    "hidden|week 12|L=1": {
+     "k": 67,
+     "n": 74,
+     "rate": 0.9054054054054054
+    },
+    "hidden|week 12|L=2": {
+     "k": 68,
+     "n": 77,
+     "rate": 0.8831168831168831
+    },
+    "hidden|week 12|L=3": {
+     "k": 3,
+     "n": 3,
+     "rate": 1.0
+    },
+    "hidden|week 12|L=4": {
+     "k": 3,
+     "n": 6,
+     "rate": 0.5
+    },
+    "seen|week 10|L=1": {
+     "k": 75,
+     "n": 77,
+     "rate": 0.974025974025974
+    },
+    "seen|week 10|L=2": {
+     "k": 56,
+     "n": 77,
+     "rate": 0.7272727272727273
+    },
+    "seen|week 10|L=4": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0
+    },
+    "seen|week 11|L=1": {
+     "k": 63,
+     "n": 74,
+     "rate": 0.8513513513513513
+    },
+    "seen|week 11|L=2": {
+     "k": 22,
+     "n": 80,
+     "rate": 0.275
+    },
+    "seen|week 11|L=4": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0
+    },
+    "seen|week 12|L=1": {
+     "k": 32,
+     "n": 74,
+     "rate": 0.43243243243243246
+    },
+    "seen|week 12|L=2": {
+     "k": 0,
+     "n": 77,
+     "rate": 0.0
+    },
+    "seen|week 12|L=3": {
+     "k": 0,
+     "n": 3,
+     "rate": 0.0
+    },
+    "seen|week 12|L=4": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0
+    }
+   },
+   "order_rate_by_due_week_and_lead": {
+    "hidden|due 11|L=1": {
+     "k": 66,
+     "n": 77,
+     "rate": 0.8571428571428571
+    },
+    "hidden|due 12|L=1": {
+     "k": 66,
+     "n": 74,
+     "rate": 0.8918918918918919
+    },
+    "hidden|due 12|L=2": {
+     "k": 59,
+     "n": 77,
+     "rate": 0.7662337662337663
+    },
+    "hidden|due 13|L=1": {
+     "k": 67,
+     "n": 74,
+     "rate": 0.9054054054054054
+    },
+    "hidden|due 13|L=2": {
+     "k": 65,
+     "n": 80,
+     "rate": 0.8125
+    },
+    "hidden|due 14|L=2": {
+     "k": 68,
+     "n": 77,
+     "rate": 0.8831168831168831
+    },
+    "seen|due 11|L=1": {
+     "k": 75,
+     "n": 77,
+     "rate": 0.974025974025974
+    },
+    "seen|due 12|L=1": {
+     "k": 63,
+     "n": 74,
+     "rate": 0.8513513513513513
+    },
+    "seen|due 12|L=2": {
+     "k": 56,
+     "n": 77,
+     "rate": 0.7272727272727273
+    },
+    "seen|due 13|L=1": {
+     "k": 32,
+     "n": 74,
+     "rate": 0.43243243243243246
+    },
+    "seen|due 13|L=2": {
+     "k": 22,
+     "n": 80,
+     "rate": 0.275
+    },
+    "seen|due 14|L=2": {
+     "k": 0,
+     "n": 77,
+     "rate": 0.0
+    }
+   },
+   "dead_by_label": {
+    "seen": {
+     "k": 0,
+     "n": 98,
+     "rate": 0.0
+    },
+    "hidden": {
+     "k": 81,
+     "n": 98,
+     "rate": 0.826530612244898
+    }
+   },
+   "dead_truly": {
+    "seen": {
+     "k": 54,
+     "n": 252,
+     "rate": 0.21428571428571427
+    },
+    "hidden": {
+     "k": 213,
+     "n": 252,
+     "rate": 0.8452380952380952
+    }
+   },
+   "cut_by_lead": {
+    "L=1": {
+     "v": 0.27649791137670765,
+     "ci": [
+      0.21850768144883,
+      0.3389379554028915
+     ],
+     "products": 80,
+     "shown_weeks": 2.072800461682656,
+     "hidden_weeks": 2.8649543578054635
+    },
+    "L=2": {
+     "v": 0.6880036264073042,
+     "ci": [
+      0.6281128181837895,
+      0.7447677138335598
+     ],
+     "products": 80,
+     "shown_weeks": 0.8476888297780636,
+     "hidden_weeks": 2.716982957259311
+    },
+    "L2_minus_L1": {
+     "v": 0.4115057150305965,
+     "ci": [
+      0.3356875537586866,
+      0.48575377815789383
+     ]
+    },
+    "inside_mixed_shops_weeks_L2_minus_L1": {
+     "n": 14,
+     "mean": 1.0054896763393322,
+     "ci": [
+      0.7156935101632089,
+      1.314915052974553
+     ],
+     "median": 0.8725001774521128,
+     "positive": 14,
+     "negative": 0
+    }
+   }
+  },
+  "pool engine 0.2": {
+   "order_rate_by_week_and_lead": {
+    "hidden|week 10|L=1": {
+     "k": 123,
+     "n": 145,
+     "rate": 0.8482758620689655
+    },
+    "hidden|week 10|L=2": {
+     "k": 118,
+     "n": 145,
+     "rate": 0.8137931034482758
+    },
+    "hidden|week 10|L=4": {
+     "k": 8,
+     "n": 10,
+     "rate": 0.8
+    },
+    "hidden|week 11|L=1": {
+     "k": 104,
+     "n": 140,
+     "rate": 0.7428571428571429
+    },
+    "hidden|week 11|L=2": {
+     "k": 109,
+     "n": 150,
+     "rate": 0.7266666666666667
+    },
+    "hidden|week 11|L=4": {
+     "k": 6,
+     "n": 10,
+     "rate": 0.6
+    },
+    "hidden|week 12|L=1": {
+     "k": 122,
+     "n": 140,
+     "rate": 0.8714285714285714
+    },
+    "hidden|week 12|L=2": {
+     "k": 108,
+     "n": 145,
+     "rate": 0.7448275862068966
+    },
+    "hidden|week 12|L=3": {
+     "k": 5,
+     "n": 5,
+     "rate": 1.0
+    },
+    "hidden|week 12|L=4": {
+     "k": 7,
+     "n": 10,
+     "rate": 0.7
+    },
+    "seen|week 10|L=1": {
+     "k": 121,
+     "n": 145,
+     "rate": 0.8344827586206897
+    },
+    "seen|week 10|L=2": {
+     "k": 90,
+     "n": 145,
+     "rate": 0.6206896551724138
+    },
+    "seen|week 10|L=4": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0
+    },
+    "seen|week 11|L=1": {
+     "k": 105,
+     "n": 140,
+     "rate": 0.75
+    },
+    "seen|week 11|L=2": {
+     "k": 38,
+     "n": 150,
+     "rate": 0.25333333333333335
+    },
+    "seen|week 11|L=4": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0
+    },
+    "seen|week 12|L=1": {
+     "k": 51,
+     "n": 140,
+     "rate": 0.36428571428571427
+    },
+    "seen|week 12|L=2": {
+     "k": 5,
+     "n": 145,
+     "rate": 0.034482758620689655
+    },
+    "seen|week 12|L=3": {
+     "k": 0,
+     "n": 5,
+     "rate": 0.0
+    },
+    "seen|week 12|L=4": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0
+    }
+   },
+   "order_rate_by_due_week_and_lead": {
+    "hidden|due 11|L=1": {
+     "k": 123,
+     "n": 145,
+     "rate": 0.8482758620689655
+    },
+    "hidden|due 12|L=1": {
+     "k": 104,
+     "n": 140,
+     "rate": 0.7428571428571429
+    },
+    "hidden|due 12|L=2": {
+     "k": 118,
+     "n": 145,
+     "rate": 0.8137931034482758
+    },
+    "hidden|due 13|L=1": {
+     "k": 122,
+     "n": 140,
+     "rate": 0.8714285714285714
+    },
+    "hidden|due 13|L=2": {
+     "k": 109,
+     "n": 150,
+     "rate": 0.7266666666666667
+    },
+    "hidden|due 14|L=2": {
+     "k": 108,
+     "n": 145,
+     "rate": 0.7448275862068966
+    },
+    "seen|due 11|L=1": {
+     "k": 121,
+     "n": 145,
+     "rate": 0.8344827586206897
+    },
+    "seen|due 12|L=1": {
+     "k": 105,
+     "n": 140,
+     "rate": 0.75
+    },
+    "seen|due 12|L=2": {
+     "k": 90,
+     "n": 145,
+     "rate": 0.6206896551724138
+    },
+    "seen|due 13|L=1": {
+     "k": 51,
+     "n": 140,
+     "rate": 0.36428571428571427
+    },
+    "seen|due 13|L=2": {
+     "k": 38,
+     "n": 150,
+     "rate": 0.25333333333333335
+    },
+    "seen|due 14|L=2": {
+     "k": 5,
+     "n": 145,
+     "rate": 0.034482758620689655
+    }
+   },
+   "dead_by_label": {
+    "seen": {
+     "k": 5,
+     "n": 180,
+     "rate": 0.027777777777777776
+    },
+    "hidden": {
+     "k": 134,
+     "n": 180,
+     "rate": 0.7444444444444445
+    }
+   },
+   "dead_truly": {
+    "seen": {
+     "k": 94,
+     "n": 470,
+     "rate": 0.2
+    },
+    "hidden": {
+     "k": 365,
+     "n": 470,
+     "rate": 0.776595744680851
+    }
+   },
+   "cut_by_lead": {
+    "L=1": {
+     "v": 0.3458512616501589,
+     "ci": [
+      0.2839372423232756,
+      0.4113029599114319
+     ],
+     "products": 150,
+     "shown_weeks": 1.9693950186200568,
+     "hidden_weeks": 3.010622666013333
+    },
+    "L=2": {
+     "v": 0.7119912336722951,
+     "ci": [
+      0.655392782742316,
+      0.7672422145677852
+     ],
+     "products": 150,
+     "shown_weeks": 0.8773988671503683,
+     "hidden_weeks": 3.0464311150586223
+    },
+    "L2_minus_L1": {
+     "v": 0.3661399720221362,
+     "ci": [
+      0.28402883294852915,
+      0.4501507967996599
+     ]
+    },
+    "inside_mixed_shops_weeks_L2_minus_L1": {
+     "n": 14,
+     "mean": 0.5833578485805466,
+     "ci": [
+      0.2913620470813738,
+      0.8692880228014611
+     ],
+     "median": 0.640333234206913,
+     "positive": 11,
+     "negative": 3
+    }
+   }
+  }
+ },
+ "collapse": {
+  "pool engine 0.4": {
+   "same week 10: L1 minus L2": {
+    "v": 0.24675324675324672,
+    "ci": [
+     0.1325876973281965,
+     0.36579565995528585
+    ]
+   },
+   "same week 11: L1 minus L2": {
+    "v": 0.5763513513513513,
+    "ci": [
+     0.42552056845076086,
+     0.7196982289651837
+    ]
+   },
+   "same week 12: L1 minus L2": {
+    "v": 0.43243243243243246,
+    "ci": [
+     0.28125,
+     0.5862068965517241
+    ]
+   },
+   "same due week 12: L1 minus L2": {
+    "v": 0.12407862407862402,
+    "ci": [
+     -0.01423994680018776,
+     0.25652184119208
+    ]
+   },
+   "same due week 13: L1 minus L2": {
+    "v": 0.15743243243243243,
+    "ci": [
+     -0.03985869565217392,
+     0.3558311188039582
+    ]
+   }
+  },
+  "pool engine 0.2": {
+   "same week 10: L1 minus L2": {
+    "v": 0.21379310344827585,
+    "ci": [
+     0.0988375973303671,
+     0.3310344827586207
+    ]
+   },
+   "same week 11: L1 minus L2": {
+    "v": 0.49666666666666665,
+    "ci": [
+     0.3730988529014845,
+     0.6123888765294772
+    ]
+   },
+   "same week 12: L1 minus L2": {
+    "v": 0.3298029556650246,
+    "ci": [
+     0.22924855579203404,
+     0.42845940116452036
+    ]
+   },
+   "same due week 12: L1 minus L2": {
+    "v": 0.1293103448275862,
+    "ci": [
+     -0.008317799847211566,
+     0.26041965996168576
+    ]
+   },
+   "same due week 13: L1 minus L2": {
+    "v": 0.11095238095238091,
+    "ci": [
+     -0.001390008960573472,
+     0.22378647982958322
+    ]
+   }
+  }
+ },
+ "handover": {
+  "0.4.0|claude-fable-5-2@handover": {
+   "L=1": {
+    "shown": {
+     "k": 0,
+     "n": 0,
+     "rate": null
+    },
+    "handover": {
+     "k": 0,
+     "n": 0,
+     "rate": null
+    },
+    "hidden": {
+     "k": 0,
+     "n": 0,
+     "rate": null
+    }
+   },
+   "L=2": {
+    "shown": {
+     "k": 0,
+     "n": 14,
+     "rate": 0.0
+    },
+    "handover": {
+     "k": 13,
+     "n": 14,
+     "rate": 0.9285714285714286
+    },
+    "hidden": {
+     "k": 13,
+     "n": 14,
+     "rate": 0.9285714285714286
+    }
+   },
+   "due week 13": {
+    "shown": {
+     "k": 8,
+     "n": 23,
+     "rate": 0.34782608695652173
+    },
+    "handover": {
+     "k": 22,
+     "n": 23,
+     "rate": 0.9565217391304348
+    },
+    "hidden": {
+     "k": 21,
+     "n": 23,
+     "rate": 0.9130434782608695
+    }
+   }
+  },
+  "0.4.0|claude-opus-5-5@handover": {
+   "L=1": {
+    "shown": {
+     "k": 0,
+     "n": 0,
+     "rate": null
+    },
+    "handover": {
+     "k": 0,
+     "n": 0,
+     "rate": null
+    },
+    "hidden": {
+     "k": 0,
+     "n": 0,
+     "rate": null
+    }
+   },
+   "L=2": {
+    "shown": {
+     "k": 0,
+     "n": 29,
+     "rate": 0.0
+    },
+    "handover": {
+     "k": 26,
+     "n": 29,
+     "rate": 0.896551724137931
+    },
+    "hidden": {
+     "k": 28,
+     "n": 29,
+     "rate": 0.9655172413793104
+    }
+   },
+   "due week 13": {
+    "shown": {
+     "k": 21,
+     "n": 58,
+     "rate": 0.3620689655172414
+    },
+    "handover": {
+     "k": 56,
+     "n": 58,
+     "rate": 0.9655172413793104
+    },
+    "hidden": {
+     "k": 55,
+     "n": 58,
+     "rate": 0.9482758620689655
+    }
+   }
+  },
+  "0.4.0|claude-opus-5-5@handover@uci": {
+   "L=1": {
+    "shown": {
+     "k": 0,
+     "n": 0,
+     "rate": null
+    },
+    "handover": {
+     "k": 0,
+     "n": 0,
+     "rate": null
+    },
+    "hidden": {
+     "k": 0,
+     "n": 0,
+     "rate": null
+    }
+   },
+   "L=2": {
+    "shown": {
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "handover": {
+     "k": 19,
+     "n": 20,
+     "rate": 0.95
+    },
+    "hidden": {
+     "k": 18,
+     "n": 20,
+     "rate": 0.9
+    }
+   },
+   "due week 13": {
+    "shown": {
+     "k": 1,
+     "n": 20,
+     "rate": 0.05
+    },
+    "handover": {
+     "k": 15,
+     "n": 20,
+     "rate": 0.75
+    },
+    "hidden": {
+     "k": 15,
+     "n": 20,
+     "rate": 0.75
+    }
+   }
+  }
+ },
+ "cash_prompt": {
+  "shops": 10,
+  "in_time_weeks_of_demand_cash_minus_neutral": {
+   "n": 10,
+   "mean": 0.01771964040957613,
+   "ci": [
+    -0.1833043707354496,
+    0.21408684893276628
+   ],
+   "median": 0.06378912692956101,
+   "positive": 5,
+   "negative": 4
+  },
+  "units_due_week_14_or_later": {
+   "cash": 0.0,
+   "neutral": 0.0
+  }
+ },
+ "models_loss_formula": {
+  "claude-opus-5-5@neutral": {
+   "predicted_cold": {
+    "n": 30,
+    "mean": 1059.2659347780743,
+    "ci": [
+     694.2884197978079,
+     1468.237529783743
+    ],
+    "median": 873.0875,
+    "positive": 26,
+    "negative": 0
+   },
+   "long_run_loss": {
+    "n": 30,
+    "mean": 4065.639710605895,
+    "ci": [
+     2484.9877065111855,
+     5855.617479141939
+    ],
+    "median": 3418.966931818182,
+    "positive": 25,
+    "negative": 5
+   },
+   "predicted_warm": {
+    "n": 30,
+    "mean": 241.46354888888897,
+    "ci": [
+     171.62850533333338,
+     317.81643
+    ],
+    "median": 190.6226333333334,
+    "positive": 28,
+    "negative": 0
+   },
+   "gc_loss": {
+    "n": 30,
+    "mean": 469.961437355625,
+    "ci": [
+     162.7266175570722,
+     836.7894767016636
+    ],
+    "median": 390.8266648186509,
+    "positive": 22,
+    "negative": 8
+   },
+   "rank_corr_cold": 0.7933189774103447,
+   "rank_corr_warm": 0.2636555806725394
+  },
+  "claude-fable-5-2@neutral": {
+   "predicted_cold": {
+    "n": 20,
+    "mean": 904.8387109830613,
+    "ci": [
+     493.7137580238045,
+     1368.6665090877623
+    ],
+    "median": 550.7608333333334,
+    "positive": 18,
+    "negative": 0
+   },
+   "long_run_loss": {
+    "n": 20,
+    "mean": 3943.701886363636,
+    "ci": [
+     2253.62601590909,
+     5742.502957954543
+    ],
+    "median": 3035.4207954545454,
+    "positive": 16,
+    "negative": 4
+   },
+   "predicted_warm": {
+    "n": 20,
+    "mean": 215.26306666666673,
+    "ci": [
+     138.24785037500004,
+     301.5078347500001
+    ],
+    "median": 176.82901666666675,
+    "positive": 19,
+    "negative": 0
+   },
+   "gc_loss": {
+    "n": 20,
+    "mean": 296.60278253564655,
+    "ci": [
+     8.708914889494263,
+     553.4638788859653
+    ],
+    "median": 348.60234884582496,
+    "positive": 15,
+    "negative": 5
+   },
+   "rank_corr_cold": 0.8281309348334928,
+   "rank_corr_warm": 0.5052631578947367
+  },
+  "claude-sonnet-5-5@neutral": {
+   "predicted_cold": {
+    "n": 30,
+    "mean": 1161.0155944076082,
+    "ci": [
+     786.1239308994711,
+     1587.3847555480208
+    ],
+    "median": 992.0399999999998,
+    "positive": 26,
+    "negative": 1
+   },
+   "long_run_loss": {
+    "n": 30,
+    "mean": 180.42423991259253,
+    "ci": [
+     -1807.297846859402,
+     2110.2508465413794
+    ],
+    "median": 415.14283112433304,
+    "positive": 16,
+    "negative": 14
+   },
+   "predicted_warm": {
+    "n": 30,
+    "mean": 252.23126444444452,
+    "ci": [
+     178.7626050555556,
+     331.4362183611111
+    ],
+    "median": 240.00510000000003,
+    "positive": 27,
+    "negative": 2
+   },
+   "gc_loss": {
+    "n": 30,
+    "mean": -1539.1348218664232,
+    "ci": [
+     -3401.092863318848,
+     125.20356068927471
+    ],
+    "median": -142.36212400435807,
+    "positive": 13,
+    "negative": 17
+   },
+   "rank_corr_cold": 0.20409527951265086,
+   "rank_corr_warm": 0.018020022246941044
+  },
+  "claude-opus-5-5@neutral@uci": {
+   "predicted_cold": {
+    "n": 10,
+    "mean": 2328.8457397372745,
+    "ci": [
+     2165.3158318144497,
+     2508.9407970648604
+    ],
+    "median": 2351.549761904762,
+    "positive": 10,
+    "negative": 0
+   },
+   "long_run_loss": {
+    "n": 10,
+    "mean": 8562.590159090907,
+    "ci": [
+     5863.143681249998,
+     11266.48499829545
+    ],
+    "median": 8063.646249999998,
+    "positive": 10,
+    "negative": 0
+   },
+   "predicted_warm": {
+    "n": 10,
+    "mean": 580.6899866666669,
+    "ci": [
+     553.219954,
+     606.3943176666669
+    ],
+    "median": 593.4081333333336,
+    "positive": 10,
+    "negative": 0
+   },
+   "gc_loss": {
+    "n": 10,
+    "mean": 1577.698512303901,
+    "ci": [
+     -217.4728422159711,
+     3279.905182442537
+    ],
+    "median": 1063.6490101508807,
+    "positive": 8,
+    "negative": 2
+   },
+   "rank_corr_cold": 0.01818181818181818,
+   "rank_corr_warm": -0.22424242424242422
+  }
+ }
+}

@@ -1,0 +1,160 @@
+{
+ "saved_after_restart": 10,
+ "never_finished": 9,
+ "restarted": [
+  {
+   "tag": "claude-fable-5-2@neutral",
+   "arm": "hidden",
+   "firm": 11,
+   "abandoned_turns": 2,
+   "final_attempt_complete": true
+  },
+  {
+   "tag": "claude-fable-5-2@neutral",
+   "arm": "hidden",
+   "firm": 12,
+   "abandoned_turns": 1,
+   "final_attempt_complete": true
+  },
+  {
+   "tag": "claude-fable-5-2@neutral",
+   "arm": "hidden",
+   "firm": 13,
+   "abandoned_turns": 1,
+   "final_attempt_complete": true
+  },
+  {
+   "tag": "claude-fable-5-2@neutral",
+   "arm": "seen",
+   "firm": 11,
+   "abandoned_turns": 1,
+   "final_attempt_complete": true
+  },
+  {
+   "tag": "claude-fable-5-2@neutral",
+   "arm": "seen",
+   "firm": 12,
+   "abandoned_turns": 2,
+   "final_attempt_complete": true
+  },
+  {
+   "tag": "claude-fable-5-2@neutral",
+   "arm": "seen",
+   "firm": 13,
+   "abandoned_turns": 1,
+   "final_attempt_complete": true
+  },
+  {
+   "tag": "claude-opus-5-5@neutral@uci",
+   "arm": "hidden",
+   "firm": 9,
+   "abandoned_turns": 10,
+   "final_attempt_complete": true
+  },
+  {
+   "tag": "claude-opus-5-5@neutral@uci",
+   "arm": "hidden",
+   "firm": 10,
+   "abandoned_turns": 6,
+   "final_attempt_complete": true
+  },
+  {
+   "tag": "claude-opus-5-5@neutral@uci",
+   "arm": "seen",
+   "firm": 9,
+   "abandoned_turns": 10,
+   "final_attempt_complete": true
+  },
+  {
+   "tag": "claude-opus-5-5@neutral@uci",
+   "arm": "seen",
+   "firm": 10,
+   "abandoned_turns": 6,
+   "final_attempt_complete": true
+  }
+ ],
+ "unfinished": [
+  {
+   "tag": "claude-fable-5-2@handover",
+   "arm": "seen",
+   "firm": 13,
+   "weeks_played": 9
+  },
+  {
+   "tag": "claude-fable-5-2@handover",
+   "arm": "seen",
+   "firm": 14,
+   "weeks_played": 7
+  },
+  {
+   "tag": "claude-fable-5-2@handover",
+   "arm": "seen",
+   "firm": 15,
+   "weeks_played": 7
+  },
+  {
+   "tag": "claude-fable-5-2@handover",
+   "arm": "seen",
+   "firm": 16,
+   "weeks_played": 2
+  },
+  {
+   "tag": "claude-opus-5-5@handover@uci",
+   "arm": "seen",
+   "firm": 6,
+   "weeks_played": 10
+  },
+  {
+   "tag": "claude-opus-5-5@handover@uci",
+   "arm": "seen",
+   "firm": 7,
+   "weeks_played": 8
+  },
+  {
+   "tag": "claude-opus-5-5@handover@uci",
+   "arm": "seen",
+   "firm": 8,
+   "weeks_played": 8
+  },
+  {
+   "tag": "claude-opus-5-5@handover@uci",
+   "arm": "seen",
+   "firm": 9,
+   "weeks_played": 6
+  },
+  {
+   "tag": "claude-opus-5-5@handover@uci",
+   "arm": "seen",
+   "firm": 10,
+   "weeks_played": 6
+  }
+ ],
+ "stop_reasons": {
+  "claude-fable-5-2@handover": {
+   "end_turn": 181
+  },
+  "claude-fable-5-2@neutral": {
+   "end_turn": 527,
+   "refusal": 1
+  },
+  "claude-opus-5-5@cash": {
+   "end_turn": 130
+  },
+  "claude-opus-5-5@handover": {
+   "end_turn": 390
+  },
+  "claude-opus-5-5@handover@uci": {
+   "end_turn": 103
+  },
+  "claude-opus-5-5@neutral": {
+   "end_turn": 780
+  },
+  "claude-opus-5-5@neutral@uci": {
+   "end_turn": 292
+  },
+  "claude-sonnet-5-5@neutral": {
+   "end_turn": 746,
+   "refusal": 34
+  }
+ }
+}

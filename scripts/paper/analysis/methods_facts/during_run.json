@@ -1,0 +1,311 @@
+{
+ "late_orders_and_last_day_cash": {
+  "all": {
+   "episodes": 237,
+   "late_orders": 1094,
+   "landed_before_end": 574,
+   "orders_from_week_10_removed": {
+    "cash_falls_over_$50": 170,
+    "cash_rises_over_$50": 20,
+    "median_change_$": -841.27,
+    "median_change_%_of_cash": -8.9
+   },
+   "orders_from_week_11_removed": {
+    "cash_falls_over_$50": 71,
+    "cash_rises_over_$50": 8,
+    "median_change_$": 0.0,
+    "median_change_%_of_cash": 0.0
+   },
+   "orders_from_week_12_removed": {
+    "cash_falls_over_$50": 0,
+    "cash_rises_over_$50": 5,
+    "median_change_$": 0.0,
+    "median_change_%_of_cash": 0.0
+   }
+  },
+  "claude-fable-5-2@handover|seen": {
+   "episodes": 12,
+   "late_orders": 64,
+   "landed_before_end": 26,
+   "orders_from_week_10_removed": {
+    "cash_falls_over_$50": 7,
+    "cash_rises_over_$50": 3,
+    "median_change_$": -84.76,
+    "median_change_%_of_cash": -0.9
+   },
+   "orders_from_week_11_removed": {
+    "cash_falls_over_$50": 3,
+    "cash_rises_over_$50": 1,
+    "median_change_$": 0.0,
+    "median_change_%_of_cash": 0.0
+   },
+   "orders_from_week_12_removed": {
+    "cash_falls_over_$50": 0,
+    "cash_rises_over_$50": 1,
+    "median_change_$": 0.0,
+    "median_change_%_of_cash": 0.0
+   }
+  },
+  "claude-fable-5-2@neutral|hidden": {
+   "episodes": 20,
+   "late_orders": 108,
+   "landed_before_end": 47,
+   "orders_from_week_10_removed": {
+    "cash_falls_over_$50": 14,
+    "cash_rises_over_$50": 3,
+    "median_change_$": -1048.85,
+    "median_change_%_of_cash": -12.2
+   },
+   "orders_from_week_11_removed": {
+    "cash_falls_over_$50": 8,
+    "cash_rises_over_$50": 1,
+    "median_change_$": 0.0,
+    "median_change_%_of_cash": 0.0
+   },
+   "orders_from_week_12_removed": {
+    "cash_falls_over_$50": 0,
+    "cash_rises_over_$50": 1,
+    "median_change_$": 0.0,
+    "median_change_%_of_cash": 0.0
+   }
+  },
+  "claude-fable-5-2@neutral|seen": {
+   "episodes": 20,
+   "late_orders": 68,
+   "landed_before_end": 51,
+   "orders_from_week_10_removed": {
+    "cash_falls_over_$50": 15,
+    "cash_rises_over_$50": 1,
+    "median_change_$": -660.57,
+    "median_change_%_of_cash": -6.5
+   },
+   "orders_from_week_11_removed": {
+    "cash_falls_over_$50": 6,
+    "cash_rises_over_$50": 0,
+    "median_change_$": 0.0,
+    "median_change_%_of_cash": 0.0
+   },
+   "orders_from_week_12_removed": {
+    "cash_falls_over_$50": 0,
+    "cash_rises_over_$50": 0,
+    "median_change_$": 0.0,
+    "median_change_%_of_cash": 0.0
+   }
+  },
+  "claude-opus-5-5@cash|seen": {
+   "episodes": 10,
+   "late_orders": 34,
+   "landed_before_end": 23,
+   "orders_from_week_10_removed": {
+    "cash_falls_over_$50": 8,
+    "cash_rises_over_$50": 0,
+    "median_change_$": -1962.49,
+    "median_change_%_of_cash": -14.7
+   },
+   "orders_from_week_11_removed": {
+    "cash_falls_over_$50": 3,
+    "cash_rises_over_$50": 0,
+    "median_change_$": 0.0,
+    "median_change_%_of_cash": 0.0
+   },
+   "orders_from_week_12_removed": {
+    "cash_falls_over_$50": 0,
+    "cash_rises_over_$50": 0,
+    "median_change_$": 0.0,
+    "median_change_%_of_cash": 0.0
+   }
+  },
+  "claude-opus-5-5@handover@uci|seen": {
+   "episodes": 5,
+   "late_orders": 50,
+   "landed_before_end": 16,
+   "orders_from_week_10_removed": {
+    "cash_falls_over_$50": 3,
+    "cash_rises_over_$50": 0,
+    "median_change_$": -731.94,
+    "median_change_%_of_cash": -3.1
+   },
+   "orders_from_week_11_removed": {
+    "cash_falls_over_$50": 0,
+    "cash_rises_over_$50": 1,
+    "median_change_$": 0.0,
+    "median_change_%_of_cash": 0.0
+   },
+   "orders_from_week_12_removed": {
+    "cash_falls_over_$50": 0,
+    "cash_rises_over_$50": 0,
+    "median_change_$": 0.0,
+    "median_change_%_of_cash": 0.0
+   }
+  },
+  "claude-opus-5-5@handover|seen": {
+   "episodes": 30,
+   "late_orders": 169,
+   "landed_before_end": 79,
+   "orders_from_week_10_removed": {
+    "cash_falls_over_$50": 25,
+    "cash_rises_over_$50": 2,
+    "median_change_$": -769.38,
+    "median_change_%_of_cash": -8.4
+   },
+   "orders_from_week_11_removed": {
+    "cash_falls_over_$50": 9,
+    "cash_rises_over_$50": 1,
+    "median_change_$": 0.0,
+    "median_change_%_of_cash": 0.0
+   },
+   "orders_from_week_12_removed": {
+    "cash_falls_over_$50": 0,
+    "cash_rises_over_$50": 0,
+    "median_change_$": 0.0,
+    "median_change_%_of_cash": 0.0
+   }
+  },
+  "claude-opus-5-5@neutral@uci|hidden": {
+   "episodes": 10,
+   "late_orders": 92,
+   "landed_before_end": 30,
+   "orders_from_week_10_removed": {
+    "cash_falls_over_$50": 4,
+    "cash_rises_over_$50": 1,
+    "median_change_$": 20.79,
+    "median_change_%_of_cash": 0.1
+   },
+   "orders_from_week_11_removed": {
+    "cash_falls_over_$50": 0,
+    "cash_rises_over_$50": 1,
+    "median_change_$": 0.0,
+    "median_change_%_of_cash": 0.0
+   },
+   "orders_from_week_12_removed": {
+    "cash_falls_over_$50": 0,
+    "cash_rises_over_$50": 0,
+    "median_change_$": 0.0,
+    "median_change_%_of_cash": 0.0
+   }
+  },
+  "claude-opus-5-5@neutral@uci|seen": {
+   "episodes": 10,
+   "late_orders": 33,
+   "landed_before_end": 29,
+   "orders_from_week_10_removed": {
+    "cash_falls_over_$50": 4,
+    "cash_rises_over_$50": 0,
+    "median_change_$": 19.3,
+    "median_change_%_of_cash": 0.1
+   },
+   "orders_from_week_11_removed": {
+    "cash_falls_over_$50": 0,
+    "cash_rises_over_$50": 0,
+    "median_change_$": 0.0,
+    "median_change_%_of_cash": 0.0
+   },
+   "orders_from_week_12_removed": {
+    "cash_falls_over_$50": 0,
+    "cash_rises_over_$50": 0,
+    "median_change_$": 0.0,
+    "median_change_%_of_cash": 0.0
+   }
+  },
+  "claude-opus-5-5@neutral|hidden": {
+   "episodes": 30,
+   "late_orders": 169,
+   "landed_before_end": 77,
+   "orders_from_week_10_removed": {
+    "cash_falls_over_$50": 22,
+    "cash_rises_over_$50": 5,
+    "median_change_$": -1442.21,
+    "median_change_%_of_cash": -12.6
+   },
+   "orders_from_week_11_removed": {
+    "cash_falls_over_$50": 9,
+    "cash_rises_over_$50": 2,
+    "median_change_$": 0.0,
+    "median_change_%_of_cash": 0.0
+   },
+   "orders_from_week_12_removed": {
+    "cash_falls_over_$50": 0,
+    "cash_rises_over_$50": 2,
+    "median_change_$": 0.0,
+    "median_change_%_of_cash": 0.0
+   }
+  },
+  "claude-opus-5-5@neutral|seen": {
+   "episodes": 30,
+   "late_orders": 93,
+   "landed_before_end": 69,
+   "orders_from_week_10_removed": {
+    "cash_falls_over_$50": 21,
+    "cash_rises_over_$50": 3,
+    "median_change_$": -795.04,
+    "median_change_%_of_cash": -6.4
+   },
+   "orders_from_week_11_removed": {
+    "cash_falls_over_$50": 7,
+    "cash_rises_over_$50": 0,
+    "median_change_$": 0.0,
+    "median_change_%_of_cash": 0.0
+   },
+   "orders_from_week_12_removed": {
+    "cash_falls_over_$50": 0,
+    "cash_rises_over_$50": 0,
+    "median_change_$": 0.0,
+    "median_change_%_of_cash": 0.0
+   }
+  },
+  "claude-sonnet-5-5@neutral|hidden": {
+   "episodes": 30,
+   "late_orders": 127,
+   "landed_before_end": 61,
+   "orders_from_week_10_removed": {
+    "cash_falls_over_$50": 23,
+    "cash_rises_over_$50": 1,
+    "median_change_$": -1653.15,
+    "median_change_%_of_cash": -16.2
+   },
+   "orders_from_week_11_removed": {
+    "cash_falls_over_$50": 13,
+    "cash_rises_over_$50": 1,
+    "median_change_$": 0.0,
+    "median_change_%_of_cash": 0.0
+   },
+   "orders_from_week_12_removed": {
+    "cash_falls_over_$50": 0,
+    "cash_rises_over_$50": 1,
+    "median_change_$": 0.0,
+    "median_change_%_of_cash": 0.0
+   }
+  },
+  "claude-sonnet-5-5@neutral|seen": {
+   "episodes": 30,
+   "late_orders": 87,
+   "landed_before_end": 66,
+   "orders_from_week_10_removed": {
+    "cash_falls_over_$50": 24,
+    "cash_rises_over_$50": 1,
+    "median_change_$": -1557.58,
+    "median_change_%_of_cash": -16.8
+   },
+   "orders_from_week_11_removed": {
+    "cash_falls_over_$50": 13,
+    "cash_rises_over_$50": 0,
+    "median_change_$": 0.0,
+    "median_change_%_of_cash": 0.0
+   },
+   "orders_from_week_12_removed": {
+    "cash_falls_over_$50": 0,
+    "cash_rises_over_$50": 0,
+    "median_change_$": 0.0,
+    "median_change_%_of_cash": 0.0
+   }
+  }
+ },
+ "worst_supplier_stage_in_any_week": {
+  "0": 233,
+  "1": 4,
+  "2": 0,
+  "3": 0,
+  "4": 0
+ },
+ "episodes_charged_a_late_fee": 4
+}

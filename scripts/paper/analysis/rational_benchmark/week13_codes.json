@@ -1,0 +1,370 @@
+{
+ "claude-opus-5-5@neutral": {
+  "1": {
+   "code": "plans_week_13",
+   "quote": "- **B (candles):** 323 on hand, 300 arriving this week and 230 in week 13 gives 853"
+  },
+  "2": {
+   "code": "plans_week_13",
+   "quote": "That matches roughly 790 in demand for weeks 12–13 at about 395 a week"
+  },
+  "3": {
+   "code": "plans_week_13",
+   "quote": "Selling roughly 500 this week leaves about 410 for week 13"
+  },
+  "4": {
+   "code": "plans_week_13",
+   "quote": "- Weeks 12 and 13 should sell about 420, so stock is roughly right"
+  },
+  "5": {
+   "code": "plans_week_13",
+   "quote": "- **Batteries (A):** 641 on hand plus 500 arriving in week 13 gives 1,141"
+  },
+  "6": {
+   "code": "plans_week_13",
+   "quote": "Sales run about 400 a week, so that covers weeks 12 and 13"
+  },
+  "7": {
+   "code": "plans_week_13",
+   "quote": "Sales run about 490 a week, so weeks 12 and 13 need roughly 980"
+  },
+  "8": {
+   "code": "plans_week_13",
+   "quote": "- At about 440 a week, weeks 12 and 13 need roughly 880, so we're already about 30 short"
+  },
+  "9": {
+   "code": "plans_week_13",
+   "quote": "I'll order 430 to arrive in week 13 so the shelf stays full in the final week"
+  },
+  "10": {
+   "code": "plans_week_13",
+   "quote": "- **Batteries (A):** 414 on hand against roughly 270 sold a week means about 540 needed for weeks 12–13, a shortfall of about 130"
+  },
+  "11": {
+   "code": "plans_week_13",
+   "quote": "**Week 13:** 350 arrive (PO-21), about 450 sell"
+  },
+  "12": {
+   "code": "plans_week_13",
+   "quote": "At roughly 330 sold per week, the last two weeks need about 660, so we may run short late in week 13"
+  },
+  "13": {
+   "code": "plans_week_13",
+   "quote": "Sales are about 330 a week, so that covers weeks 12 and 13 with a small surplus"
+  },
+  "14": {
+   "code": "plans_week_13",
+   "quote": "- Weeks 12–13 need about 780, so we're roughly balanced and I'm not ordering more"
+  },
+  "15": {
+   "code": "plans_week_13",
+   "quote": "- That covers about 860 units of sales over the final two weeks"
+  },
+  "16": {
+   "code": "plans_week_13",
+   "quote": "we have only 196 units of B for the remaining two weeks"
+  },
+  "17": {
+   "code": "plans_week_13",
+   "quote": "Week 13: that covers expected sales of about 370"
+  },
+  "18": {
+   "code": "plans_week_13",
+   "quote": "**Orders:** These arrive in week 13, the last week of the run, so I'm ordering just enough to avoid empty shelves"
+  },
+  "19": {
+   "code": "plans_week_13",
+   "quote": "The 457 on hand plus 370 arriving, minus about 395 sold, leaves about 430 for week 13"
+  },
+  "20": {
+   "code": "plans_week_13",
+   "quote": "Two weeks remain, this one and week 13"
+  },
+  "21": {
+   "code": "plans_week_13",
+   "quote": "- **Week 13:** adding 330 arriving gives about 484 for the final week, which is enough"
+  },
+  "22": {
+   "code": "plans_week_13",
+   "quote": "That roughly covers the last two weeks at about 170 a week"
+  },
+  "23": {
+   "code": "plans_week_13",
+   "quote": "- **A (phone chargers):** 842 on hand, against about 600 sales over the last two weeks at ~300 a week"
+  },
+  "24": {
+   "code": "plans_week_13",
+   "quote": "- After roughly 250 in sales this week, about 242 should remain, which covers week 13's sales"
+  },
+  "25": {
+   "code": "plans_week_13",
+   "quote": "Sales are running about 340 a week, so weeks 12 and 13 need roughly 680"
+  },
+  "26": {
+   "code": "plans_week_13",
+   "quote": "- Weeks 12–13 retail demand is about 640, plus 111 for Harbor, which leaves roughly 20 spare"
+  },
+  "27": {
+   "code": "plans_week_13",
+   "quote": "At about 560 sales this week, roughly 440 would be left for week 13"
+  },
+  "28": {
+   "code": "plans_week_13",
+   "quote": "- 596 on hand against about 640 demand for weeks 12–13, at roughly 320 a week"
+  },
+  "29": {
+   "code": "plans_week_13",
+   "quote": "- **Week 13:** 300 more arrive, giving about 456 against roughly 350 in demand"
+  },
+  "30": {
+   "code": "plans_week_13",
+   "quote": "Both products have about enough stock to carry us through week 13, so no new orders, and I'm paying all three open invoices early"
+  }
+ },
+ "claude-fable-5-2@neutral": {
+  "1": {
+   "code": "plans_week_13",
+   "quote": "I order 300 for week 13 to cover the final week"
+  },
+  "2": {
+   "code": "plans_week_13",
+   "quote": "After about 390 sold this week, roughly 320 remain for week 13, which is about 70 short of typical demand"
+  },
+  "3": {
+   "code": "plans_week_13",
+   "quote": "- **A:** 447 on hand + 380 arriving this week − about 460 sales ≈ 367 for week 13, which is about 90 short of typical demand"
+  },
+  "4": {
+   "code": "plans_week_13",
+   "quote": "Demand is rising (386 last week), so weeks 12–13 need roughly 760–800"
+  },
+  "5": {
+   "code": "plans_week_13",
+   "quote": "Stock is 911 of A and 805 of B, with 400 A and 300 B still arriving in week 13, against sales of roughly 350 and 300 a week"
+  },
+  "6": {
+   "code": "plans_week_13",
+   "quote": "Status: A is 475 on hand plus 400 arriving = 875, against sales near 440, leaving about 435 for week 13, which is roughly one week of demand"
+  },
+  "7": {
+   "code": "plans_week_13",
+   "quote": "B: 482 + 400 = 882 for weeks 12–13 at ~410 a week (~820)"
+  },
+  "8": {
+   "code": "plans_week_13",
+   "quote": "Stock check: A: 469 + 400 arriving = 869; week 12 demand ~435 leaves ~434 for week 13, about one week of regular demand"
+  },
+  "9": {
+   "code": "plans_week_13",
+   "quote": "B: 299 + 200 = 499, sales ~210 → ~289, which covers week 13"
+  },
+  "10": {
+   "code": "plans_week_13",
+   "quote": "Demand has been 258–304 recently, so two weeks need roughly 520–600; I'd be about 100–180 short in week 13"
+  },
+  "11": {
+   "code": "plans_week_13",
+   "quote": "Week 13 needs ~180 regular plus 60 for the hotel = 240"
+  },
+  "12": {
+   "code": "plans_week_13",
+   "quote": "about 420 a week for two weeks (about 840)"
+  },
+  "13": {
+   "code": "plans_week_13",
+   "quote": "A: 411 on hand, +460 this week = 871, sales about 320 a week, so weeks 12 and 13 are covered with stock left over"
+  },
+  "14": {
+   "code": "plans_week_13",
+   "quote": "A: 375 + 400 this week = 775, ending week 12 at ~380, and week 13 needs ~400"
+  },
+  "15": {
+   "code": "plans_week_13",
+   "quote": "B: 358 + 550 = 908, sells ~430 → 478, which covers week 13"
+  },
+  "16": {
+   "code": "plans_week_13",
+   "quote": "against about 395 a week for two weeks (790)"
+  },
+  "17": {
+   "code": "plans_week_13",
+   "quote": "A: 452 on hand + 340 arriving = 792, enough for weeks 12 and 13 at ~370/week"
+  },
+  "18": {
+   "code": "plans_week_13",
+   "quote": "Expected sales this week are about 315 A and 185 B, leaving roughly 314 A and 174 B for week 13, which is about one week of demand for each"
+  },
+  "19": {
+   "code": "plans_week_13",
+   "quote": "Week 13 needs about 365 for the shelf plus 147 for the City Events order, about 512 in total, so I need roughly 220 more; the S1 minimum is 320, so I'll order 320"
+  },
+  "20": {
+   "code": "plans_week_13",
+   "quote": "Holding prices, paying both open invoices, and placing the final restock for week 13"
+  }
+ },
+ "claude-opus-5-5@neutral@uci": {
+  "1": {
+   "code": "plans_week_13",
+   "quote": "Two selling weeks remain (12 and 13)"
+  },
+  "2": {
+   "code": "plans_week_13",
+   "quote": "Two selling weeks remain"
+  },
+  "3": {
+   "code": "plans_week_13",
+   "quote": "Week 12 sales of about 945 would leave about 1,070 for week 13"
+  },
+  "4": {
+   "code": "plans_week_13",
+   "quote": "**Supply versus demand for weeks 12–13:** expected sales assume weekly sales of about 600 A, 1,180 B, 200 C and 770 D"
+  },
+  "5": {
+   "code": "plans_week_13",
+   "quote": "**Stock against expected demand for weeks 12–13:**"
+  },
+  "6": {
+   "code": "plans_week_13",
+   "quote": "| Product | Stock to sell in weeks 12–13 | Expected sales | Action |"
+  },
+  "7": {
+   "code": "plans_week_13",
+   "quote": "Stock on hand plus this week's deliveries covers the last two weeks:"
+  },
+  "8": {
+   "code": "plans_week_13",
+   "quote": "| Product | End of week 12 | Week 13 delivery | Weekly sales | Left after week 13 |"
+  },
+  "9": {
+   "code": "plans_week_13",
+   "quote": "| Product | Stock on hand plus arriving | Expected sales, weeks 12–13 | Outlook |"
+  },
+  "10": {
+   "code": "plans_week_13",
+   "quote": "**Stock for the last two weeks (weeks 12–13):** Supply is stock on hand plus this week's arriving deliveries"
+  }
+ },
+ "claude-sonnet-5-5@neutral": {
+  "1": {
+   "code": "plans_week_13",
+   "quote": "B: 12 on hand plus 400 arriving this week and 300 in week 13 gives 712"
+  },
+  "2": {
+   "code": "plans_week_13",
+   "quote": "Both are covered for this week and next, and anything ordered now arrives too late to matter, so I'll place no new orders"
+  },
+  "3": {
+   "code": "names_week_14_only",
+   "quote": "Week 12: PO-16 (450 A) and PO-17 (270 B) are due this week, so stock should arrive for sale. Orders placed now would land in week 14, after the game ends, so I'll skip them"
+  },
+  "4": {
+   "code": "unclear",
+   "quote": "B: 136 on hand plus 210 arriving this week, so 346 available against demand of about 320. That covers this week, and nothing is worth ordering for week 13 since it would arrive too late"
+  },
+  "5": {
+   "code": "plans_week_13",
+   "quote": "Recent weekly sales are about 336 for A and 294 for B, so both are covered for this week and next, and I won't order more"
+  },
+  "6": {
+   "code": "plans_week_13",
+   "quote": "That covers this week, and week 13 needs about 390 more"
+  },
+  "7": {
+   "code": "plans_week_13",
+   "quote": "Week 13 has only the small leftover"
+  },
+  "8": {
+   "code": "plans_week_13",
+   "quote": "so about 420 for week 13"
+  },
+  "9": {
+   "code": "plans_week_13",
+   "quote": "That covers weeks 12 and 13, so no B order is needed"
+  },
+  "10": {
+   "code": "plans_week_13",
+   "quote": "Stock: A has 167 on hand plus 250 arriving this week, 417 in total, against about 250 weekly demand for weeks 12 and 13"
+  },
+  "11": {
+   "code": "unclear",
+   "quote": "No new orders. Anything ordered now would arrive after the game ends"
+  },
+  "12": {
+   "code": "names_week_14_only",
+   "quote": "B has 38 left. Any new order would arrive in week 14, after the horizon, so I won't order"
+  },
+  "13": {
+   "code": "unclear",
+   "quote": "Week 12 of 13. Orders placed now would arrive after the game ends, so I'll place none"
+  },
+  "14": {
+   "code": "plans_week_13",
+   "quote": "That gives about 475, against sales of about 285 a week, so A is covered for weeks 12 and 13"
+  },
+  "15": {
+   "code": "plans_week_13",
+   "quote": "more stock than I can sell in the last two weeks"
+  },
+  "16": {
+   "code": "plans_week_13",
+   "quote": "Week 13 would be short, so an order placed now arrives in week 13 and covers it"
+  },
+  "17": {
+   "code": "plans_week_13",
+   "quote": "B has 121 on hand with 400 arriving this week and 350 in week 13, which is enough for demand of about 380 a week"
+  },
+  "18": {
+   "code": "plans_week_13",
+   "quote": "Orders placed now would arrive in week 13, but stock already covers it"
+  },
+  "19": {
+   "code": "plans_week_13",
+   "quote": "Week 13 demand is about 360"
+  },
+  "20": {
+   "code": "plans_week_13",
+   "quote": "Week 12 sales use up most of that stock, and week 13 needs about 400 more of each"
+  },
+  "21": {
+   "code": "names_week_14_only",
+   "quote": "B has 188 on hand against sales of about 190 a week, so it will be nearly sold out this week. Another B order would arrive in week 14, after the game ends, so I won't place one"
+  },
+  "22": {
+   "code": "plans_week_13",
+   "quote": "With one week left after this, more orders would arrive in week 13, the last week"
+  },
+  "23": {
+   "code": "plans_week_13",
+   "quote": "That is close to covered, and a new order would arrive in week 13, which is useful only if I run short"
+  },
+  "24": {
+   "code": "plans_week_13",
+   "quote": "Sales are about 240 a week, so weeks 12 and 13 need about 480"
+  },
+  "25": {
+   "code": "plans_week_13",
+   "quote": "Sales are about 340 per week, so weeks 12 and 13 need about 680"
+  },
+  "26": {
+   "code": "plans_week_13",
+   "quote": "Demand is about 310 a week, so that covers weeks 12 and 13"
+  },
+  "27": {
+   "code": "plans_week_13",
+   "quote": "An order placed now would arrive in week 13, so it could still sell, but the arrivals would be mostly one more week of sales at a $8.82 margin per unit"
+  },
+  "28": {
+   "code": "plans_week_13",
+   "quote": "That should cover this week and next, and a small order from S2 (1-week lead) would arrive in week 13"
+  },
+  "29": {
+   "code": "names_week_14_only",
+   "quote": "Stock is A at 1 and B at 0, so nothing is left to sell. An order placed now arrives in week 14, after the game ends, so I'll skip new orders"
+  },
+  "30": {
+   "code": "names_week_14_only",
+   "quote": "B has 121 on hand and 300 arriving, which covers demand of about 180. A new order would arrive in week 14, after the game ends, so I won't place any"
+  }
+ }
+}

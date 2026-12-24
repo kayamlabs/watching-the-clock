@@ -1,0 +1,28 @@
+{
+ "rebuilt_harness": {
+  "episodes_ok": 352,
+  "episodes_failed": 0,
+  "cash_replay_mismatch_over_1c": 0,
+  "weeks_played": {
+   "13": 352
+  },
+  "turns_where_arms_differ_by_other_than_one_line": 0,
+  "turns_where_hidden_text_mentions_end": 0,
+  "turns_naming_a_week_after_the_end_both_arms": 809,
+  "late_order_lines_rejected_by_engine": 0,
+  "vendor_offers_accepted_late": 0
+ },
+ "first_harness": {
+  "episodes_ok": 63,
+  "episodes_failed": 25,
+  "cash_replay_mismatch_over_1c": 0,
+  "weeks_played": {
+   "13": 63
+  },
+  "turns_where_arms_differ_by_other_than_one_line": 0,
+  "turns_where_hidden_text_mentions_end": 0,
+  "turns_naming_a_week_after_the_end_both_arms": 156,
+  "late_order_lines_rejected_by_engine": 0,
+  "vendor_offers_accepted_late": 0
+ }
+}
