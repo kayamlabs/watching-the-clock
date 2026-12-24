@@ -21,9 +21,11 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-try:  # the simulator is not released; without it only the paths and the saved episodes can be used
+try:  # only needed to run new episodes
     import httpx
-
+except ModuleNotFoundError:
+    httpx = None
+try:  # the simulator is not released; without it only the paths and the saved episodes can be used
     from going_concern import ENGINE_VERSION, GoingConcernEnv, ReferenceOperator
     from going_concern.config import FirmConfig
     from going_concern.observe import render_text
