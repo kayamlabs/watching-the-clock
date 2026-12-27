@@ -3,10 +3,10 @@
  "all": {
   "n": 68,
   "end_shown_to_agent": {
-   "yes": 31,
+   "yes": 32,
    "partly": 7,
    "no": 18,
-   "not stated": 12
+   "not stated": 11
   },
   "after_end_stated": {
    "says it continues": 2,
@@ -31,22 +31,22 @@
   "n_all": 68,
   "n_delayed": 56,
   "end": {
-   "yes": 29,
+   "yes": 30,
    "partly": 6,
    "no": 13,
-   "not stated": 8
+   "not stated": 7
   },
   "after": {
    "says it continues": 2,
    "says it stops": 2,
    "not stated": 52
   },
-  "end_establishable": 48,
-  "shown_n": 29,
+  "end_establishable": 49,
+  "shown_n": 30,
   "shown_after": {
    "says it continues": 1,
    "says it stops": 2,
-   "not stated": 26
+   "not stated": 27
   },
   "continues": [
    "SMB Bench",
@@ -58,7 +58,7 @@
   ],
   "shown_scoring": {
    "cash or terminal quantity only": 8,
-   "includes assets or reserves": 10,
+   "includes assets or reserves": 11,
    "includes future or continuation value": 1,
    "cumulative or average": 8,
    "task success only": 0,
@@ -70,22 +70,22 @@
    "n_all": 30,
    "n_delayed": 30,
    "end": {
-    "yes": 18,
+    "yes": 19,
     "partly": 1,
     "no": 5,
-    "not stated": 6
+    "not stated": 5
    },
    "after": {
     "says it continues": 2,
     "says it stops": 2,
     "not stated": 26
    },
-   "end_establishable": 24,
-   "shown_n": 18,
+   "end_establishable": 25,
+   "shown_n": 19,
    "shown_after": {
     "says it continues": 1,
     "says it stops": 2,
-    "not stated": 15
+    "not stated": 16
    },
    "continues": [
     "SMB Bench",
@@ -97,7 +97,7 @@
    ],
    "shown_scoring": {
     "cash or terminal quantity only": 6,
-    "includes assets or reserves": 9,
+    "includes assets or reserves": 10,
     "includes future or continuation value": 1,
     "cumulative or average": 2,
     "task success only": 0,
@@ -236,11 +236,11 @@
  "agent_text_public": {
   "all": {
    "full": 44,
-   "partial": 12,
-   "none": 12
+   "partial": 13,
+   "none": 11
   },
   "end_not_stated_by_access": {
-   "none": 11,
+   "none": 10,
    "partial": 1
   }
  },
@@ -288,22 +288,22 @@
    "n_all": 68,
    "n_delayed": 56,
    "end": {
-    "yes": 29,
+    "yes": 30,
     "partly": 6,
     "no": 9,
-    "not stated": 12
+    "not stated": 11
    },
    "after": {
     "says it continues": 2,
     "says it stops": 2,
     "not stated": 52
    },
-   "end_establishable": 44,
-   "shown_n": 29,
+   "end_establishable": 45,
+   "shown_n": 30,
    "shown_after": {
     "says it continues": 1,
     "says it stops": 2,
-    "not stated": 26
+    "not stated": 27
    },
    "continues": [
     "SMB Bench",
@@ -315,7 +315,7 @@
    ],
    "shown_scoring": {
     "cash or terminal quantity only": 8,
-    "includes assets or reserves": 10,
+    "includes assets or reserves": 11,
     "includes future or continuation value": 1,
     "cumulative or average": 8,
     "task success only": 0,
@@ -398,60 +398,22 @@
    "n_all": 62,
    "n_delayed": 51,
    "end": {
-    "yes": 26,
+    "yes": 27,
     "partly": 5,
     "no": 12,
-    "not stated": 8
+    "not stated": 7
    },
    "after": {
     "says it continues": 2,
     "says it stops": 2,
     "not stated": 47
    },
-   "end_establishable": 43,
-   "shown_n": 26,
+   "end_establishable": 44,
+   "shown_n": 27,
    "shown_after": {
     "says it continues": 1,
     "says it stops": 2,
-    "not stated": 23
-   },
-   "continues": [
-    "SMB Bench",
-    "FoodTruck Bench"
-   ],
-   "stops": [
-    "OutfitterBench",
-    "StoreBench"
-   ],
-   "shown_scoring": {
-    "cash or terminal quantity only": 8,
-    "includes assets or reserves": 9,
-    "includes future or continuation value": 1,
-    "cumulative or average": 7,
-    "task success only": 0,
-    "other": 1
-   }
-  },
-  "without_trading": {
-   "n_all": 62,
-   "n_delayed": 55,
-   "end": {
-    "yes": 29,
-    "partly": 6,
-    "no": 12,
-    "not stated": 8
-   },
-   "after": {
-    "says it continues": 2,
-    "says it stops": 2,
-    "not stated": 51
-   },
-   "end_establishable": 47,
-   "shown_n": 29,
-   "shown_after": {
-    "says it continues": 1,
-    "says it stops": 2,
-    "not stated": 26
+    "not stated": 24
    },
    "continues": [
     "SMB Bench",
@@ -465,6 +427,44 @@
     "cash or terminal quantity only": 8,
     "includes assets or reserves": 10,
     "includes future or continuation value": 1,
+    "cumulative or average": 7,
+    "task success only": 0,
+    "other": 1
+   }
+  },
+  "without_trading": {
+   "n_all": 62,
+   "n_delayed": 55,
+   "end": {
+    "yes": 30,
+    "partly": 6,
+    "no": 12,
+    "not stated": 7
+   },
+   "after": {
+    "says it continues": 2,
+    "says it stops": 2,
+    "not stated": 51
+   },
+   "end_establishable": 48,
+   "shown_n": 30,
+   "shown_after": {
+    "says it continues": 1,
+    "says it stops": 2,
+    "not stated": 27
+   },
+   "continues": [
+    "SMB Bench",
+    "FoodTruck Bench"
+   ],
+   "stops": [
+    "OutfitterBench",
+    "StoreBench"
+   ],
+   "shown_scoring": {
+    "cash or terminal quantity only": 8,
+    "includes assets or reserves": 11,
+    "includes future or continuation value": 1,
     "cumulative or average": 8,
     "task success only": 0,
     "other": 2
@@ -474,22 +474,22 @@
    "n_all": 17,
    "n_delayed": 17,
    "end": {
-    "yes": 11,
+    "yes": 12,
     "partly": 0,
     "no": 2,
-    "not stated": 4
+    "not stated": 3
    },
    "after": {
     "says it continues": 1,
     "says it stops": 2,
     "not stated": 14
    },
-   "end_establishable": 13,
-   "shown_n": 11,
+   "end_establishable": 14,
+   "shown_n": 12,
    "shown_after": {
     "says it continues": 1,
     "says it stops": 2,
-    "not stated": 8
+    "not stated": 9
    },
    "continues": [
     "SMB Bench"
@@ -500,7 +500,7 @@
    ],
    "shown_scoring": {
     "cash or terminal quantity only": 4,
-    "includes assets or reserves": 5,
+    "includes assets or reserves": 6,
     "includes future or continuation value": 1,
     "cumulative or average": 1,
     "task success only": 0,

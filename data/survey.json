@@ -523,9 +523,9 @@
    "domain": "Cross-border B2B e-commerce shop (single agent)",
    "length_short": "30 days",
    "episode_length": "Pre-opening setup phase plus 30 simulated operating days",
-   "agent_text_public": "none",
+   "agent_text_public": "partial",
    "no_rests_on_incomplete_text": false,
-   "end_shown_to_agent": "not stated",
+   "end_shown_to_agent": "yes",
    "after_end_stated": "not stated",
    "end_state_scoring": "includes assets or reserves",
    "delayed_payoff_actions": "yes",
@@ -560,6 +560,15 @@
     "final": "not stated",
     "source_url": "https://arxiv.org/abs/2608.08621",
     "reason": "That sentence describes the episode to the paper's readers. The initial task text the agent receives is not printed in the paper, repository or project page."
+   },
+   "recheck_settled": {
+    "date": "2026-12-27",
+    "field": "end_shown_to_agent",
+    "before": "not stated",
+    "final": "yes",
+    "source_url": "https://business-arena.site.accio.ai/traces/ep_1a643970b90f4a0e.json.gz",
+    "quote": "Maximize **liquidation net worth** at the end of day 30.",
+    "reason": "The initial task prompt is printed in the public run logs and also says 'Episode spans 30 days'. After the end stays 'not stated': the liquidation wording is a scoring formula, which the survey does not code. Approved by the author."
    }
   },
   {
@@ -3029,5 +3038,15 @@
   "after_end_kappa": 0.85,
   "disagreements_settled_from_sources": 6,
   "codes_changed": 2
+ },
+ "recheck": {
+  "date": "2026-12-27",
+  "coder": "Claude Opus 5.6 (five agents), earlier codes not given",
+  "n": 56,
+  "end_shown_agree": 52,
+  "after_end_agree": 54,
+  "both_agree": 52,
+  "codes_changed": 1,
+  "file": "recheck_2026-12-27.json"
  }
 }
