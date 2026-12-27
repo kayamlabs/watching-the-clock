@@ -16,7 +16,7 @@ For papers and leaderboards that run an agent for a fixed number of steps. Copy 
 | | **What the score counts** | |
 | 7 | What is measured at the end: cash, equity, a sale or successor value, something else | |
 | 8 | What the score ignores: orders on the way, unpaid bills, customers lost later, unfinished work | |
-| 9 | If value after the end counts: who takes over, for how long, with what restocking cost. How far does the result move when these change? | |
+| 9 | If value after the end counts: who takes over, for how long, with what restocking cost. If unsure, use ours: a scripted successor, for the length of the run, with one rush order at 20% extra cost. How far does the result move when these change? | |
 | | **What the agent does near the end** | |
 | 10 | A measure of actions that pay off later, reported for the last steps and for the earlier ones | |
 | 11 | How long such an action takes to pay off, compared with the steps left | |

@@ -12,7 +12,7 @@ An agent runs a simulated shop for 13 weeks. We show or hide two words in the we
 
 ## Results
 
-Showing the end cut late orders on all four models, by 33% to 64%. The added sentence removed the cut on three of them and not on Haiku 5.5.
+Showing the end cut late orders on all four models, by 33% to 64%. We call this the clock effect. The added sentence removed it on three of them and not on Haiku 5.5.
 
 Mean units ordered per shop in the last three weeks, on the same 30 shops:
 
@@ -38,6 +38,8 @@ python3 -m horizon_check
 ```
 
 To test your own environment, run `pip install .` in the same folder and write a short adapter: how to reset it, what the agent reads, and which actions pay off only later. The [tool's README](horizon_check/README.md) has a template, and [`llm_agent.py`](horizon_check/examples/llm_agent.py) shows a language model agent.
+
+Got a result you can't explain? Send it to [dante@kayam.ai](mailto:dante@kayam.ai). We will look at it with you and keep it private.
 
 ## Reproduce the paper's numbers
 
